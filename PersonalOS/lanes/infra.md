@@ -4,11 +4,11 @@ title: Development and Experiment Infrastructure
 role: supporting
 priority: P1
 status: active
-version: 9
-updated_at: 2026-10-18
+version: 10
+updated_at: 2026-11-08
 keywords: Docker|WSL|Conda|CUDA|torch|torchvision|container|容器|artifact|依赖|环境|QEMU|网络|代理|只读
 imports: none
-last_activity_at: 2026-10-17T16:15:07Z
+last_activity_at: 2026-11-08T12:03:07Z
 ---
 
 # Goal
@@ -17,7 +17,7 @@ last_activity_at: 2026-10-17T16:15:07Z
 
 # Current Checkpoint
 
-2026-10-18 按用户纠正恢复最初打印范围：BGraphOps.cpp、import_onnx.py、BGraphToLinalg.cpp 仅关键节选，其余六个文件全文；覆盖原 45 页包，现为 30 页。
+2026-11-08 将 /home/jlq/project/thesis 首次上传至 GitHub 私有仓库 QcRoaming/thesis；main 指向 e787bbde5ac4489b78795d75b0e035741e7f265f。
 
 # Verified Milestones
 
@@ -65,6 +65,9 @@ last_activity_at: 2026-10-17T16:15:07Z
 
 # Recent Evidence
 
+- 2026-11-08T12:03:07Z — 首次提交包含 71836 个文件路径，嵌套仓库以含本地修改的普通文件快照纳入，未上传嵌套 Git 历史，原本地 Git 元数据保留；排除缓存与依赖忽略的可重建产物，保留实验记录和最终 PDF。原工作目录及从提交导出的干净副本均通过 make check（125 条证据引用、205 个源码快照文件及 i9/K230 校验清单）。GitHub API 确认私有、默认分支 main 和远端提交一致，本地工作区干净。
+- 2026-11-08T12:03:07Z — artifact: https://github.com/QcRoaming/thesis/commit/e787bbde5ac4489b78795d75b0e035741e7f265f
+- 2026-11-08T12:03:07Z — artifact: /home/jlq/project/thesis/GITHUB.md
 - 2026-10-17T16:15:07Z — 打印脚本为三个长文件配置显式原始行号范围及起始内容校验；分别收录 82/527、219/458、202/461 行。总计打印源码 1341 行；省略位置用灰色提示条标明，保留原始行号、等宽字体和续排。importer 明确仅保留公共 dispatch 与 Add/Relu 等分支。九份分项 PDF 与原合集路径均已更新，目录、README、打印说明和来源清单同步修正。按各范围提取 PDF 正文并忽略排版空白后与原代码一致；A4、字体嵌入、越界检查、30 页与 11 书签、链接和 git diff --check 通过，并目检目录和节选样张。编译器源码未改，未重跑功能回归。
 - 2026-10-17T16:15:07Z — artifact: /home/jlq/project/buddygraph/打印文件夹/00_直接打印_九份源码与框架图.pdf
 - 2026-10-17T16:15:07Z — artifact: /home/jlq/project/buddygraph/打印文件夹/打印说明.md
@@ -72,6 +75,3 @@ last_activity_at: 2026-10-17T16:15:07Z
 - 2026-10-17T16:04:57Z — 新增 scripts/prepare_interview_print_pack.py；九个文件共 2284 行全文，9.5 pt 等宽字体、原始行号、长行续排、A4 纵向源码与横向框架图、PDF 书签和目录页码。提取九份 PDF 正文并忽略排版空白后与源代码逐字一致；A4 尺寸、嵌入字体、越界文本、来源哈希、框架图原样复制、文档链接和 git diff --check 通过。已目检目录、代码样张与全部 45 页缩略图。未添加 IR 或备用测试，未修改编译器源码、未重跑功能回归、未评定用户掌握程度。
 - 2026-10-17T16:04:57Z — artifact: /home/jlq/project/buddygraph/打印文件夹/00_直接打印_九份源码与框架图.pdf
 - 2026-10-17T16:04:57Z — artifact: /home/jlq/project/buddygraph/打印文件夹/打印说明.md
-- 2026-10-17T16:04:57Z — artifact: /home/jlq/project/buddygraph/打印文件夹/来源清单.json
-- 2026-10-17T16:04:57Z — artifact: /home/jlq/project/buddygraph/scripts/prepare_interview_print_pack.py
-- 2026-10-17T15:40:06Z — 对照 importer、Pass 定义、BN folding、elementwise fusion、FullConversion、driver 和 E2E 源码核实五阶段流程，区分项目规则与框架复用，标明可选 shape refinement 和独立 runner。PDF 单页 A4 横向、字体嵌入、中文可检索、无越页文本；PNG 3508 像素宽；SVG XML、本地文档链接和 git diff --check 通过，并完成渲染目检。仅增加面试材料与绘图脚本、补充 README 链接，未修改编译器功能、未重跑回归、未评定个人掌握程度。
