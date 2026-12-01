@@ -4,11 +4,11 @@ title: Kernel-aware GEMM Expert Schedule Space
 role: main
 priority: P0
 status: active
-version: 34
-updated_at: 2026-07-27
+version: 35
+updated_at: 2026-12-01
 keywords: GEMM|BLIS|OpenBLAS|libxsmm|MLIR|Transform Dialect|BaCO|microkernel|packing|tiling|vectorization|search space|compatibility checker
 imports: infra.tooling#Current Blockers|thesis.writing#Current Chapter
-last_activity_at: 2026-07-27T07:49:46Z
+last_activity_at: 2026-12-01T10:41:45Z
 ---
 
 # Goal
@@ -25,7 +25,7 @@ last_activity_at: 2026-07-27T07:49:46Z
 
 # Current Checkpoint
 
-补齐论文第1至4章五幅流程图并完成96页全文排版QA
+2026-12-01 研究项目已在独立本地工作目录完成首轮审核与先导实验，恢复前读取项目内研究状态。
 
 # Verified Milestones
 
@@ -79,11 +79,11 @@ last_activity_at: 2026-07-27T07:49:46Z
 
 # Doing
 
-- 按最终实验口径继续论文定稿与送审前核验
+- 按本地研究任务书重新评审论文候选。
 
 # Next
 
-1. 执行最终送审版全篇一致性检查并冻结交付PDF
+1. 先读取本地 RESEARCH_STATE.md 及实验索引，核对本阶段结论和下一阶段资源边界。
 
 # Current Blockers
 
@@ -138,6 +138,7 @@ last_activity_at: 2026-07-27T07:49:46Z
 
 # Recent Evidence
 
+- 2026-12-01T10:41:45Z — artifact: /home/jlq/project/thesis-research-20261201/RESEARCH_STATE.md
 - 2026-07-27T07:49:46Z — 五处题注占位已替换；第1至4章共11幅图由Python统一生成，manifest PASS；全文96页且无LaTeX错误、未定义引用或overfull box
 - 2026-07-27T07:49:46Z — artifact: /buddy-mlir/jlq/thesis/nwputhesis/build/graduate.pdf
 - 2026-07-24T06:04:50Z — 冻结 replay：8 workload x 5 seed x budget 25，共 40 run/1000 callback；最终 D90=0.1875、time-to-90=8.0、reached=0.925；旧 0.1964/11.5 保留为规范化前消融；无编译、无硬件重测
@@ -146,5 +147,3 @@ last_activity_at: 2026-07-27T07:49:46Z
 - 2026-07-24T03:03:24Z — artifact: /buddy-mlir/jlq@0a373a0c8:thesis/experiments/chapter6_contract_space_validation/reports/contract_space_validation_results.md
 - 2026-07-24T01:48:46Z — E1: 24/24 dangerous mutations handled with zero false accepts/rejects; E2: 93600 static classifications; E3: partial package reuse boundary; E4: no finite break-even on i9/K230 exact shapes
 - 2026-07-24T01:48:46Z — artifact: /buddy-mlir/jlq@0a373a0c8:thesis/experiments/chapter6_contract_space_validation/reports/contract_space_validation_results.md
-- 2026-07-24T01:46:35Z — E1 independent oracle PASS：3 packages、30 cases、24/24 dangerous mutations handled，false accept/false reject 为 0
-- 2026-07-24T01:46:35Z — E2 修复前口径完成 93,600 次静态分类；G0/G1/C 平均候选 2600.0/1056.2/208.7，后由 version 32 checkpoint 的 vectorize 规范化结果取代
