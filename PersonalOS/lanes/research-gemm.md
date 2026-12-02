@@ -4,11 +4,11 @@ title: Kernel-aware GEMM Expert Schedule Space
 role: main
 priority: P0
 status: active
-version: 35
-updated_at: 2026-12-01
+version: 36
+updated_at: 2026-12-02
 keywords: GEMM|BLIS|OpenBLAS|libxsmm|MLIR|Transform Dialect|BaCO|microkernel|packing|tiling|vectorization|search space|compatibility checker
 imports: infra.tooling#Current Blockers|thesis.writing#Current Chapter
-last_activity_at: 2026-12-01T10:41:45Z
+last_activity_at: 2026-12-02T11:35:25Z
 ---
 
 # Goal
@@ -25,7 +25,7 @@ last_activity_at: 2026-12-01T10:41:45Z
 
 # Current Checkpoint
 
-2026-12-01 研究项目已在独立本地工作目录完成首轮审核与先导实验，恢复前读取项目内研究状态。
+第二轮本地研究评审与反例复核已归档。
 
 # Verified Milestones
 
@@ -79,11 +79,11 @@ last_activity_at: 2026-12-01T10:41:45Z
 
 # Doing
 
-- 按本地研究任务书重新评审论文候选。
+- 本轮研究已收束，详细结论保存在本地独立研究目录。
 
 # Next
 
-1. 先读取本地 RESEARCH_STATE.md 及实验索引，核对本阶段结论和下一阶段资源边界。
+1. 恢复时读取本地 RESEARCH_STATE.md 中的证据门槛与恢复条件。
 
 # Current Blockers
 
@@ -138,6 +138,7 @@ last_activity_at: 2026-12-01T10:41:45Z
 
 # Recent Evidence
 
+- 2026-12-02T11:35:25Z — artifact: /home/jlq/project/thesis-research-20261201/RESEARCH_STATE.md @7996550
 - 2026-12-01T10:41:45Z — artifact: /home/jlq/project/thesis-research-20261201/RESEARCH_STATE.md
 - 2026-07-27T07:49:46Z — 五处题注占位已替换；第1至4章共11幅图由Python统一生成，manifest PASS；全文96页且无LaTeX错误、未定义引用或overfull box
 - 2026-07-27T07:49:46Z — artifact: /buddy-mlir/jlq/thesis/nwputhesis/build/graduate.pdf
@@ -146,4 +147,3 @@ last_activity_at: 2026-12-01T10:41:45Z
 - 2026-07-24T03:03:24Z — E2 C mean 208.7 to 104.4 and IR duplicates 0.500 to 0; E3 schema 31 intersection/34 union; E4 Cc=58.239 ms, sum Cs=531895.625 ms, LCB95 break-even=741587 cycles
 - 2026-07-24T03:03:24Z — artifact: /buddy-mlir/jlq@0a373a0c8:thesis/experiments/chapter6_contract_space_validation/reports/contract_space_validation_results.md
 - 2026-07-24T01:48:46Z — E1: 24/24 dangerous mutations handled with zero false accepts/rejects; E2: 93600 static classifications; E3: partial package reuse boundary; E4: no finite break-even on i9/K230 exact shapes
-- 2026-07-24T01:48:46Z — artifact: /buddy-mlir/jlq@0a373a0c8:thesis/experiments/chapter6_contract_space_validation/reports/contract_space_validation_results.md
