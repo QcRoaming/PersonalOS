@@ -5,7 +5,7 @@
 ## Global
 
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-03T01:50:56Z
+- State watermark: 2026-12-03T07:38:30Z
 - Canonical store: `private_git`
 - Remote repository: `QcRoaming/PersonalOS`
 
@@ -13,7 +13,7 @@
 
 | Lane | Role | Priority | Status | Last activity | Current checkpoint |
 |---|---|---:|---|---|---|
-| `research.kernel_aware_gemm` | main | P0 | active | 2026-12-02T11:35:25Z | 第二轮本地研究评审与反例复核已归档。 |
+| `research.kernel_aware_gemm` | main | P0 | active | 2026-12-03T07:38:30Z | 相邻种子的本地初筛与复现已归档，尚未变更正式选题。 |
 | `infra.tooling` | supporting | P1 | active | 2026-11-08T12:03:07Z | 2026-11-08 将 /home/jlq/project/thesis 首次上传至 GitHub 私有仓库 QcRoaming/thesis；main 指向 e787bbde5ac4489b78795d75b0e035741e7f265f。 |
 | `thesis.writing` | branch | P1 | active | 2026-12-03T01:50:56Z | 论文独立修订稿与核验材料已归档至本地。 |
 | `learning.inference` | independent | P2 | active | 2026-07-10 | 从 Transformers baseline 进入 vLLM 源码调试；框架学习尚未形成已验证的端到端修改实验。 |
@@ -37,7 +37,7 @@
 
 ## Main-line Next Actions
 
-1. 恢复时读取本地 RESEARCH_STATE.md 中的证据门槛与恢复条件。
+1. 在独立任务上核对验收需求和完整成本后再决定立题。
 
 ## Active Blockers
 
