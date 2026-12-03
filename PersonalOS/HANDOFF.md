@@ -7,7 +7,7 @@
 - Canonical repository: `QcRoaming/PersonalOS`
 - Repository subdirectory: `PersonalOS`
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-03T01:18:55Z
+- State watermark: 2026-12-03T01:50:56Z
 - Latest successful registered experiment: `thesis.chapter6_contract_space_validation`
 - Experiment completed at: `2026-07-24T06:03:58Z`
 
@@ -15,7 +15,7 @@
 
 | Lane | Last activity | Checkpoint | Doing | Next |
 |---|---|---|---|---|
-| `thesis.writing` | 2026-12-03T01:18:55Z | 学位论文送审材料评估已在本地研究目录归档。 | 核对本人培养信息并按本地评估修订送审稿。 | 恢复时先读本地硕士论文评估中的送审条件，再核对当届学院要求。 |
+| `thesis.writing` | 2026-12-03T01:50:56Z | 论文独立修订稿与核验材料已归档至本地。 | 据本人分工核验修订稿贡献表述。 | 从本地稿件主要贡献和第五章独立对照继续。 |
 | `research.kernel_aware_gemm` | 2026-12-02T11:35:25Z | 第二轮本地研究评审与反例复核已归档。 | 本轮研究已收束，详细结论保存在本地独立研究目录。 | 恢复时读取本地 RESEARCH_STATE.md 中的证据门槛与恢复条件。 |
 | `infra.tooling` | 2026-11-08T12:03:07Z | 2026-11-08 将 /home/jlq/project/thesis 首次上传至 GitHub 私有仓库 QcRoaming/thesis；main 指向 e787bbde5ac4489b78795d75b0e035741e7f265f。 | 重新确认当前 Docker 容器、镜像和实验 artifact 的有效状态。 | 为 Transform Dialect 实验建立一条可重复执行的环境检查命令和版本清单。 |
 | `skills.mcp` | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 | 在真实文本窗口和语音窗口验证导入触发、会话选择、触发点截断与覆盖级别。 | 重启 Codex CLI 或 VS Code Codex 扩展，并在真实文本/语音窗口、第二账号和第二设备完成端到端验收。 |

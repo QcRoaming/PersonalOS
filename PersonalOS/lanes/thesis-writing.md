@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 7
+version: 8
 updated_at: 2026-12-03
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-03T01:18:55Z
+last_activity_at: 2026-12-03T01:50:56Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-03T01:18:55Z
 
 # Doing
 
-- 核对本人培养信息并按本地评估修订送审稿。
+- 据本人分工核验修订稿贡献表述。
 
 # Next
 
-1. 恢复时先读本地硕士论文评估中的送审条件，再核对当届学院要求。
+1. 从本地稿件主要贡献和第五章独立对照继续。
 
 # Blockers
 
@@ -70,10 +70,11 @@ last_activity_at: 2026-12-03T01:18:55Z
 
 # Current Checkpoint
 
-学位论文送审材料评估已在本地研究目录归档。
+论文独立修订稿与核验材料已归档至本地。
 
 # Recent Evidence
 
+- 2026-12-03T01:50:56Z — artifact: /home/jlq/project/thesis-abi-revision-20261203/nwputhesis/build/graduate.pdf @c40684f23
 - 2026-12-03T01:18:55Z — artifact: /home/jlq/project/thesis-research-20261201/MASTERS_REVIEW_20261203.md @00d9582
 - 2026-10-17T11:30:08Z — /home/jlq/project/thesis/documents/interview/architecture_present_qa.json
 - 2026-10-17T11:30:08Z — artifact: /home/jlq/project/thesis/documents/interview/thesis_architecture_present.pdf
@@ -82,4 +83,3 @@ last_activity_at: 2026-12-03T01:18:55Z
 - 2026-10-17T11:16:15Z — artifact: /home/jlq/project/thesis/documents/interview/thesis_architecture.pdf
 - 2026-10-17T11:16:15Z — artifact: /home/jlq/project/thesis/documents/interview/talk_track.md
 - 2026-10-17T06:02:14Z — /home/jlq/project/thesis/documents/interview/architecture_layout_qa.json
-- 2026-10-17T06:02:14Z — /home/jlq/project/thesis/documents/reviews/masters_feasibility_2026-10-03.md
