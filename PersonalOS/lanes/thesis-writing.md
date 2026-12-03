@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 6
-updated_at: 2026-10-17
+version: 7
+updated_at: 2026-12-03
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-10-17T11:30:08Z
+last_activity_at: 2026-12-03T01:18:55Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-10-17T11:30:08Z
 
 # Doing
 
-- 使用精简展示版准备 AI 编译器面试，以完整编译链原图和讲稿作为技术备讲材料。
+- 核对本人培养信息并按本地评估修订送审稿。
 
 # Next
 
-1. 用展示版演练三分钟讲解，重点展开微内核接入与 ABI adapter；追问时切换完整原图、动态尾块案例及真实源码。
+1. 恢复时先读本地硕士论文评估中的送审条件，再核对当届学院要求。
 
 # Blockers
 
@@ -70,10 +70,11 @@ last_activity_at: 2026-10-17T11:30:08Z
 
 # Current Checkpoint
 
-2026-10-17 新增可直接面向面试官展示的编译链流程图，精简文字并突出微内核接入，提供独立 4K PNG/PDF/SVG 与绘图脚本；原图全部保留且哈希未变。
+学位论文送审材料评估已在本地研究目录归档。
 
 # Recent Evidence
 
+- 2026-12-03T01:18:55Z — artifact: /home/jlq/project/thesis-research-20261201/MASTERS_REVIEW_20261203.md @00d9582
 - 2026-10-17T11:30:08Z — /home/jlq/project/thesis/documents/interview/architecture_present_qa.json
 - 2026-10-17T11:30:08Z — artifact: /home/jlq/project/thesis/documents/interview/thesis_architecture_present.pdf
 - 2026-10-17T11:30:08Z — artifact: /home/jlq/project/thesis/documents/interview/thesis_architecture_present.png
@@ -82,5 +83,3 @@ last_activity_at: 2026-10-17T11:30:08Z
 - 2026-10-17T11:16:15Z — artifact: /home/jlq/project/thesis/documents/interview/talk_track.md
 - 2026-10-17T06:02:14Z — /home/jlq/project/thesis/documents/interview/architecture_layout_qa.json
 - 2026-10-17T06:02:14Z — /home/jlq/project/thesis/documents/reviews/masters_feasibility_2026-10-03.md
-- 2026-10-17T06:02:14Z — artifact: /home/jlq/project/thesis/documents/interview/thesis_architecture.pdf
-- 2026-10-17T06:02:14Z — artifact: /home/jlq/project/thesis/documents/interview/talk_track.md
