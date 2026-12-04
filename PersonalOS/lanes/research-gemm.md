@@ -4,11 +4,11 @@ title: Kernel-aware GEMM Expert Schedule Space
 role: main
 priority: P0
 status: active
-version: 38
-updated_at: 2026-12-03
+version: 39
+updated_at: 2026-12-04
 keywords: GEMM|BLIS|OpenBLAS|libxsmm|MLIR|Transform Dialect|BaCO|microkernel|packing|tiling|vectorization|search space|compatibility checker
 imports: infra.tooling#Current Blockers|thesis.writing#Current Chapter
-last_activity_at: 2026-12-03T09:34:03Z
+last_activity_at: 2026-12-04T01:03:29Z
 ---
 
 # Goal
@@ -25,7 +25,7 @@ last_activity_at: 2026-12-03T09:34:03Z
 
 # Current Checkpoint
 
-保留旧备选，本机 CPU/GPU 算子编译选题的源码、实测和干净重跑已本地归档。
+本机分割完整图与独立复测已归档；降低短轴 Softmax 独立立题优先级。
 
 # Verified Milestones
 
@@ -79,11 +79,11 @@ last_activity_at: 2026-12-03T09:34:03Z
 
 # Doing
 
-- 优先评估 CPU 短归约轴 Softmax 在真实概率导出流程中的价值。
+- 真实模型短轴与标签两个先导已完成，无任务在跑；FPRev 维持保留。
 
 # Next
 
-1. 固定真实 logits、线程与完整导出边界后测收益占比。
+1. 若扩展本机 MLIR 方向，先把实际 IREE 热点映射到 3×3 卷积并与 ORT 的同层同布局对照，验证编译可影响的开销。
 
 # Current Blockers
 
@@ -138,6 +138,7 @@ last_activity_at: 2026-12-03T09:34:03Z
 
 # Recent Evidence
 
+- 2026-12-04T01:03:29Z — artifact: /home/jlq/project/thesis-softmax-real-20261204/mlir-layout/real/REPORT.md @ a1069fe
 - 2026-12-03T09:34:03Z — artifact: /home/jlq/project/thesis-mlir-local-20261203/mlir-layout/REPORT.md @ b0894fd
 - 2026-12-03T07:38:30Z — artifact: /home/jlq/project/thesis-seed-20261203/seeds/DECISION.md @ dd00822
 - 2026-12-02T11:35:25Z — artifact: /home/jlq/project/thesis-research-20261201/RESEARCH_STATE.md @7996550
@@ -146,4 +147,3 @@ last_activity_at: 2026-12-03T09:34:03Z
 - 2026-07-27T07:49:46Z — artifact: /buddy-mlir/jlq/thesis/nwputhesis/build/graduate.pdf
 - 2026-07-24T06:04:50Z — 冻结 replay：8 workload x 5 seed x budget 25，共 40 run/1000 callback；最终 D90=0.1875、time-to-90=8.0、reached=0.925；旧 0.1964/11.5 保留为规范化前消融；无编译、无硬件重测
 - 2026-07-24T06:04:50Z — artifact: /buddy-mlir/jlq/thesis/experiments/chapter6_contract_space_validation/reports/contract_space_validation_results.md
-- 2026-07-24T03:03:24Z — E2 C mean 208.7 to 104.4 and IR duplicates 0.500 to 0; E3 schema 31 intersection/34 union; E4 Cc=58.239 ms, sum Cs=531895.625 ms, LCB95 break-even=741587 cycles
