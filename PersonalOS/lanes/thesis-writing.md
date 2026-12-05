@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 8
-updated_at: 2026-12-03
+version: 9
+updated_at: 2026-12-05
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-03T01:50:56Z
+last_activity_at: 2026-12-05T10:08:32Z
 ---
 
 # Goal
@@ -70,10 +70,12 @@ last_activity_at: 2026-12-03T01:50:56Z
 
 # Current Checkpoint
 
-论文独立修订稿与核验材料已归档至本地。
+2026-12-05 已在当前 thesis 工作区重绘并编译验证绪论图 1-1。
 
 # Recent Evidence
 
+- 2026-12-05T10:08:32Z — 用项目 Matplotlib 样式在 14.4 cm 版面重绘 L1 语义、L2 实现接纳、L3 排序与四条路径；原图保留。新版 PDF、可编辑 SVG、300/600 DPI PNG 通过字体、版面和编辑复验。XeLaTeX 阅读版 96 页，图 1-1 位于正文第 2 页。
+- 2026-12-05T10:08:32Z — artifact: /home/jlq/project/thesis/nwputhesis/content/figures/chapter1_microkernel_admissibility_redrawn.pdf
 - 2026-12-03T01:50:56Z — artifact: /home/jlq/project/thesis-abi-revision-20261203/nwputhesis/build/graduate.pdf @c40684f23
 - 2026-12-03T01:18:55Z — artifact: /home/jlq/project/thesis-research-20261201/MASTERS_REVIEW_20261203.md @00d9582
 - 2026-10-17T11:30:08Z — /home/jlq/project/thesis/documents/interview/architecture_present_qa.json
@@ -82,4 +84,3 @@ last_activity_at: 2026-12-03T01:50:56Z
 - 2026-10-17T11:16:15Z — /home/jlq/project/thesis/documents/interview/architecture_layout_qa.json
 - 2026-10-17T11:16:15Z — artifact: /home/jlq/project/thesis/documents/interview/thesis_architecture.pdf
 - 2026-10-17T11:16:15Z — artifact: /home/jlq/project/thesis/documents/interview/talk_track.md
-- 2026-10-17T06:02:14Z — /home/jlq/project/thesis/documents/interview/architecture_layout_qa.json
