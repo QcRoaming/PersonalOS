@@ -4,11 +4,11 @@ title: Development and Experiment Infrastructure
 role: supporting
 priority: P1
 status: active
-version: 10
-updated_at: 2026-11-08
+version: 11
+updated_at: 2026-12-05
 keywords: Docker|WSL|Conda|CUDA|torch|torchvision|container|容器|artifact|依赖|环境|QEMU|网络|代理|只读
 imports: none
-last_activity_at: 2026-11-08T12:03:07Z
+last_activity_at: 2026-12-05T10:01:28Z
 ---
 
 # Goal
@@ -17,7 +17,7 @@ last_activity_at: 2026-11-08T12:03:07Z
 
 # Current Checkpoint
 
-2026-11-08 将 /home/jlq/project/thesis 首次上传至 GitHub 私有仓库 QcRoaming/thesis；main 指向 e787bbde5ac4489b78795d75b0e035741e7f265f。
+2026-12-05 已建成并验证 WSL Ubuntu 24.04 项目内的 MLIR 论文绘图工具链。
 
 # Verified Milestones
 
@@ -65,6 +65,8 @@ last_activity_at: 2026-11-08T12:03:07Z
 
 # Recent Evidence
 
+- 2026-12-05T10:01:28Z — 项目使用 Ubuntu Python 3.12 + uv venv 与项目内 Ubuntu 原生绘图工具。锁记录均已用于干净目录重建。单栏、双栏各 14 图，合计 112 个 PDF、SVG 与 300/600 DPI PNG 通过批量校验。SVG 编辑回写与自定义 CSV 入口通过，系统 LLVM 18 和 Buddy-MLIR 21 的二进制校验和及 MLIR smoke test 前后一致。实验输入是合成测试数据。
+- 2026-12-05T10:01:28Z — artifact: /home/jlq/project/thesis/mlir-paper-figures/README.md
 - 2026-11-08T12:03:07Z — 首次提交包含 71836 个文件路径，嵌套仓库以含本地修改的普通文件快照纳入，未上传嵌套 Git 历史，原本地 Git 元数据保留；排除缓存与依赖忽略的可重建产物，保留实验记录和最终 PDF。原工作目录及从提交导出的干净副本均通过 make check（125 条证据引用、205 个源码快照文件及 i9/K230 校验清单）。GitHub API 确认私有、默认分支 main 和远端提交一致，本地工作区干净。
 - 2026-11-08T12:03:07Z — artifact: https://github.com/QcRoaming/thesis/commit/e787bbde5ac4489b78795d75b0e035741e7f265f
 - 2026-11-08T12:03:07Z — artifact: /home/jlq/project/thesis/GITHUB.md
@@ -73,5 +75,3 @@ last_activity_at: 2026-11-08T12:03:07Z
 - 2026-10-17T16:15:07Z — artifact: /home/jlq/project/buddygraph/打印文件夹/打印说明.md
 - 2026-10-17T16:15:07Z — artifact: /home/jlq/project/buddygraph/scripts/prepare_interview_print_pack.py
 - 2026-10-17T16:04:57Z — 新增 scripts/prepare_interview_print_pack.py；九个文件共 2284 行全文，9.5 pt 等宽字体、原始行号、长行续排、A4 纵向源码与横向框架图、PDF 书签和目录页码。提取九份 PDF 正文并忽略排版空白后与源代码逐字一致；A4 尺寸、嵌入字体、越界文本、来源哈希、框架图原样复制、文档链接和 git diff --check 通过。已目检目录、代码样张与全部 45 页缩略图。未添加 IR 或备用测试，未修改编译器源码、未重跑功能回归、未评定用户掌握程度。
-- 2026-10-17T16:04:57Z — artifact: /home/jlq/project/buddygraph/打印文件夹/00_直接打印_九份源码与框架图.pdf
-- 2026-10-17T16:04:57Z — artifact: /home/jlq/project/buddygraph/打印文件夹/打印说明.md
