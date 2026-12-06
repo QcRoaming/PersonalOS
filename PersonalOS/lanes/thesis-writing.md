@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 11
-updated_at: 2026-12-05
+version: 12
+updated_at: 2026-12-06
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-05T10:51:52Z
+last_activity_at: 2026-12-06T13:38:17Z
 ---
 
 # Goal
@@ -17,7 +17,7 @@ last_activity_at: 2026-12-05T10:51:52Z
 
 # Current Chapter
 
-当前完整稿为六章：第三章 Contract 建模，第四章空间生成与系统实现，第五章实验评估，第六章总结。已生成 96 页无空白隔页阅读版和保留奇数页起排的 108 页印刷版。2026-10-17 面试主图以 tensor matmul 到 CPU 运行的完整编译链展开，已有独立展示版（thesis_architecture_present，4K PNG/PDF/SVG）与完整备讲版，配套讲稿、动态边界例子及源码入口；原四模块总览与完整编译链原图均保留。
+2026-12-06 工作区已按大纲改写六章与中英文摘要，以 19×65×17 的 BLIS 调用及 XNNPACK、BLASFEO 的留出实验贯穿，阅读版 72 页、印刷版 84 页。本人贡献按照作者给出的暂定分工口径表述，保留上游职责。2026-10-17 面试主图以 tensor matmul 到 CPU 运行的完整编译链展开，已有独立展示版（thesis_architecture_present，4K PNG/PDF/SVG）与完整备讲版，配套讲稿、动态边界例子及源码入口；原四模块总览与完整编译链原图均保留。
 
 # Verified Milestones
 
@@ -37,16 +37,15 @@ last_activity_at: 2026-12-05T10:51:52Z
 
 # Doing
 
-- 依据大纲准备重写实验章，作者实际分工待核实。
+- 现稿可供导师预审，分工依作者本轮暂定口径。
 
 # Next
 
-1. 先整理第五章两张主表：独立接入的冻结顺序与手写对照，以及同核消融与优化整库对照。
+1. 按导师或作者对个人贡献的核实意见修订，再据学籍及当届要求核准封面并检查匿名定稿。
 
 # Blockers
 
 - 送审信息仍未齐全：学号、作者、导师、实际提交日期，以及对应阶段的委员会、科研情况和签名需要真实资料。
-- 第五章 checker 耗时 1.257/8.69 微秒与现存 E2 汇总 1.183/6.112 微秒不一致，需确定冻结来源并统一。
 - 附录的 artifact 归档获取方式仍待落实。既有 i9 与物理 K230 结果已完成，不再列为待运行硬件实验。
 
 # Decisions
@@ -70,10 +69,13 @@ last_activity_at: 2026-12-05T10:51:52Z
 
 # Current Checkpoint
 
-已完成现稿六章大修大纲，以实测动态 BLIS 调用和两次冻结接入重排论证。
+已按大纲完成六章及中英文摘要的第一轮实质改写，阅读版与印刷版均通过构建。
 
 # Recent Evidence
 
+- 2026-12-06T13:38:17Z — 阅读版 72 页、印刷版 84 页，最终日志无未解析引用、缺字或越界框。新编译的方阵对照与归档逐字节一致，两种 beta 均为保留映射 0/16、去映射 15/16。第五章 checker 数值已统一到 e2_summary.json。
+- 2026-12-06T13:38:17Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
+- 2026-12-06T13:38:17Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/chapter5.tex
 - 2026-12-05T10:51:52Z — 大纲对照当前主工作区、12 月 3 日修订底稿和冻结结果，核验 19×65×17 的三条路径耗时以及 BLASFEO 去映射错误计数。本次产物为写作规划。
 - 2026-12-05T10:51:52Z — artifact: /home/jlq/project/thesis/documents/planning/学位论文大修大纲.md
 - 2026-12-05T10:38:35Z — 图中从 BLIS/OpenBLAS 字段事实引出 Contract 和 Performance Profile 两条支路，连接调优器选点、Transform 驱动的真实执行和 RQ1–RQ4。新版图 1-2 在阅读版预览正文第 10 页；矢量字体、SVG 编辑、文字布局、PNG 双分辨率及灰度页面均已检查。
@@ -81,6 +83,3 @@ last_activity_at: 2026-12-05T10:51:52Z
 - 2026-12-05T10:08:32Z — 用项目 Matplotlib 样式在 14.4 cm 版面重绘 L1 语义、L2 实现接纳、L3 排序与四条路径；原图保留。新版 PDF、可编辑 SVG、300/600 DPI PNG 通过字体、版面和编辑复验。XeLaTeX 阅读版 96 页，图 1-1 位于正文第 2 页。
 - 2026-12-05T10:08:32Z — artifact: /home/jlq/project/thesis/nwputhesis/content/figures/chapter1_microkernel_admissibility_redrawn.pdf
 - 2026-12-03T01:50:56Z — artifact: /home/jlq/project/thesis-abi-revision-20261203/nwputhesis/build/graduate.pdf @c40684f23
-- 2026-12-03T01:18:55Z — artifact: /home/jlq/project/thesis-research-20261201/MASTERS_REVIEW_20261203.md @00d9582
-- 2026-10-17T11:30:08Z — /home/jlq/project/thesis/documents/interview/architecture_present_qa.json
-- 2026-10-17T11:30:08Z — artifact: /home/jlq/project/thesis/documents/interview/thesis_architecture_present.pdf
