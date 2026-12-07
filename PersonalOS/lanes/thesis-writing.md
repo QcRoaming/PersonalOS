@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 13
+version: 14
 updated_at: 2026-12-07
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-07T01:04:15Z
+last_activity_at: 2026-12-07T02:16:28Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-07T01:04:15Z
 
 # Doing
 
-- 现稿可供导师预审，分工依作者本轮暂定口径。
+- 已按范文对读完成结构与行文改稿，阅读版和印刷版可供导师审阅。
 
 # Next
 
-1. 按导师或作者对个人贡献的核实意见修订，再据学籍及当届要求核准封面并检查匿名定稿。
+1. 请导师复核贡献范围及核心章节，作者核准本人分工与学籍信息后准备匿名送审版。
 
 # Blockers
 
@@ -69,10 +69,13 @@ last_activity_at: 2026-12-07T01:04:15Z
 
 # Current Checkpoint
 
-已形成七篇优硕的语言组织对读，逐篇定位绪论、方法、实验与总结，附现稿同一方阵对照的试写。
+依据七篇优硕重写中英文摘要与六章正文，面板源码和实际调用前移，评价公式回到第五章的实验证据，形成69页阅读版与80页印刷版。
 
 # Recent Evidence
 
+- 2026-12-07T02:16:28Z — 两版 XeLaTeX 编译成功，未见未定义引用、缺字或行溢出；核对六章书签、摘要分页、关键页面及印刷版章节起排。归档的数值对照与计时汇总复核、make check 通过。
+- 2026-12-07T02:16:28Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
+- 2026-12-07T02:16:28Z — artifact: /home/jlq/project/thesis/documents/reviews/七篇优硕论文的语言组织规律.md
 - 2026-12-07T01:04:15Z — 核对七篇中文摘要的分项写法与量化口径，并按纸面页码回查。复核优硕7第69页表6-3，确认两件工件的误差方向与正文表述相反，已在对读报告更正此前引用。
 - 2026-12-07T01:04:15Z — artifact: /home/jlq/project/thesis/documents/reviews/七篇优硕论文的语言组织规律.md
 - 2026-12-06T13:38:17Z — 阅读版 72 页、印刷版 84 页，最终日志无未解析引用、缺字或越界框。新编译的方阵对照与归档逐字节一致，两种 beta 均为保留映射 0/16、去映射 15/16。第五章 checker 数值已统一到 e2_summary.json。
@@ -80,6 +83,3 @@ last_activity_at: 2026-12-07T01:04:15Z
 - 2026-12-06T13:38:17Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/chapter5.tex
 - 2026-12-05T10:51:52Z — 大纲对照当前主工作区、12 月 3 日修订底稿和冻结结果，核验 19×65×17 的三条路径耗时以及 BLASFEO 去映射错误计数。本次产物为写作规划。
 - 2026-12-05T10:51:52Z — artifact: /home/jlq/project/thesis/documents/planning/学位论文大修大纲.md
-- 2026-12-05T10:38:35Z — 图中从 BLIS/OpenBLAS 字段事实引出 Contract 和 Performance Profile 两条支路，连接调优器选点、Transform 驱动的真实执行和 RQ1–RQ4。新版图 1-2 在阅读版预览正文第 10 页；矢量字体、SVG 编辑、文字布局、PNG 双分辨率及灰度页面均已检查。
-- 2026-12-05T10:38:35Z — artifact: /home/jlq/project/thesis/nwputhesis/content/figures/chapter1_research_route_redrawn.pdf
-- 2026-12-05T10:08:32Z — 用项目 Matplotlib 样式在 14.4 cm 版面重绘 L1 语义、L2 实现接纳、L3 排序与四条路径；原图保留。新版 PDF、可编辑 SVG、300/600 DPI PNG 通过字体、版面和编辑复验。XeLaTeX 阅读版 96 页，图 1-1 位于正文第 2 页。
