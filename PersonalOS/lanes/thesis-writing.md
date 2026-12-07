@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 12
-updated_at: 2026-12-06
+version: 13
+updated_at: 2026-12-07
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-06T13:38:17Z
+last_activity_at: 2026-12-07T01:04:15Z
 ---
 
 # Goal
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-06T13:38:17Z
 
 # Current Checkpoint
 
-已按大纲完成六章及中英文摘要的第一轮实质改写，阅读版与印刷版均通过构建。
+已形成七篇优硕的语言组织对读，逐篇定位绪论、方法、实验与总结，附现稿同一方阵对照的试写。
 
 # Recent Evidence
 
+- 2026-12-07T01:04:15Z — 核对七篇中文摘要的分项写法与量化口径，并按纸面页码回查。复核优硕7第69页表6-3，确认两件工件的误差方向与正文表述相反，已在对读报告更正此前引用。
+- 2026-12-07T01:04:15Z — artifact: /home/jlq/project/thesis/documents/reviews/七篇优硕论文的语言组织规律.md
 - 2026-12-06T13:38:17Z — 阅读版 72 页、印刷版 84 页，最终日志无未解析引用、缺字或越界框。新编译的方阵对照与归档逐字节一致，两种 beta 均为保留映射 0/16、去映射 15/16。第五章 checker 数值已统一到 e2_summary.json。
 - 2026-12-06T13:38:17Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-06T13:38:17Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/chapter5.tex
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-06T13:38:17Z
 - 2026-12-05T10:38:35Z — 图中从 BLIS/OpenBLAS 字段事实引出 Contract 和 Performance Profile 两条支路，连接调优器选点、Transform 驱动的真实执行和 RQ1–RQ4。新版图 1-2 在阅读版预览正文第 10 页；矢量字体、SVG 编辑、文字布局、PNG 双分辨率及灰度页面均已检查。
 - 2026-12-05T10:38:35Z — artifact: /home/jlq/project/thesis/nwputhesis/content/figures/chapter1_research_route_redrawn.pdf
 - 2026-12-05T10:08:32Z — 用项目 Matplotlib 样式在 14.4 cm 版面重绘 L1 语义、L2 实现接纳、L3 排序与四条路径；原图保留。新版 PDF、可编辑 SVG、300/600 DPI PNG 通过字体、版面和编辑复验。XeLaTeX 阅读版 96 页，图 1-1 位于正文第 2 页。
-- 2026-12-05T10:08:32Z — artifact: /home/jlq/project/thesis/nwputhesis/content/figures/chapter1_microkernel_admissibility_redrawn.pdf
-- 2026-12-03T01:50:56Z — artifact: /home/jlq/project/thesis-abi-revision-20261203/nwputhesis/build/graduate.pdf @c40684f23
