@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 14
-updated_at: 2026-12-07
+version: 15
+updated_at: 2026-12-10
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-07T02:16:28Z
+last_activity_at: 2026-12-10T08:22:21Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-07T02:16:28Z
 
 # Doing
 
-- 已按范文对读完成结构与行文改稿，阅读版和印刷版可供导师审阅。
+- 本轮修订稿已交付，待作者和导师核对署名、分工、学院及申报材料。
 
 # Next
 
-1. 请导师复核贡献范围及核心章节，作者核准本人分工与学籍信息后准备匿名送审版。
+1. 作者按学籍和本届学院通知确认培养信息、匿名要求及真实在学成果，导师复核三项贡献的适用范围。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-07T02:16:28Z
 
 # Current Checkpoint
 
-依据七篇优硕重写中英文摘要与六章正文，面板源码和实际调用前移，评价公式回到第五章的实验证据，形成69页阅读版与80页印刷版。
+2026-12-10 完成六章及附录的全文语言与证据修订，按开工标签验证补丁并交付78页阅读版。
 
 # Recent Evidence
 
+- 2026-12-10T08:22:21Z — 未改题名与中英文摘要，未重跑硬件。核出36任务35尺寸、i7摊销19任务18尺寸、741588个合成周期以及IR自比与跨开关比较的不同口径。XeLaTeX与Biber成功，引用与缺字检查通过，make check PASS。四幅矢量图嵌入核验通过，17个变更文件的补丁已在基线还原校验。
+- 2026-12-10T08:22:21Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-07T02:16:28Z — 两版 XeLaTeX 编译成功，未见未定义引用、缺字或行溢出；核对六章书签、摘要分页、关键页面及印刷版章节起排。归档的数值对照与计时汇总复核、make check 通过。
 - 2026-12-07T02:16:28Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-07T02:16:28Z — artifact: /home/jlq/project/thesis/documents/reviews/七篇优硕论文的语言组织规律.md
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-07T02:16:28Z
 - 2026-12-06T13:38:17Z — 阅读版 72 页、印刷版 84 页，最终日志无未解析引用、缺字或越界框。新编译的方阵对照与归档逐字节一致，两种 beta 均为保留映射 0/16、去映射 15/16。第五章 checker 数值已统一到 e2_summary.json。
 - 2026-12-06T13:38:17Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-06T13:38:17Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/chapter5.tex
-- 2026-12-05T10:51:52Z — 大纲对照当前主工作区、12 月 3 日修订底稿和冻结结果，核验 19×65×17 的三条路径耗时以及 BLASFEO 去映射错误计数。本次产物为写作规划。
-- 2026-12-05T10:51:52Z — artifact: /home/jlq/project/thesis/documents/planning/学位论文大修大纲.md
