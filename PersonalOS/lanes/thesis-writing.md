@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 15
+version: 16
 updated_at: 2026-12-10
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-10T08:22:21Z
+last_activity_at: 2026-12-10T10:50:23Z
 ---
 
 # Goal
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-10T08:22:21Z
 
 # Current Checkpoint
 
-2026-12-10 完成六章及附录的全文语言与证据修订，按开工标签验证补丁并交付78页阅读版。
+2026-12-10 对照学校2025版Word原件完成排版核查，当前阅读版与印刷版均未全部符合指南。
 
 # Recent Evidence
 
+- 2026-12-10T10:50:23Z — 隔离重编80页阅读版和92页印刷版，与Word原生样页和PDF实测对照。印刷版奇数起排通过；两版共有上下版心偏移、9幅图明显小于七号、7/25张表未通栏及4张跨页表续排问题。两份已有PDF均滞后；名单、致谢、在学成果与签署材料仍待落实。
+- 2026-12-10T10:50:23Z — artifact: /home/jlq/project/thesis/documents/reviews/2026-12-10_研究生学位论文排版核查.md
 - 2026-12-10T08:22:21Z — 未改题名与中英文摘要，未重跑硬件。核出36任务35尺寸、i7摊销19任务18尺寸、741588个合成周期以及IR自比与跨开关比较的不同口径。XeLaTeX与Biber成功，引用与缺字检查通过，make check PASS。四幅矢量图嵌入核验通过，17个变更文件的补丁已在基线还原校验。
 - 2026-12-10T08:22:21Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-07T02:16:28Z — 两版 XeLaTeX 编译成功，未见未定义引用、缺字或行溢出；核对六章书签、摘要分页、关键页面及印刷版章节起排。归档的数值对照与计时汇总复核、make check 通过。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-10T08:22:21Z
 - 2026-12-07T01:04:15Z — 核对七篇中文摘要的分项写法与量化口径，并按纸面页码回查。复核优硕7第69页表6-3，确认两件工件的误差方向与正文表述相反，已在对读报告更正此前引用。
 - 2026-12-07T01:04:15Z — artifact: /home/jlq/project/thesis/documents/reviews/七篇优硕论文的语言组织规律.md
 - 2026-12-06T13:38:17Z — 阅读版 72 页、印刷版 84 页，最终日志无未解析引用、缺字或越界框。新编译的方阵对照与归档逐字节一致，两种 beta 均为保留映射 0/16、去映射 15/16。第五章 checker 数值已统一到 e2_summary.json。
-- 2026-12-06T13:38:17Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-06T13:38:17Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/chapter5.tex
