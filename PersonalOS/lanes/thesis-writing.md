@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 17
-updated_at: 2026-12-10
+version: 18
+updated_at: 2026-12-11
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-10T11:12:57Z
+last_activity_at: 2026-12-11T00:37:50Z
 ---
 
 # Goal
@@ -69,10 +69,13 @@ last_activity_at: 2026-12-10T11:12:57Z
 
 # Current Checkpoint
 
-已建立含论文正文与图件的独立 2025 指南排版副本。根目录通过 FORMAT 选择旧版与新版，默认旧版。
+按用户指定的优硕样页校准 2025 版绪论和各章标题。标题数字改为 Times New Roman，节号分隔点保留黑体半字宽，章首整体下移约 14 磅。
 
 # Recent Evidence
 
+- 2026-12-11T00:37:50Z — 参考压缩包《优秀硕士学位论文1.pdf》第19页章题、首节、正文首行基线为107.81、147.65、167.57磅。新版98页，绪论第21页实测107.96、147.76、167.76磅。六章同一章首基线，39项图表交叉引用顺序验证通过。
+- 2026-12-11T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis-2025/build/graduate.pdf
+- 2026-12-11T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis-2025/build/绪论标题对照.png
 - 2026-12-10T11:12:57Z — 原目录第二章新修订已合入副本。重新编译后旧版阅读稿 81 页、印刷稿 94 页；新版 98 页，六章及参考文献、附录均从奇数页开始。14 幅正文插图均为 135 × 90 mm，最小图字 5.64 磅，25 张表均为 160 mm，39 个图表均先引用再排出。make check 通过。
 - 2026-12-10T11:12:57Z — artifact: /home/jlq/project/thesis/nwputhesis-2025/build/graduate.pdf
 - 2026-12-10T11:12:57Z — artifact: /home/jlq/project/thesis/nwputhesis-2025/README.md
@@ -80,6 +83,3 @@ last_activity_at: 2026-12-10T11:12:57Z
 - 2026-12-10T10:50:23Z — artifact: /home/jlq/project/thesis/documents/reviews/2026-12-10_研究生学位论文排版核查.md
 - 2026-12-10T08:22:21Z — 未改题名与中英文摘要，未重跑硬件。核出36任务35尺寸、i7摊销19任务18尺寸、741588个合成周期以及IR自比与跨开关比较的不同口径。XeLaTeX与Biber成功，引用与缺字检查通过，make check PASS。四幅矢量图嵌入核验通过，17个变更文件的补丁已在基线还原校验。
 - 2026-12-10T08:22:21Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-07T02:16:28Z — 两版 XeLaTeX 编译成功，未见未定义引用、缺字或行溢出；核对六章书签、摘要分页、关键页面及印刷版章节起排。归档的数值对照与计时汇总复核、make check 通过。
-- 2026-12-07T02:16:28Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-07T02:16:28Z — artifact: /home/jlq/project/thesis/documents/reviews/七篇优硕论文的语言组织规律.md
