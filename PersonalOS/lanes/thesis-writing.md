@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 18
-updated_at: 2026-12-11
+version: 19
+updated_at: 2026-12-14
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-11T00:37:50Z
+last_activity_at: 2026-12-13T22:25:50Z
 ---
 
 # Goal
@@ -37,11 +37,12 @@ last_activity_at: 2026-12-11T00:37:50Z
 
 # Doing
 
-- 本轮修订稿已交付，待作者和导师核对署名、分工、学院及申报材料。
+- 已交付候选稿，等待作者与导师核对，勿自动合并或公开发布。
 
 # Next
 
-1. 由作者在所选版本中核实并填写个人信息、答辩名单、致谢、在学成果、辅助内容标识及亲签声明。
+1. 继续修订时从本机交付目录的说明和进度恢复，先核对作者采用的版本。
+2. 由作者复核补充分析、署名、学院送审要求、工具使用标识以及个人材料。
 
 # Blockers
 
@@ -69,10 +70,11 @@ last_activity_at: 2026-12-11T00:37:50Z
 
 # Current Checkpoint
 
-按用户指定的优硕样页校准 2025 版绪论和各章标题。标题数字改为 Times New Roman，节号分隔点保留黑体半字宽，章首整体下移约 14 磅。
+第三轮全文、制图、数据与排版复核已完成。作者审阅候选为独立工作区最近一次交付的 reader 稿，正式工程保持原状。完整记录仅存本机和指定的私有审阅位置。
 
 # Recent Evidence
 
+- 2026-12-13T22:25:50Z — 在独立副本验证源码、重画、各版本读回、逐页检查和审阅材料。原工作树开始与结束时清单相同。
 - 2026-12-11T00:37:50Z — 参考压缩包《优秀硕士学位论文1.pdf》第19页章题、首节、正文首行基线为107.81、147.65、167.57磅。新版98页，绪论第21页实测107.96、147.76、167.76磅。六章同一章首基线，39项图表交叉引用顺序验证通过。
 - 2026-12-11T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis-2025/build/graduate.pdf
 - 2026-12-11T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis-2025/build/绪论标题对照.png
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-11T00:37:50Z
 - 2026-12-10T11:12:57Z — artifact: /home/jlq/project/thesis/nwputhesis-2025/README.md
 - 2026-12-10T10:50:23Z — 隔离重编80页阅读版和92页印刷版，与Word原生样页和PDF实测对照。印刷版奇数起排通过；两版共有上下版心偏移、9幅图明显小于七号、7/25张表未通栏及4张跨页表续排问题。两份已有PDF均滞后；名单、致谢、在学成果与签署材料仍待落实。
 - 2026-12-10T10:50:23Z — artifact: /home/jlq/project/thesis/documents/reviews/2026-12-10_研究生学位论文排版核查.md
-- 2026-12-10T08:22:21Z — 未改题名与中英文摘要，未重跑硬件。核出36任务35尺寸、i7摊销19任务18尺寸、741588个合成周期以及IR自比与跨开关比较的不同口径。XeLaTeX与Biber成功，引用与缺字检查通过，make check PASS。四幅矢量图嵌入核验通过，17个变更文件的补丁已在基线还原校验。
-- 2026-12-10T08:22:21Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
