@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 29
+version: 30
 updated_at: 2026-12-14
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-14T11:16:17Z
+last_activity_at: 2026-12-14T11:35:46Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-14T11:16:17Z
 
 # Doing
 
-- 仅独立副本插图，未编译全文。
+- 未更换插图或修改正文。
 
 # Next
 
-1. 等待作者审阅。
+1. 等待作者决定是否保留图 2-3。
 
 # Blockers
 
@@ -69,10 +69,11 @@ last_activity_at: 2026-12-14T11:16:17Z
 
 # Current Checkpoint
 
-第三章新增总体框架和候选判定流程两幅图，已核对分支和矢量导出。
+图 2-3 的重绘备选已单独保存，建议用已有地址等式及简短说明代替插图。
 
 # Recent Evidence
 
+- 2026-12-14T11:35:46Z — 图 2-3 本地预览与校验记录。
 - 2026-12-14T11:16:17Z — 本地预览、插图源和检查记录。
 - 2026-12-14T10:59:20Z — 单图和本地尺寸检查记录。
 - 2026-12-14T10:51:10Z — 本地单图预览、源和衔接核验记录。
@@ -81,4 +82,3 @@ last_activity_at: 2026-12-14T11:16:17Z
 - 2026-12-14T08:47:41Z — 已检查两幅图和相邻页面，交换目录阅读版与本次构建逐字节一致。
 - 2026-12-14T08:24:42Z — 已检查调度操作与载荷的对应、调用计数、灰度和图源复现。
 - 2026-12-14T08:15:26Z — 已核对编译链与两处调用、写回范围和灰度效果。原工程与已有提交不变。
-- 2026-12-14T05:31:53Z — 已验证备份、生成物、逐页版面和交付后的独立复编。详细依据与个人信息限本机及获授权的复审范围。
