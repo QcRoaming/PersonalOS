@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 24
+version: 25
 updated_at: 2026-12-14
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-14T08:47:41Z
+last_activity_at: 2026-12-14T10:31:45Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-14T08:47:41Z
 
 # Doing
 
-- 供作者审阅。正式工程、旧交付与原始实验保留原状。
+- 等待作者单图审阅，阅读版维持上次编译状态。
 
 # Next
 
-1. 按作者后续审阅意见处理。
+1. 按作者后续指令继续，保护其另存的工作副本。
 
 # Blockers
 
@@ -69,10 +69,11 @@ last_activity_at: 2026-12-14T08:47:41Z
 
 # Current Checkpoint
 
-已按作者要求将两幅重绘图和此前第二章的局部修订编入独立副本，阅读版已更新。
+独立副本已按作者意见修正图 2-2 的分段取数范围，核对过矢量图与渲染结果。
 
 # Recent Evidence
 
+- 2026-12-14T10:31:45Z — 本地单图预览与 fig22 检查记录。
 - 2026-12-14T08:47:41Z — 已检查两幅图和相邻页面，交换目录阅读版与本次构建逐字节一致。
 - 2026-12-14T08:24:42Z — 已检查调度操作与载荷的对应、调用计数、灰度和图源复现。
 - 2026-12-14T08:15:26Z — 已核对编译链与两处调用、写回范围和灰度效果。原工程与已有提交不变。
@@ -81,4 +82,3 @@ last_activity_at: 2026-12-14T08:47:41Z
 - 2026-12-13T22:25:50Z — 在独立副本验证源码、重画、各版本读回、逐页检查和审阅材料。原工作树开始与结束时清单相同。
 - 2026-12-11T00:37:50Z — 参考压缩包《优秀硕士学位论文1.pdf》第19页章题、首节、正文首行基线为107.81、147.65、167.57磅。新版98页，绪论第21页实测107.96、147.76、167.76磅。六章同一章首基线，39项图表交叉引用顺序验证通过。
 - 2026-12-11T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis-2025/build/graduate.pdf
-- 2026-12-11T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis-2025/build/绪论标题对照.png
