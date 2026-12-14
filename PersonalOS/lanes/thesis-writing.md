@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 31
+version: 32
 updated_at: 2026-12-14
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-14T11:39:56Z
+last_activity_at: 2026-12-14T11:55:25Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-14T11:39:56Z
 
 # Doing
 
-- 109 页，图目录及正文第 14 至 16 页已目检，编译日志无警告。
+- 原生矢量图源和对应说明补丁已单独交付，未替换正文或编译。
 
 # Next
 
-1. 等待作者审阅阅读版。
+1. 等待作者审阅图 4-3。
 
 # Blockers
 
@@ -69,10 +69,11 @@ last_activity_at: 2026-12-14T11:39:56Z
 
 # Current Checkpoint
 
-作者确认删除图 2-3。在 175018 工作副本中留存式后说明，阅读版已编译并同步。
+图 4-3 建议保留。用 Visio 重绘面板复用及两段调用次序，核对了全部 32 个微块调用位置。
 
 # Recent Evidence
 
+- 2026-12-14T11:55:25Z — 本地 Visio 回读校验、调用清单、图前说明及图题补丁。
 - 2026-12-14T11:39:56Z — 本地备份、差异及校验日志。
 - 2026-12-14T11:35:46Z — 图 2-3 本地预览与校验记录。
 - 2026-12-14T11:16:17Z — 本地预览、插图源和检查记录。
@@ -81,4 +82,3 @@ last_activity_at: 2026-12-14T11:39:56Z
 - 2026-12-14T10:35:57Z — 本地单图预览和着色核验记录。
 - 2026-12-14T10:31:45Z — 本地单图预览与 fig22 检查记录。
 - 2026-12-14T08:47:41Z — 已检查两幅图和相邻页面，交换目录阅读版与本次构建逐字节一致。
-- 2026-12-14T08:24:42Z — 已检查调度操作与载荷的对应、调用计数、灰度和图源复现。
