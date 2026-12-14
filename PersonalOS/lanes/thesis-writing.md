@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 23
+version: 24
 updated_at: 2026-12-14
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-14T08:24:42Z
+last_activity_at: 2026-12-14T08:47:41Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-14T08:24:42Z
 
 # Doing
 
-- 停在图 4-2 审阅，未改动正式工程及交换稿。
+- 供作者审阅。正式工程、旧交付与原始实验保留原状。
 
 # Next
 
-1. 由作者决定后续需看的图或页面。
+1. 按作者后续审阅意见处理。
 
 # Blockers
 
@@ -69,10 +69,11 @@ last_activity_at: 2026-12-14T08:24:42Z
 
 # Current Checkpoint
 
-独立副本中的编译过程与运行时调用已经连成一幅图。保留此前版本。单图预览尚未编入论文阅读版。
+已按作者要求将两幅重绘图和此前第二章的局部修订编入独立副本，阅读版已更新。
 
 # Recent Evidence
 
+- 2026-12-14T08:47:41Z — 已检查两幅图和相邻页面，交换目录阅读版与本次构建逐字节一致。
 - 2026-12-14T08:24:42Z — 已检查调度操作与载荷的对应、调用计数、灰度和图源复现。
 - 2026-12-14T08:15:26Z — 已核对编译链与两处调用、写回范围和灰度效果。原工程与已有提交不变。
 - 2026-12-14T05:31:53Z — 已验证备份、生成物、逐页版面和交付后的独立复编。详细依据与个人信息限本机及获授权的复审范围。
@@ -81,4 +82,3 @@ last_activity_at: 2026-12-14T08:24:42Z
 - 2026-12-11T00:37:50Z — 参考压缩包《优秀硕士学位论文1.pdf》第19页章题、首节、正文首行基线为107.81、147.65、167.57磅。新版98页，绪论第21页实测107.96、147.76、167.76磅。六章同一章首基线，39项图表交叉引用顺序验证通过。
 - 2026-12-11T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis-2025/build/graduate.pdf
 - 2026-12-11T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis-2025/build/绪论标题对照.png
-- 2026-12-10T11:12:57Z — 原目录第二章新修订已合入副本。重新编译后旧版阅读稿 81 页、印刷稿 94 页；新版 98 页，六章及参考文献、附录均从奇数页开始。14 幅正文插图均为 135 × 90 mm，最小图字 5.64 磅，25 张表均为 160 mm，39 个图表均先引用再排出。make check 通过。
