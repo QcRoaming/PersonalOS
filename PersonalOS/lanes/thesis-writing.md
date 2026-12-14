@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 28
+version: 29
 updated_at: 2026-12-14
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-14T10:59:20Z
+last_activity_at: 2026-12-14T11:16:17Z
 ---
 
 # Goal
@@ -37,7 +37,7 @@ last_activity_at: 2026-12-14T10:59:20Z
 
 # Doing
 
-- 当前为独立副本单图预览，未编译全文。
+- 仅独立副本插图，未编译全文。
 
 # Next
 
@@ -69,10 +69,11 @@ last_activity_at: 2026-12-14T10:59:20Z
 
 # Current Checkpoint
 
-按作者意见更正单图分块关系。已从导出矢量图核对共享维度、放大范围和输出块形状。
+第三章新增总体框架和候选判定流程两幅图，已核对分支和矢量导出。
 
 # Recent Evidence
 
+- 2026-12-14T11:16:17Z — 本地预览、插图源和检查记录。
 - 2026-12-14T10:59:20Z — 单图和本地尺寸检查记录。
 - 2026-12-14T10:51:10Z — 本地单图预览、源和衔接核验记录。
 - 2026-12-14T10:35:57Z — 本地单图预览和着色核验记录。
@@ -81,4 +82,3 @@ last_activity_at: 2026-12-14T10:59:20Z
 - 2026-12-14T08:24:42Z — 已检查调度操作与载荷的对应、调用计数、灰度和图源复现。
 - 2026-12-14T08:15:26Z — 已核对编译链与两处调用、写回范围和灰度效果。原工程与已有提交不变。
 - 2026-12-14T05:31:53Z — 已验证备份、生成物、逐页版面和交付后的独立复编。详细依据与个人信息限本机及获授权的复审范围。
-- 2026-12-14T01:58:44Z — 已保留新旧批次的原始观测与计算过程。完整论文和检查细节只保存在授权目录。
