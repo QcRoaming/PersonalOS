@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 21
+version: 22
 updated_at: 2026-12-14
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-14T05:31:53Z
+last_activity_at: 2026-12-14T08:15:26Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-14T05:31:53Z
 
 # Doing
 
-- 等待主审对本轮候选稿的验收。署名稿与复审稿分开保管。
+- 按作者要求停在单图审阅，交换目录保留上一版。
 
 # Next
 
-1. 收到新意见后，以对应的最新本机署名副本另建工作目录，保留经核实的生成器和实测记录。
+1. 后续操作以作者选定的插图与审阅意见为准。
 
 # Blockers
 
@@ -69,10 +69,11 @@ last_activity_at: 2026-12-14T05:31:53Z
 
 # Current Checkpoint
 
-综合修订候选稿已从独立副本完成并送交主审。起稿及正式工程保持不变。作者与导师等基本字段已提供，提交前仍需核对封面、签署与阶段性材料。
+上轮综合修订稿已经交付。在独立副本完成两幅插图的单图预览，保留原图和可编辑源，尚未编入整本阅读稿。
 
 # Recent Evidence
 
+- 2026-12-14T08:15:26Z — 已核对编译链与两处调用、写回范围和灰度效果。原工程与已有提交不变。
 - 2026-12-14T05:31:53Z — 已验证备份、生成物、逐页版面和交付后的独立复编。详细依据与个人信息限本机及获授权的复审范围。
 - 2026-12-14T01:58:44Z — 已保留新旧批次的原始观测与计算过程。完整论文和检查细节只保存在授权目录。
 - 2026-12-13T22:25:50Z — 在独立副本验证源码、重画、各版本读回、逐页检查和审阅材料。原工作树开始与结束时清单相同。
@@ -81,4 +82,3 @@ last_activity_at: 2026-12-14T05:31:53Z
 - 2026-12-11T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis-2025/build/绪论标题对照.png
 - 2026-12-10T11:12:57Z — 原目录第二章新修订已合入副本。重新编译后旧版阅读稿 81 页、印刷稿 94 页；新版 98 页，六章及参考文献、附录均从奇数页开始。14 幅正文插图均为 135 × 90 mm，最小图字 5.64 磅，25 张表均为 160 mm，39 个图表均先引用再排出。make check 通过。
 - 2026-12-10T11:12:57Z — artifact: /home/jlq/project/thesis/nwputhesis-2025/build/graduate.pdf
-- 2026-12-10T11:12:57Z — artifact: /home/jlq/project/thesis/nwputhesis-2025/README.md
