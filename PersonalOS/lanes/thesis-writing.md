@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 32
-updated_at: 2026-12-14
+version: 33
+updated_at: 2026-12-15
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-14T11:55:25Z
+last_activity_at: 2026-12-15T02:01:56Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-14T11:55:25Z
 
 # Doing
 
-- 原生矢量图源和对应说明补丁已单独交付，未替换正文或编译。
+- 阅读版 109 页逐页与原副本一致，印刷版 118 页，已核验归档和阅读版同步。主库未提交或推送。
 
 # Next
 
-1. 等待作者审阅图 4-3。
+1. 后续编辑直接打开主工程 thesis，合并前备份位于 ~/backups/merge-20261215/before。
 
 # Blockers
 
@@ -69,10 +69,11 @@ last_activity_at: 2026-12-14T11:55:25Z
 
 # Current Checkpoint
 
-图 4-3 建议保留。用 Visio 重绘面板复用及两段调用次序，核对了全部 32 个微块调用位置。
+署名版 175018 已合回 thesis/nwputhesis，清理了同级 12 个旧项目与文件。图 4-3 的 Visio 备选稿保留在 documents/revisions/20261215/alternatives 下。
 
 # Recent Evidence
 
+- 2026-12-15T02:01:56Z — 本地校验记录 ~/backups/merge-20261215/status.md 与主工程合并记录。
 - 2026-12-14T11:55:25Z — 本地 Visio 回读校验、调用清单、图前说明及图题补丁。
 - 2026-12-14T11:39:56Z — 本地备份、差异及校验日志。
 - 2026-12-14T11:35:46Z — 图 2-3 本地预览与校验记录。
@@ -81,4 +82,3 @@ last_activity_at: 2026-12-14T11:55:25Z
 - 2026-12-14T10:51:10Z — 本地单图预览、源和衔接核验记录。
 - 2026-12-14T10:35:57Z — 本地单图预览和着色核验记录。
 - 2026-12-14T10:31:45Z — 本地单图预览与 fig22 检查记录。
-- 2026-12-14T08:47:41Z — 已检查两幅图和相邻页面，交换目录阅读版与本次构建逐字节一致。
