@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 33
+version: 34
 updated_at: 2026-12-15
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-15T02:01:56Z
+last_activity_at: 2026-12-15T08:02:10Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-15T02:01:56Z
 
 # Doing
 
-- 阅读版 109 页逐页与原副本一致，印刷版 118 页，已核验归档和阅读版同步。主库未提交或推送。
+- 阅读版 109 页和印刷版 118 页保留。预览展示分层建池与重放、短段补零与预读余量。
 
 # Next
 
-1. 后续编辑直接打开主工程 thesis，合并前备份位于 ~/backups/merge-20261215/before。
+1. 待作者审阅两图。采纳后再更新正式图件、图题和相关段落。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-15T02:01:56Z
 
 # Current Checkpoint
 
-署名版 175018 已合回 thesis/nwputhesis，清理了同级 12 个旧项目与文件。图 4-3 的 Visio 备选稿保留在 documents/revisions/20261215/alternatives 下。
+图 4-1 和图 4-3 已独立重绘并提供预览。主工程保留 175018 署名版，尚未替换图件。
 
 # Recent Evidence
 
+- 2026-12-15T08:02:10Z — 22 份登记输入校验通过。已检查 13.5 cm 独立样张和灰度输出，正文、原图与阅读版校验值未变。
+- 2026-12-15T08:02:10Z — artifact: thesis/documents/revisions/20261215/alternatives/fig4-1_4-3-preview/
 - 2026-12-15T02:01:56Z — 本地校验记录 ~/backups/merge-20261215/status.md 与主工程合并记录。
 - 2026-12-14T11:55:25Z — 本地 Visio 回读校验、调用清单、图前说明及图题补丁。
 - 2026-12-14T11:39:56Z — 本地备份、差异及校验日志。
@@ -81,4 +83,3 @@ last_activity_at: 2026-12-15T02:01:56Z
 - 2026-12-14T10:59:20Z — 单图和本地尺寸检查记录。
 - 2026-12-14T10:51:10Z — 本地单图预览、源和衔接核验记录。
 - 2026-12-14T10:35:57Z — 本地单图预览和着色核验记录。
-- 2026-12-14T10:31:45Z — 本地单图预览与 fig22 检查记录。
