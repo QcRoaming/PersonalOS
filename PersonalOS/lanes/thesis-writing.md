@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 34
+version: 35
 updated_at: 2026-12-15
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-15T08:02:10Z
+last_activity_at: 2026-12-15T08:38:10Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-15T08:02:10Z
 
 # Doing
 
-- 阅读版 109 页和印刷版 118 页保留。预览展示分层建池与重放、短段补零与预读余量。
+- 文献报告、Excel 与独立 BibTeX 已核验，论文参考库和正文未改。109 页署名版及图 4-1、4-3 独立预览保留。
 
 # Next
 
-1. 待作者审阅两图。采纳后再更新正式图件、图题和相关段落。
+1. 如修订相关工作，优先对照 Transform Dialect 图 10、Mosaic 与 PLDI 2004 的失活阶段处理，区分路径归并与同批次实测追溯。两张独立预览仍待作者审阅。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-15T08:02:10Z
 
 # Current Checkpoint
 
-图 4-1 和图 4-3 已独立重绘并提供预览。主工程保留 175018 署名版，尚未替换图件。
+完成固定微内核 GEMM 的 44 篇论文对读，单列 25 条新增题录。CGO 2025 图 10 已呈现 LIBXSMM 与向量化分支，BLIS 2015 已说明边缘暂存回写。
 
 # Recent Evidence
 
+- 2026-12-15T08:38:10Z — 40 篇核对相关段落，4 篇限出版页或摘要。新增 25 条 Biber 验证、独立排版通过。按原始分类表复算可调用配置从 7514 归并成 3757。
+- 2026-12-15T08:38:10Z — artifact: thesis/documents/reviews/20261215-kernel-aware-gemm/README.md
 - 2026-12-15T08:02:10Z — 22 份登记输入校验通过。已检查 13.5 cm 独立样张和灰度输出，正文、原图与阅读版校验值未变。
 - 2026-12-15T08:02:10Z — artifact: thesis/documents/revisions/20261215/alternatives/fig4-1_4-3-preview/
 - 2026-12-15T02:01:56Z — 本地校验记录 ~/backups/merge-20261215/status.md 与主工程合并记录。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-15T08:02:10Z
 - 2026-12-14T11:35:46Z — 图 2-3 本地预览与校验记录。
 - 2026-12-14T11:16:17Z — 本地预览、插图源和检查记录。
 - 2026-12-14T10:59:20Z — 单图和本地尺寸检查记录。
-- 2026-12-14T10:51:10Z — 本地单图预览、源和衔接核验记录。
-- 2026-12-14T10:35:57Z — 本地单图预览和着色核验记录。
