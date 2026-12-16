@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 55
+version: 56
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T09:43:30Z
+last_activity_at: 2026-12-16T09:52:30Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T09:43:30Z
 
 # Doing
 
-- 重编阅读版和印刷版。原位核对图上十二个偏移，按实测面板推演起点为 0、4 的结果。两版第五章与增补版逐页渲染一致。已同步至交换目录的第五章实验增补-图4-4改版。
+- 同步十幅第五章图的重建脚本及 12 份输入表，旧绘图脚本使用独立输出名。合并后主稿保留原第四章和图 4-5，另一个 -fig44 副本中的取数示例未并入。
 
 # Next
 
-1. 主稿图 4-1 与图 4-3 源文件在 20261216/fig4-2-transform。若合并本次增补，先按标签 fig:chapter4-four-packings 核对主稿编号和并行修改，再对照 fig44/chapter4.patch。取得 K230 后按 k230/README.md 补采八个行数。
+1. 继续以 nwputhesis/build/graduate.pdf 及主稿源码为准。若另需合入 -fig44 右面板取数示例，按 fig:chapter4-four-packings 定位主稿图 4-5。取得 K230 后可按交付包 k230/README.md 补采八个行数。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-16T09:43:30Z
 
 # Current Checkpoint
 
-仅在第五章增补版副本重绘图 4-4。正文先解释更换微内核时可能读错乘数，图中用同一面板对照跳过与未跳过偏置的读数。原增补版和主稿保留。
+已将 delivery-ch5-20261216 的六份 TeX 和十幅实验图合入主稿。图 4-1 可执行空间、可调用子集、通用回退改为三个可独立移动的 Visio 框。
 
 # Recent Evidence
 
+- 2026-12-16T09:52:30Z — 阅读版 115 页，印刷版 124 页。对照原交付记录核对第五章十图十二表，三处引用随第四章图号更新。34 份输入校验通过，十张重绘图与交付图矢量内容和渲染一致。阅读版与桌面 graduate_new.pdf 的 SHA-256 均为 74a91c749f8596fd3aac999c47742937ed98615e7de75c78da71b2eb9c55fba2。
+- 2026-12-16T09:52:30Z — artifact: thesis/nwputhesis/build/graduate.pdf
 - 2026-12-16T09:43:30Z — delivery-ch5-20261216-fig44/fig44/checks.json 和 qa/verification.json，阅读版第 46 页、印刷版第 47 页。误读是按布局推演。
 - 2026-12-16T09:43:30Z — artifact: /home/jlq/project/thesis/delivery-ch5-20261216-fig44.zip
 - 2026-12-16T09:30:41Z — Visio 重新打开，两图合计 36 个连接端点移动测试通过。已核对无填充、同色框线与文字和两版 PDF 中五图的矢量流。阅读版 113 页，图 4-1 与图 4-3 位于 36、42 页，桌面交换副本一致，SHA-256 为 38c273ef3cbebd5c79259b45387a25ab0b5e5ff4fe53e4a9ed7c03f9ca349f33。印刷版 122 页。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-16T09:43:30Z
 - 2026-12-16T09:16:06Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_schedule_overview.vsdx
 - 2026-12-16T08:48:45Z — 已核对 6 条箭头方向和 18 个 Visio 端点，代码位置与高亮均未变。两版仍为 113 页与 122 页，变化限于图 4-2 所在页。桌面 graduate_new.pdf 与阅读版 SHA-256 一致，为 064dc5f9d74343741279563572c964392ada1af780f83593790d7dcd8d47b3ec。
 - 2026-12-16T08:48:45Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_blis_lowering.vsdx
-- 2026-12-16T08:29:21Z — 核对 input.mlir、分阶段载荷 IR 和 BLIS 包装函数。18 个 Visio 端点通过移动与复位测试。正文图宽 153 mm。阅读版 113 页，印刷版 122 页，图在正文第 42 和 43 页。桌面 graduate_new.pdf 与阅读版 SHA-256 同为 88604462d725552cd80b207ebf8dea1824cc206410664653b91524269e2fbc6e。
-- 2026-12-16T08:29:21Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_blis_lowering.vsdx
