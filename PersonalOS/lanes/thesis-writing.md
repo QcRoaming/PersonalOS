@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 35
-updated_at: 2026-12-15
+version: 36
+updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-15T08:38:10Z
+last_activity_at: 2026-12-16T00:52:58Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-15T08:38:10Z
 
 # Doing
 
-- 文献报告、Excel 与独立 BibTeX 已核验，论文参考库和正文未改。109 页署名版及图 4-1、4-3 独立预览保留。
+- 图 4-1 的两版预览均未插回。当前源码在独立副本中重新编译为 113 页，与工作区阅读版逐页文本相符。109 页为此前合并时的阅读版。
 
 # Next
 
-1. 如修订相关工作，优先对照 Transform Dialect 图 10、Mosaic 与 PLDI 2004 的失活阶段处理，区分路径归并与同批次实测追溯。两张独立预览仍待作者审阅。
+1. 待作者审阅图 4-1 的简图与含全部查询编号的版本。此前的框架图、图 4-3 预览和文献核查报告均保留。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-15T08:38:10Z
 
 # Current Checkpoint
 
-完成固定微内核 GEMM 的 44 篇论文对读，单列 25 条新增题录。CGO 2025 图 10 已呈现 LIBXSMM 与向量化分支，BLIS 2015 已说明边缘暂存回写。
+图 4-1 已按固定池重放机制独立重绘。无放回随机搜索和 BaCO 分别在第 3、9 次查询读取候选 #4 的同一条 57.131 μs 记录。
 
 # Recent Evidence
 
+- 2026-12-16T00:52:58Z — 已校验 22 份绘图输入、28 个候选的规范键与编号映射、两种搜索轨迹及灰度缩印效果。原图、正文和工作区 PDF 哈希未变。
+- 2026-12-16T00:52:58Z — artifact: thesis/documents/revisions/20261216/fig4-1-conference/
 - 2026-12-15T08:38:10Z — 40 篇核对相关段落，4 篇限出版页或摘要。新增 25 条 Biber 验证、独立排版通过。按原始分类表复算可调用配置从 7514 归并成 3757。
 - 2026-12-15T08:38:10Z — artifact: thesis/documents/reviews/20261215-kernel-aware-gemm/README.md
 - 2026-12-15T08:02:10Z — 22 份登记输入校验通过。已检查 13.5 cm 独立样张和灰度输出，正文、原图与阅读版校验值未变。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-15T08:38:10Z
 - 2026-12-14T11:55:25Z — 本地 Visio 回读校验、调用清单、图前说明及图题补丁。
 - 2026-12-14T11:39:56Z — 本地备份、差异及校验日志。
 - 2026-12-14T11:35:46Z — 图 2-3 本地预览与校验记录。
-- 2026-12-14T11:16:17Z — 本地预览、插图源和检查记录。
-- 2026-12-14T10:59:20Z — 单图和本地尺寸检查记录。

@@ -7,7 +7,7 @@
 - Canonical repository: `QcRoaming/PersonalOS`
 - Repository subdirectory: `PersonalOS`
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-15T08:38:10Z
+- State watermark: 2026-12-16T00:52:58Z
 - Latest successful registered experiment: `thesis.chapter6_contract_space_validation`
 - Experiment completed at: `2026-07-24T06:03:58Z`
 
@@ -15,7 +15,7 @@
 
 | Lane | Last activity | Checkpoint | Doing | Next |
 |---|---|---|---|---|
-| `thesis.writing` | 2026-12-15T08:38:10Z | 完成固定微内核 GEMM 的 44 篇论文对读，单列 25 条新增题录。CGO 2025 图 10 已呈现 LIBXSMM 与向量化分支，BLIS 2015 已说明边缘暂存回写。 | 文献报告、Excel 与独立 BibTeX 已核验，论文参考库和正文未改。109 页署名版及图 4-1、4-3 独立预览保留。 | 如修订相关工作，优先对照 Transform Dialect 图 10、Mosaic 与 PLDI 2004 的失活阶段处理，区分路径归并与同批次实测追溯。两张独立预览仍待作者审阅。 |
+| `thesis.writing` | 2026-12-16T00:52:58Z | 图 4-1 已按固定池重放机制独立重绘。无放回随机搜索和 BaCO 分别在第 3、9 次查询读取候选 #4 的同一条 57.131 μs 记录。 | 图 4-1 的两版预览均未插回。当前源码在独立副本中重新编译为 113 页，与工作区阅读版逐页文本相符。109 页为此前合并时的阅读版。 | 待作者审阅图 4-1 的简图与含全部查询编号的版本。此前的框架图、图 4-3 预览和文献核查报告均保留。 |
 | `infra.tooling` | 2026-12-05T10:01:28Z | 2026-12-05 已建成并验证 WSL Ubuntu 24.04 项目内的 MLIR 论文绘图工具链。 | 重新确认当前 Docker 容器、镜像和实验 artifact 的有效状态。 | 为 Transform Dialect 实验建立一条可重复执行的环境检查命令和版本清单。 |
 | `research.kernel_aware_gemm` | 2026-12-04T01:03:29Z | 本机分割完整图与独立复测已归档；降低短轴 Softmax 独立立题优先级。 | 真实模型短轴与标签两个先导已完成，无任务在跑；FPRev 维持保留。 | 若扩展本机 MLIR 方向，先把实际 IREE 热点映射到 3×3 卷积并与 ORT 的同层同布局对照，验证编译可影响的开销。 |
 | `skills.mcp` | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 | 在真实文本窗口和语音窗口验证导入触发、会话选择、触发点截断与覆盖级别。 | 重启 Codex CLI 或 VS Code Codex 扩展，并在真实文本/语音窗口、第二账号和第二设备完成端到端验收。 |
