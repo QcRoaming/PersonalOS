@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 46
+version: 47
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T06:55:43Z
+last_activity_at: 2026-12-16T07:17:22Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T06:55:43Z
 
 # Doing
 
-- 已更新第四章图题和紧邻说明，核对归档中间 IR，并重新编译阅读版和印刷版。默认绘图脚本跳过旧版写回示意图。
+- 已完成归档复算、i7 实机扫描和全套复现检查，已核验交换目录中的论文、报告与完整压缩包。
 
 # Next
 
-1. 图 4-2 后续修改以 20261216/fig4-2-transform 的图元脚本和 Visio 源图为准，保留右下角写回图。
+1. 如取得 K230，按交付包 k230/README.md 补采固定分块的八个行数。主稿如需合并，先核对 qa/thesis-changes.patch 与并行修改。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-16T06:55:43Z
 
 # Current Checkpoint
 
-图 4-2 改用 Visio 绘制 Transform Dialect 调度序列、五个句柄与载荷 IR 的对应关系，保留缩小的原运行时写回矩阵示例。
+第五章增补独立副本已交付。保留图 4-2 最新改稿，实验图由 5 张增至 10 张，阅读版 115 页、印刷版 124 页。原论文未覆盖。
 
 # Recent Evidence
 
+- 2026-12-16T07:17:22Z — 核 2 同一二进制，3290 个进程、32542 次调用均通过核验。32 个方阵上相对 BLIS 几何均值固定 0.483、独立择优 0.712。板上仍只有原 8/32 行分项，未新增实测。
+- 2026-12-16T07:17:22Z — artifact: /home/jlq/project/thesis/delivery-ch5-20261216.zip SHA256 782e7a4fc154f2fe8034a26a941d7513297480d5b6980a1006d58145f8e40a62
 - 2026-12-16T06:55:43Z — 原生 Visio 24 个连接端点移动复位，通过三阶段函数体归一化比对。阅读版 113 页正文第 42 页及印刷版 122 页正文第 43 页的矢量嵌图一致。桌面 graduate_new.pdf 与阅读版 SHA-256 一致 c55203835cb60705a15d67bfbea95e8a339c858bf2a1741a88f1af73cd9a3b0b。
 - 2026-12-16T06:55:43Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_blis_lowering.vsdx
 - 2026-12-16T06:29:13Z — 原生 Visio 连线端点 92/92 移动后复位，渲染对比仅两处箭头有变化。阅读版 113 页、印刷版 122 页，正文第 8 页嵌图核验通过，交换目录 graduate_new.pdf 与阅读版相同，SHA-256 9795854703212492c424e518c479e0f6721537e487b5f83cedb6d18fd909e71a。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-16T06:55:43Z
 - 2026-12-16T06:22:33Z — artifact: thesis/documents/revisions/20261216/fig1-1-mlir-lowering/chapter1_problem_roadmap.vsdx
 - 2026-12-16T04:09:24Z — 重新提取 Haswell f32 配置并核对读写步距，实际打包检查得到末面板内偏移 28、1、8、4。复核 run-02 全部 63 条中位数及七行表格，相对通用循环与完整 BLIS 的几何均值分别为 15.78 和 0.529，仅 192×256×256 在本批次中位耗时优于完整库。两版全部 17 幅图及图目录链接检查通过，交换目录已同步。
 - 2026-12-16T04:09:24Z — artifact: thesis/documents/revisions/20261216/model-packing-results/review-pages.pdf
-- 2026-12-16T04:09:24Z — artifact: thesis/nwputhesis/build/graduate.pdf
-- 2026-12-16T04:09:24Z — artifact: thesis/nwputhesis/build/graduate-print.pdf
