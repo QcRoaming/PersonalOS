@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 45
+version: 46
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T06:29:13Z
+last_activity_at: 2026-12-16T06:55:43Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T06:29:13Z
 
 # Doing
 
-- 已更新 Visio 源图和正文插图，编译并核对阅读版和印刷版。
+- 已更新第四章图题和紧邻说明，核对归档中间 IR，并重新编译阅读版和印刷版。默认绘图脚本跳过旧版写回示意图。
 
 # Next
 
-1. 继续修改图 1-1 时沿用 20261216/fig1-1-mlir-lowering 的图元文件和 Visio 源图。
+1. 图 4-2 后续修改以 20261216/fig4-2-transform 的图元脚本和 Visio 源图为准，保留右下角写回图。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-16T06:29:13Z
 
 # Current Checkpoint
 
-图 1-1 的“本文研究路径”箭头与指向“融合路径的实现与核验”的箭头统一采用蓝色，向下箭头使用白芯、蓝边与浅灰右下投影。
+图 4-2 改用 Visio 绘制 Transform Dialect 调度序列、五个句柄与载荷 IR 的对应关系，保留缩小的原运行时写回矩阵示例。
 
 # Recent Evidence
 
+- 2026-12-16T06:55:43Z — 原生 Visio 24 个连接端点移动复位，通过三阶段函数体归一化比对。阅读版 113 页正文第 42 页及印刷版 122 页正文第 43 页的矢量嵌图一致。桌面 graduate_new.pdf 与阅读版 SHA-256 一致 c55203835cb60705a15d67bfbea95e8a339c858bf2a1741a88f1af73cd9a3b0b。
+- 2026-12-16T06:55:43Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_blis_lowering.vsdx
 - 2026-12-16T06:29:13Z — 原生 Visio 连线端点 92/92 移动后复位，渲染对比仅两处箭头有变化。阅读版 113 页、印刷版 122 页，正文第 8 页嵌图核验通过，交换目录 graduate_new.pdf 与阅读版相同，SHA-256 9795854703212492c424e518c479e0f6721537e487b5f83cedb6d18fd909e71a。
 - 2026-12-16T06:29:13Z — artifact: thesis/documents/revisions/20261216/fig1-1-mlir-lowering/chapter1_problem_roadmap.vsdx
 - 2026-12-16T06:22:33Z — Visio 92/92 个端点移动复位通过。正文第 8 页 15.3 cm 矢量图嵌入核对通过。阅读版 113 页和印刷版 122 页文字逐页一致，交换目录 graduate_new.pdf 与阅读版哈希一致 c84d039a73e1a1b62f7cfdc6b8e3c7612b7e698f5f777b90ba10a4978bda6354。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-16T06:29:13Z
 - 2026-12-16T04:09:24Z — artifact: thesis/documents/revisions/20261216/model-packing-results/review-pages.pdf
 - 2026-12-16T04:09:24Z — artifact: thesis/nwputhesis/build/graduate.pdf
 - 2026-12-16T04:09:24Z — artifact: thesis/nwputhesis/build/graduate-print.pdf
-- 2026-12-16T03:39:58Z — 阅读版 114 页、印刷版 124 页，图号 1-1 和 1-2 分别在正文第 8 和第 10 页。两版图内文字均与源图一致，阅读版第 10 页渲染与试排相同。graduate_new.pdf 与阅读版回读一致。
-- 2026-12-16T03:39:58Z — artifact: thesis/nwputhesis/build/graduate.pdf
