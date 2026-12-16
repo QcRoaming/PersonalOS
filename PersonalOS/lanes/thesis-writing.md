@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 57
+version: 58
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T09:59:55Z
+last_activity_at: 2026-12-16T10:50:52Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T09:59:55Z
 
 # Doing
 
-- 仅调整第三章图文位置和浮动边界，保留图示、算法及正文文字。第五章增补与图 4-1 拆框均保留。
+- 统一从左侧列分组读到右侧打包结果，删除末组行宽、偏置数及偏移表，解释 BLIS 6×16 每步取 16 个元素而 OpenBLAS RVV 可单独取末列。两版 PDF、Visio 与完整包已同步并核验。
 
 # Next
 
-1. 主稿入口 nwputhesis/build/graduate.pdf。若另需合入 -fig44 取数示例，定位主稿图 4-5。取得 K230 后可按交付包 k230/README.md 补采八个行数。
+1. 主稿入口 nwputhesis/build/graduate.pdf。若合入四子图版，请按 fig:chapter4-four-packings 定位主稿图 4-5，核对 fig44/chapter4.patch 和并行修改。取得 K230 后可按交付包 k230/README.md 补采八个行数。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-16T09:59:55Z
 
 # Current Checkpoint
 
-主稿图 3-4 与算法 3-1 已分置连续两页，中间保留归约余项分析与算法说明两段正文。
+第五章增补版图 4-4 已改成四幅子图，分别展示 BLIS、OpenBLAS RVV、BLASFEO、XNNPACK 如何打包同一右矩阵的末组。主稿及前两次独立交付均保留。
 
 # Recent Evidence
 
+- 2026-12-16T10:50:52Z — delivery-ch5-20261216-fig44-four/fig44/checks.json 核实 79 个末面板元素，阅读版第 46 页、印刷版第 47 页。两版第五章与原增补版逐页渲染一致。
+- 2026-12-16T10:50:52Z — artifact: /home/jlq/project/thesis/delivery-ch5-20261216-fig44-four.zip
 - 2026-12-16T09:59:55Z — 复核标签，只有图 3-4 页码前移一页。阅读版 115 页，图 3-4、算法 3-1 在正文 31、32 页，印刷版 124 页，对应正文 32、33 页。编译无警告，桌面副本与主稿 SHA-256 均为 26f50a1106643433d6baec003633ea65c925205ba4816c61135dd89b4851b450。
 - 2026-12-16T09:59:55Z — artifact: thesis/nwputhesis/content/thesis/graduate/chapter3.tex
 - 2026-12-16T09:52:30Z — 阅读版 115 页，印刷版 124 页。对照原交付记录核对第五章十图十二表，三处引用随第四章图号更新。34 份输入校验通过，十张重绘图与交付图矢量内容和渲染一致。阅读版与桌面 graduate_new.pdf 的 SHA-256 均为 74a91c749f8596fd3aac999c47742937ed98615e7de75c78da71b2eb9c55fba2。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-16T09:59:55Z
 - 2026-12-16T09:43:30Z — artifact: /home/jlq/project/thesis/delivery-ch5-20261216-fig44.zip
 - 2026-12-16T09:30:41Z — Visio 重新打开，两图合计 36 个连接端点移动测试通过。已核对无填充、同色框线与文字和两版 PDF 中五图的矢量流。阅读版 113 页，图 4-1 与图 4-3 位于 36、42 页，桌面交换副本一致，SHA-256 为 38c273ef3cbebd5c79259b45387a25ab0b5e5ff4fe53e4a9ed7c03f9ca349f33。印刷版 122 页。
 - 2026-12-16T09:30:41Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/
-- 2026-12-16T09:16:06Z — 已核对两图 32 个连接端点和第四章全部五图在两版 PDF 中的原始矢量流与题注。阅读版 113 页，图 4-1 和图 4-3 在正文 36、42 页，桌面交换副本 SHA-256 与主稿同为 0b981b82da16c40b9749203ec5b3880c080db8e05047d27bedaa3c4601c08d0c。印刷版 122 页，对应正文 37、43 页。
-- 2026-12-16T09:16:06Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_schedule_overview.vsdx
