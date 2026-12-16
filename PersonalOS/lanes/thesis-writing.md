@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 40
+version: 41
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T03:11:02Z
+last_activity_at: 2026-12-16T03:25:27Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T03:11:02Z
 
 # Doing
 
-- 左侧投影输入带灰度阴影和总分支箭头，整库对照直接编译链接，两条 MLIR 路线汇入 LLVM 方言和 LLVM IR。按 15.3 厘米宽排入正文第 8 页，完成阅读版和印刷版编译。
+- 六章沿用图 1-1 的黑白折角，图中章名与正文一致。第 5 章按评估对象对齐，虚线标示跨库验证促成适配模板修订。
 
 # Next
 
-1. 查看新版图 1-1 及其在第 8 页的排版。原交换文件解除占用后可继续使用常规同步入口。
+1. 待作者审阅图 1-2。如明确要求替换，按原宽接入已校验的矢量 PDF 与 SVG，编译后核对正文第 10 页。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-16T03:11:02Z
 
 # Current Checkpoint
 
-图 1-1 已加入 Qwen 投影尺寸与 MLIR 逐级降级细节，显式向量化和本文研究路径共用 MLIR 标识及编译框。
+图 1-2 论文组织结构图已用 Microsoft Visio 重绘并在工程副本按原宽试排，正式论文保留原图。
 
 # Recent Evidence
 
+- 2026-12-16T03:25:27Z — Visio 16 保存再打开，6 个章组合、38 个文本对象，26 个连接端点移动并恢复。副本 latexmk 编译 114 页，图 1-2 在正文第 10 页，其他各页文字与原稿一致，正式图件、六章和两版论文 PDF 校验无变化。
+- 2026-12-16T03:25:27Z — artifact: thesis/documents/revisions/20261216/fig1-2-visio/chapter1_thesis_organization.vsdx
 - 2026-12-16T03:11:02Z — 重开 Visio 验证 92 个粘附端点。阅读版 114 页，印刷版 124 页，图 1-1 在 PDF 第 21、26 页，两个页面渲染一致。交换目录原文件锁定，新稿保存为 graduate_new_图1-1.pdf，已核对与阅读版逐字节一致。
 - 2026-12-16T03:11:02Z — artifact: thesis/documents/revisions/20261216/fig1-1-mlir-lowering/chapter1_problem_roadmap.vsdx
 - 2026-12-16T03:11:02Z — artifact: thesis/nwputhesis/build/graduate.pdf
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-16T03:11:02Z
 - 2026-12-16T02:35:32Z — artifact: thesis/nwputhesis/build/graduate-print.pdf
 - 2026-12-16T02:28:54Z — Microsoft Visio 16.0 重开并验证 37 条连接线的 74 个端点。PDF 逐字一致且字体已嵌入，12.8 厘米独立试排通过。正式图源、第一章、两份论文 PDF 和上一稿校验值均未变化。
 - 2026-12-16T02:28:54Z — artifact: thesis/documents/revisions/20261216/fig1-1-compiler-path/chapter1_problem_roadmap.vsdx
-- 2026-12-16T01:54:56Z — Visio 16.0 保存重开并模拟移动 20 个端点，11 个组合、35 处文字均核对。独立重建的 PDF 三种分辨率渲染相同。12.8 cm XeLaTeX 试排通过。
-- 2026-12-16T01:54:56Z — artifact: thesis/documents/revisions/20261216/fig1-1-visio/fig1-1-visio.zip
