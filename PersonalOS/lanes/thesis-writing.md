@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 56
+version: 57
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T09:52:30Z
+last_activity_at: 2026-12-16T09:59:55Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T09:52:30Z
 
 # Doing
 
-- 同步十幅第五章图的重建脚本及 12 份输入表，旧绘图脚本使用独立输出名。合并后主稿保留原第四章和图 4-5，另一个 -fig44 副本中的取数示例未并入。
+- 仅调整第三章图文位置和浮动边界，保留图示、算法及正文文字。第五章增补与图 4-1 拆框均保留。
 
 # Next
 
-1. 继续以 nwputhesis/build/graduate.pdf 及主稿源码为准。若另需合入 -fig44 右面板取数示例，按 fig:chapter4-four-packings 定位主稿图 4-5。取得 K230 后可按交付包 k230/README.md 补采八个行数。
+1. 主稿入口 nwputhesis/build/graduate.pdf。若另需合入 -fig44 取数示例，定位主稿图 4-5。取得 K230 后可按交付包 k230/README.md 补采八个行数。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-16T09:52:30Z
 
 # Current Checkpoint
 
-已将 delivery-ch5-20261216 的六份 TeX 和十幅实验图合入主稿。图 4-1 可执行空间、可调用子集、通用回退改为三个可独立移动的 Visio 框。
+主稿图 3-4 与算法 3-1 已分置连续两页，中间保留归约余项分析与算法说明两段正文。
 
 # Recent Evidence
 
+- 2026-12-16T09:59:55Z — 复核标签，只有图 3-4 页码前移一页。阅读版 115 页，图 3-4、算法 3-1 在正文 31、32 页，印刷版 124 页，对应正文 32、33 页。编译无警告，桌面副本与主稿 SHA-256 均为 26f50a1106643433d6baec003633ea65c925205ba4816c61135dd89b4851b450。
+- 2026-12-16T09:59:55Z — artifact: thesis/nwputhesis/content/thesis/graduate/chapter3.tex
 - 2026-12-16T09:52:30Z — 阅读版 115 页，印刷版 124 页。对照原交付记录核对第五章十图十二表，三处引用随第四章图号更新。34 份输入校验通过，十张重绘图与交付图矢量内容和渲染一致。阅读版与桌面 graduate_new.pdf 的 SHA-256 均为 74a91c749f8596fd3aac999c47742937ed98615e7de75c78da71b2eb9c55fba2。
 - 2026-12-16T09:52:30Z — artifact: thesis/nwputhesis/build/graduate.pdf
 - 2026-12-16T09:43:30Z — delivery-ch5-20261216-fig44/fig44/checks.json 和 qa/verification.json，阅读版第 46 页、印刷版第 47 页。误读是按布局推演。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-16T09:52:30Z
 - 2026-12-16T09:30:41Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/
 - 2026-12-16T09:16:06Z — 已核对两图 32 个连接端点和第四章全部五图在两版 PDF 中的原始矢量流与题注。阅读版 113 页，图 4-1 和图 4-3 在正文 36、42 页，桌面交换副本 SHA-256 与主稿同为 0b981b82da16c40b9749203ec5b3880c080db8e05047d27bedaa3c4601c08d0c。印刷版 122 页，对应正文 37、43 页。
 - 2026-12-16T09:16:06Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_schedule_overview.vsdx
-- 2026-12-16T08:48:45Z — 已核对 6 条箭头方向和 18 个 Visio 端点，代码位置与高亮均未变。两版仍为 113 页与 122 页，变化限于图 4-2 所在页。桌面 graduate_new.pdf 与阅读版 SHA-256 一致，为 064dc5f9d74343741279563572c964392ada1af780f83593790d7dcd8d47b3ec。
-- 2026-12-16T08:48:45Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_blis_lowering.vsdx
