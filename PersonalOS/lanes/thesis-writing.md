@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 41
+version: 42
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T03:25:27Z
+last_activity_at: 2026-12-16T03:39:58Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T03:25:27Z
 
 # Doing
 
-- 六章沿用图 1-1 的黑白折角，图中章名与正文一致。第 5 章按评估对象对齐，虚线标示跨库验证促成适配模板修订。
+- 图 1-1 已为含 Qwen 输入、两条 MLIR 路径的最新版；更新图 1-2 的 PDF 和 SVG。保持原图宽、图题和正文，阅读版和双面印刷版编译完成。
 
 # Next
 
-1. 待作者审阅图 1-2。如明确要求替换，按原宽接入已校验的矢量 PDF 与 SVG，编译后核对正文第 10 页。
+1. 后续修改以 nwputhesis 正式工程和本次 114 页阅读版为准。
 
 # Blockers
 
@@ -69,10 +69,13 @@ last_activity_at: 2026-12-16T03:25:27Z
 
 # Current Checkpoint
 
-图 1-2 论文组织结构图已用 Microsoft Visio 重绘并在工程副本按原宽试排，正式论文保留原图。
+图 1-1 和图 1-2 的最新 Visio 矢量稿已正式接入绪论，正文第 8、10 页经核验。
 
 # Recent Evidence
 
+- 2026-12-16T03:39:58Z — 阅读版 114 页、印刷版 124 页，图号 1-1 和 1-2 分别在正文第 8 和第 10 页。两版图内文字均与源图一致，阅读版第 10 页渲染与试排相同。graduate_new.pdf 与阅读版回读一致。
+- 2026-12-16T03:39:58Z — artifact: thesis/nwputhesis/build/graduate.pdf
+- 2026-12-16T03:39:58Z — artifact: thesis/nwputhesis/build/graduate-print.pdf
 - 2026-12-16T03:25:27Z — Visio 16 保存再打开，6 个章组合、38 个文本对象，26 个连接端点移动并恢复。副本 latexmk 编译 114 页，图 1-2 在正文第 10 页，其他各页文字与原稿一致，正式图件、六章和两版论文 PDF 校验无变化。
 - 2026-12-16T03:25:27Z — artifact: thesis/documents/revisions/20261216/fig1-2-visio/chapter1_thesis_organization.vsdx
 - 2026-12-16T03:11:02Z — 重开 Visio 验证 92 个粘附端点。阅读版 114 页，印刷版 124 页，图 1-1 在 PDF 第 21、26 页，两个页面渲染一致。交换目录原文件锁定，新稿保存为 graduate_new_图1-1.pdf，已核对与阅读版逐字节一致。
@@ -80,6 +83,3 @@ last_activity_at: 2026-12-16T03:25:27Z
 - 2026-12-16T03:11:02Z — artifact: thesis/nwputhesis/build/graduate.pdf
 - 2026-12-16T02:35:32Z — 已核对图中文字、图题及编号，阅读版第 21 张、印刷版第 26 张 PDF 页面正常。最终构建日志无未解析引用、缺字或越界框。内置同步重试后，Windows 仍报共享冲突（Win32 32）。
 - 2026-12-16T02:35:32Z — artifact: thesis/nwputhesis/build/graduate.pdf
-- 2026-12-16T02:35:32Z — artifact: thesis/nwputhesis/build/graduate-print.pdf
-- 2026-12-16T02:28:54Z — Microsoft Visio 16.0 重开并验证 37 条连接线的 74 个端点。PDF 逐字一致且字体已嵌入，12.8 厘米独立试排通过。正式图源、第一章、两份论文 PDF 和上一稿校验值均未变化。
-- 2026-12-16T02:28:54Z — artifact: thesis/documents/revisions/20261216/fig1-1-compiler-path/chapter1_problem_roadmap.vsdx
