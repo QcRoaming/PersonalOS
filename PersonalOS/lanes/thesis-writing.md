@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 54
+version: 55
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T09:30:41Z
+last_activity_at: 2026-12-16T09:43:30Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T09:30:41Z
 
 # Doing
 
-- 总图用水平或垂直直线连接，只有 60 组可调用配置接入动态 BLIS 生成。调整图 4-2 后的浮动体边界并精简式（4-1）引导句，避免图打断正文。
+- 重编阅读版和印刷版。原位核对图上十二个偏移，按实测面板推演起点为 0、4 的结果。两版第五章与增补版逐页渲染一致。已同步至交换目录的第五章实验增补-图4-4改版。
 
 # Next
 
-1. 图 4-1 与图 4-3 的原生 Visio 源文件均在 20261216/fig4-2-transform。第五章独立增补版如取得 K230，按交付包 k230/README.md 补采固定分块的八个行数。主稿如需合并，先核对 qa/thesis-changes.patch 与并行修改。
+1. 主稿图 4-1 与图 4-3 源文件在 20261216/fig4-2-transform。若合并本次增补，先按标签 fig:chapter4-four-packings 核对主稿编号和并行修改，再对照 fig44/chapter4.patch。取得 K230 后按 k230/README.md 补采八个行数。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-16T09:30:41Z
 
 # Current Checkpoint
 
-第四章图 4-1 拆开静态任务和原始调度空间，按执行路径分流。图 4-3 的 N、K、M 嵌套分块采用无填充彩色虚线框和同色文字。
+仅在第五章增补版副本重绘图 4-4。正文先解释更换微内核时可能读错乘数，图中用同一面板对照跳过与未跳过偏置的读数。原增补版和主稿保留。
 
 # Recent Evidence
 
+- 2026-12-16T09:43:30Z — delivery-ch5-20261216-fig44/fig44/checks.json 和 qa/verification.json，阅读版第 46 页、印刷版第 47 页。误读是按布局推演。
+- 2026-12-16T09:43:30Z — artifact: /home/jlq/project/thesis/delivery-ch5-20261216-fig44.zip
 - 2026-12-16T09:30:41Z — Visio 重新打开，两图合计 36 个连接端点移动测试通过。已核对无填充、同色框线与文字和两版 PDF 中五图的矢量流。阅读版 113 页，图 4-1 与图 4-3 位于 36、42 页，桌面交换副本一致，SHA-256 为 38c273ef3cbebd5c79259b45387a25ab0b5e5ff4fe53e4a9ed7c03f9ca349f33。印刷版 122 页。
 - 2026-12-16T09:30:41Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/
 - 2026-12-16T09:16:06Z — 已核对两图 32 个连接端点和第四章全部五图在两版 PDF 中的原始矢量流与题注。阅读版 113 页，图 4-1 和图 4-3 在正文 36、42 页，桌面交换副本 SHA-256 与主稿同为 0b981b82da16c40b9749203ec5b3880c080db8e05047d27bedaa3c4601c08d0c。印刷版 122 页，对应正文 37、43 页。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-16T09:30:41Z
 - 2026-12-16T08:48:45Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_blis_lowering.vsdx
 - 2026-12-16T08:29:21Z — 核对 input.mlir、分阶段载荷 IR 和 BLIS 包装函数。18 个 Visio 端点通过移动与复位测试。正文图宽 153 mm。阅读版 113 页，印刷版 122 页，图在正文第 42 和 43 页。桌面 graduate_new.pdf 与阅读版 SHA-256 同为 88604462d725552cd80b207ebf8dea1824cc206410664653b91524269e2fbc6e。
 - 2026-12-16T08:29:21Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_blis_lowering.vsdx
-- 2026-12-16T08:06:42Z — Visio 18 个连接端点均通过移动测试。17 行代码与加框版本相比坐标未变。两版论文分别为 113、122 页，正文第 42、43 页嵌图已核对。桌面 graduate_new.pdf 与阅读版哈希一致，SHA-256 f587b0e17031731cc8361634bf66ba33e6ad5ce80415fbfd5e6780a8f515b82b。
-- 2026-12-16T08:06:42Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_blis_lowering.vsdx
