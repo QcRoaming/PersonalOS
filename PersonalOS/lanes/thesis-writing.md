@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 38
+version: 39
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T02:28:54Z
+last_activity_at: 2026-12-16T02:35:32Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T02:28:54Z
 
 # Doing
 
-- 主图以逐块调用连接 MLIR 外层分块与打包和库内手写微内核。下方按契约建模、空间约简、两阶段动态生成和双轨核验展开，跨库用具体适配动作说明。独立试排已完成，未替换论文原图。
+- 新图仍在正文第 8 页，图宽 12.8 厘米。阅读版 114 页，印刷版 124 页。正式图件取自已确认的 Visio 导出，旧绘图函数已从重建入口移除。
 
 # Next
 
-1. 等作者审阅图 1-1 整体路径预览。继续沿用折角框和灰度标记，保留独立 C 模板与 MLIR 主编译链的区分。
+1. 交换目录的 graduate_new.pdf 被 Windows 程序占用。文件释放后再从新阅读版同步。
 
 # Blockers
 
@@ -69,10 +69,13 @@ last_activity_at: 2026-12-16T02:28:54Z
 
 # Current Checkpoint
 
-图 1-1 用 Visio 黑白折角框展现动态矩阵乘法从输入到输出的两种常规路径及本文融合方案。
+作者确认的 Visio 图已替换正文图 1-1，阅读版和印刷版均已完成编译并验收。
 
 # Recent Evidence
 
+- 2026-12-16T02:35:32Z — 已核对图中文字、图题及编号，阅读版第 21 张、印刷版第 26 张 PDF 页面正常。最终构建日志无未解析引用、缺字或越界框。内置同步重试后，Windows 仍报共享冲突（Win32 32）。
+- 2026-12-16T02:35:32Z — artifact: thesis/nwputhesis/build/graduate.pdf
+- 2026-12-16T02:35:32Z — artifact: thesis/nwputhesis/build/graduate-print.pdf
 - 2026-12-16T02:28:54Z — Microsoft Visio 16.0 重开并验证 37 条连接线的 74 个端点。PDF 逐字一致且字体已嵌入，12.8 厘米独立试排通过。正式图源、第一章、两份论文 PDF 和上一稿校验值均未变化。
 - 2026-12-16T02:28:54Z — artifact: thesis/documents/revisions/20261216/fig1-1-compiler-path/chapter1_problem_roadmap.vsdx
 - 2026-12-16T01:54:56Z — Visio 16.0 保存重开并模拟移动 20 个端点，11 个组合、35 处文字均核对。独立重建的 PDF 三种分辨率渲染相同。12.8 cm XeLaTeX 试排通过。
@@ -80,6 +83,3 @@ last_activity_at: 2026-12-16T02:28:54Z
 - 2026-12-16T00:52:58Z — 已校验 22 份绘图输入、28 个候选的规范键与编号映射、两种搜索轨迹及灰度缩印效果。原图、正文和工作区 PDF 哈希未变。
 - 2026-12-16T00:52:58Z — artifact: thesis/documents/revisions/20261216/fig4-1-conference/
 - 2026-12-15T08:38:10Z — 40 篇核对相关段落，4 篇限出版页或摘要。新增 25 条 Biber 验证、独立排版通过。按原始分类表复算可调用配置从 7514 归并成 3757。
-- 2026-12-15T08:38:10Z — artifact: thesis/documents/reviews/20261215-kernel-aware-gemm/README.md
-- 2026-12-15T08:02:10Z — 22 份登记输入校验通过。已检查 13.5 cm 独立样张和灰度输出，正文、原图与阅读版校验值未变。
-- 2026-12-15T08:02:10Z — artifact: thesis/documents/revisions/20261215/alternatives/fig4-1_4-3-preview/
