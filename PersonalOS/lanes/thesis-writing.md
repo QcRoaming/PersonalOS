@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 39
+version: 40
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T02:35:32Z
+last_activity_at: 2026-12-16T03:11:02Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T02:35:32Z
 
 # Doing
 
-- 新图仍在正文第 8 页，图宽 12.8 厘米。阅读版 114 页，印刷版 124 页。正式图件取自已确认的 Visio 导出，旧绘图函数已从重建入口移除。
+- 左侧投影输入带灰度阴影和总分支箭头，整库对照直接编译链接，两条 MLIR 路线汇入 LLVM 方言和 LLVM IR。按 15.3 厘米宽排入正文第 8 页，完成阅读版和印刷版编译。
 
 # Next
 
-1. 交换目录的 graduate_new.pdf 被 Windows 程序占用。文件释放后再从新阅读版同步。
+1. 查看新版图 1-1 及其在第 8 页的排版。原交换文件解除占用后可继续使用常规同步入口。
 
 # Blockers
 
@@ -69,10 +69,13 @@ last_activity_at: 2026-12-16T02:35:32Z
 
 # Current Checkpoint
 
-作者确认的 Visio 图已替换正文图 1-1，阅读版和印刷版均已完成编译并验收。
+图 1-1 已加入 Qwen 投影尺寸与 MLIR 逐级降级细节，显式向量化和本文研究路径共用 MLIR 标识及编译框。
 
 # Recent Evidence
 
+- 2026-12-16T03:11:02Z — 重开 Visio 验证 92 个粘附端点。阅读版 114 页，印刷版 124 页，图 1-1 在 PDF 第 21、26 页，两个页面渲染一致。交换目录原文件锁定，新稿保存为 graduate_new_图1-1.pdf，已核对与阅读版逐字节一致。
+- 2026-12-16T03:11:02Z — artifact: thesis/documents/revisions/20261216/fig1-1-mlir-lowering/chapter1_problem_roadmap.vsdx
+- 2026-12-16T03:11:02Z — artifact: thesis/nwputhesis/build/graduate.pdf
 - 2026-12-16T02:35:32Z — 已核对图中文字、图题及编号，阅读版第 21 张、印刷版第 26 张 PDF 页面正常。最终构建日志无未解析引用、缺字或越界框。内置同步重试后，Windows 仍报共享冲突（Win32 32）。
 - 2026-12-16T02:35:32Z — artifact: thesis/nwputhesis/build/graduate.pdf
 - 2026-12-16T02:35:32Z — artifact: thesis/nwputhesis/build/graduate-print.pdf
@@ -80,6 +83,3 @@ last_activity_at: 2026-12-16T02:35:32Z
 - 2026-12-16T02:28:54Z — artifact: thesis/documents/revisions/20261216/fig1-1-compiler-path/chapter1_problem_roadmap.vsdx
 - 2026-12-16T01:54:56Z — Visio 16.0 保存重开并模拟移动 20 个端点，11 个组合、35 处文字均核对。独立重建的 PDF 三种分辨率渲染相同。12.8 cm XeLaTeX 试排通过。
 - 2026-12-16T01:54:56Z — artifact: thesis/documents/revisions/20261216/fig1-1-visio/fig1-1-visio.zip
-- 2026-12-16T00:52:58Z — 已校验 22 份绘图输入、28 个候选的规范键与编号映射、两种搜索轨迹及灰度缩印效果。原图、正文和工作区 PDF 哈希未变。
-- 2026-12-16T00:52:58Z — artifact: thesis/documents/revisions/20261216/fig4-1-conference/
-- 2026-12-15T08:38:10Z — 40 篇核对相关段落，4 篇限出版页或摘要。新增 25 条 Biber 验证、独立排版通过。按原始分类表复算可调用配置从 7514 归并成 3757。
