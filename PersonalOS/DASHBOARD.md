@@ -5,7 +5,7 @@
 ## Global
 
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-16T08:06:42Z
+- State watermark: 2026-12-16T08:29:21Z
 - Canonical store: `private_git`
 - Remote repository: `QcRoaming/PersonalOS`
 
@@ -15,7 +15,7 @@
 |---|---|---:|---|---|---|
 | `research.kernel_aware_gemm` | main | P0 | active | 2026-12-04T01:03:29Z | 本机分割完整图与独立复测已归档；降低短轴 Softmax 独立立题优先级。 |
 | `infra.tooling` | supporting | P1 | active | 2026-12-05T10:01:28Z | 2026-12-05 已建成并验证 WSL Ubuntu 24.04 项目内的 MLIR 论文绘图工具链。 |
-| `thesis.writing` | branch | P1 | active | 2026-12-16T08:06:42Z | 图 4-2 保留五段代码间距，取消代码边框，改用白底、语法高亮和小号左对齐标题。六条虚线分别标注作用对象，右侧的调用与两个分支拆为三个独立模块。 |
+| `thesis.writing` | branch | P1 | active | 2026-12-16T08:29:21Z | 图 4-2 将同色虚线框分别连到六处代码，画出载荷模块筛选、两处占位调用的绑定与完整块和边缘块共用 BLIS 微内核的写回过程。 |
 | `learning.inference` | independent | P2 | active | 2026-07-10 | 从 Transformers baseline 进入 vLLM 源码调试；框架学习尚未形成已验证的端到端修改实验。 |
 | `skills.mcp` | supporting | P2 | active | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 |
 | `markets.ai_infrastructure` | independent | P3 | paused | 2026-07-10 | 已完成 AI → 存储 → 半导体 → 光模块/CPO → 电力与基础设施的初步讨论；当前没有明确持续任务，支线暂停。 |

@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 50
+version: 51
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T08:06:42Z
+last_activity_at: 2026-12-16T08:29:21Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T08:06:42Z
 
 # Doing
 
-- Visio 和论文矢量图已更新。首个 match 选中带 buddy.payload 属性的模块，左上角内框表示由结构准备 Pass 改写的 linalg.matmul。
+- Visio、论文图源与第四章说明已同步。区分了 6×16 微内核和临时缓冲区，核对了 memref.alloc 及释放操作。
 
 # Next
 
-1. 图 4-2 以 20261216/fig4-2-transform 的无框代码版为准。第五章独立增补版如取得 K230，按交付包 k230/README.md 补采固定分块的八个行数。主稿如需合并，先核对 qa/thesis-changes.patch 与并行修改。
+1. 图 4-2 使用 20261216/fig4-2-transform 的分块写回版。第五章独立增补版如取得 K230，按交付包 k230/README.md 补采固定分块的八个行数。主稿如需合并，先核对 qa/thesis-changes.patch 与并行修改。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-16T08:06:42Z
 
 # Current Checkpoint
 
-图 4-2 保留五段代码间距，取消代码边框，改用白底、语法高亮和小号左对齐标题。六条虚线分别标注作用对象，右侧的调用与两个分支拆为三个独立模块。
+图 4-2 将同色虚线框分别连到六处代码，画出载荷模块筛选、两处占位调用的绑定与完整块和边缘块共用 BLIS 微内核的写回过程。
 
 # Recent Evidence
 
+- 2026-12-16T08:29:21Z — 核对 input.mlir、分阶段载荷 IR 和 BLIS 包装函数。18 个 Visio 端点通过移动与复位测试。正文图宽 153 mm。阅读版 113 页，印刷版 122 页，图在正文第 42 和 43 页。桌面 graduate_new.pdf 与阅读版 SHA-256 同为 88604462d725552cd80b207ebf8dea1824cc206410664653b91524269e2fbc6e。
+- 2026-12-16T08:29:21Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_blis_lowering.vsdx
 - 2026-12-16T08:06:42Z — Visio 18 个连接端点均通过移动测试。17 行代码与加框版本相比坐标未变。两版论文分别为 113、122 页，正文第 42、43 页嵌图已核对。桌面 graduate_new.pdf 与阅读版哈希一致，SHA-256 f587b0e17031731cc8361634bf66ba33e6ad5ce80415fbfd5e6780a8f515b82b。
 - 2026-12-16T08:06:42Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_blis_lowering.vsdx
 - 2026-12-16T07:55:18Z — Visio 18 个连接端点移动复位，69 个文字对象核对通过，PDF 可检索句柄与包装函数。阅读版正文 42 页、印刷版正文 43 页，全文分别 113 和 122 页。桌面 graduate_new.pdf 与阅读版同一 SHA-256 b17eb8141bc2fb6d0eccf12ccee6a76439fd89ab634f4188770696bc9250fd01。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-16T08:06:42Z
 - 2026-12-16T07:27:29Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_blis_lowering.vsdx
 - 2026-12-16T07:17:22Z — 核 2 同一二进制，3290 个进程、32542 次调用均通过核验。32 个方阵上相对 BLIS 几何均值固定 0.483、独立择优 0.712。板上仍只有原 8/32 行分项，未新增实测。
 - 2026-12-16T07:17:22Z — artifact: /home/jlq/project/thesis/delivery-ch5-20261216.zip SHA256 782e7a4fc154f2fe8034a26a941d7513297480d5b6980a1006d58145f8e40a62
-- 2026-12-16T06:55:43Z — 原生 Visio 24 个连接端点移动复位，通过三阶段函数体归一化比对。阅读版 113 页正文第 42 页及印刷版 122 页正文第 43 页的矢量嵌图一致。桌面 graduate_new.pdf 与阅读版 SHA-256 一致 c55203835cb60705a15d67bfbea95e8a339c858bf2a1741a88f1af73cd9a3b0b。
-- 2026-12-16T06:55:43Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_blis_lowering.vsdx
