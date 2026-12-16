@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 49
+version: 50
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T07:55:18Z
+last_activity_at: 2026-12-16T08:06:42Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T07:55:18Z
 
 # Doing
 
-- 已在 Visio 中生成代码版图 4-2，核对归档 MLIR 和图内指令顺序，更新正文说明并编译两版论文。
+- Visio 和论文矢量图已更新。首个 match 选中带 buddy.payload 属性的模块，左上角内框表示由结构准备 Pass 改写的 linalg.matmul。
 
 # Next
 
-1. 图 4-2 以 20261216/fig4-2-transform 的代码节选版为准。第五章独立增补版如取得 K230，按交付包 k230/README.md 补采固定分块的八个行数。主稿如需合并，先核对 qa/thesis-changes.patch 与并行修改。
+1. 图 4-2 以 20261216/fig4-2-transform 的无框代码版为准。第五章独立增补版如取得 K230，按交付包 k230/README.md 补采固定分块的八个行数。主稿如需合并，先核对 qa/thesis-changes.patch 与并行修改。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-16T07:55:18Z
 
 # Current Checkpoint
 
-图 4-2 中央替换为 Transform Dialect 调度代码节选，去掉四步编号和彩色底块，保留两侧操作引线和右下角写回小图。
+图 4-2 保留五段代码间距，取消代码边框，改用白底、语法高亮和小号左对齐标题。六条虚线分别标注作用对象，右侧的调用与两个分支拆为三个独立模块。
 
 # Recent Evidence
 
+- 2026-12-16T08:06:42Z — Visio 18 个连接端点均通过移动测试。17 行代码与加框版本相比坐标未变。两版论文分别为 113、122 页，正文第 42、43 页嵌图已核对。桌面 graduate_new.pdf 与阅读版哈希一致，SHA-256 f587b0e17031731cc8361634bf66ba33e6ad5ce80415fbfd5e6780a8f515b82b。
+- 2026-12-16T08:06:42Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_blis_lowering.vsdx
 - 2026-12-16T07:55:18Z — Visio 18 个连接端点移动复位，69 个文字对象核对通过，PDF 可检索句柄与包装函数。阅读版正文 42 页、印刷版正文 43 页，全文分别 113 和 122 页。桌面 graduate_new.pdf 与阅读版同一 SHA-256 b17eb8141bc2fb6d0eccf12ccee6a76439fd89ab634f4188770696bc9250fd01。
 - 2026-12-16T07:55:18Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_blis_lowering.vsdx
 - 2026-12-16T07:27:29Z — 24 个 Visio 连接端点移动复位，6 条弧线及标注配色及六条折线均已核对，导出的 62 个文字对象可检索。正文阅读版第 42 页、印刷版第 43 页嵌图一致，页数 113 / 122 不变，桌面 graduate_new.pdf SHA-256 6044361ee0e14770828e5512a4892490e99fefb0de4878ae2bf8a6a56274c830。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-16T07:55:18Z
 - 2026-12-16T07:17:22Z — artifact: /home/jlq/project/thesis/delivery-ch5-20261216.zip SHA256 782e7a4fc154f2fe8034a26a941d7513297480d5b6980a1006d58145f8e40a62
 - 2026-12-16T06:55:43Z — 原生 Visio 24 个连接端点移动复位，通过三阶段函数体归一化比对。阅读版 113 页正文第 42 页及印刷版 122 页正文第 43 页的矢量嵌图一致。桌面 graduate_new.pdf 与阅读版 SHA-256 一致 c55203835cb60705a15d67bfbea95e8a339c858bf2a1741a88f1af73cd9a3b0b。
 - 2026-12-16T06:55:43Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/chapter4_blis_lowering.vsdx
-- 2026-12-16T06:29:13Z — 原生 Visio 连线端点 92/92 移动后复位，渲染对比仅两处箭头有变化。阅读版 113 页、印刷版 122 页，正文第 8 页嵌图核验通过，交换目录 graduate_new.pdf 与阅读版相同，SHA-256 9795854703212492c424e518c479e0f6721537e487b5f83cedb6d18fd909e71a。
-- 2026-12-16T06:29:13Z — artifact: thesis/documents/revisions/20261216/fig1-1-mlir-lowering/chapter1_problem_roadmap.vsdx
