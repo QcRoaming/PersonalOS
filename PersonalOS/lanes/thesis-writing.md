@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 59
+version: 60
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T10:59:58Z
+last_activity_at: 2026-12-16T11:07:30Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T10:59:58Z
 
 # Doing
 
-- 正文对应引用已调整。阅读版第 46 页和印刷版第 47 页通过检查。两版论文、原生 Visio 图、源码已同步到交换目录的第五章实验增补-图4-4灰紫版。主稿及前版保留。
+- 主稿第 4 章保留图 4-1 过渡，更新图题、读图说明和关联引用。主稿图源在 nwputhesis/figures-src/chapter4_four_packings.vsdx。阅读版第 46 页、印刷版第 47 页核验完成。同步交换目录 graduate_new.pdf 并比对一致。
 
 # Next
 
-1. 主稿入口 nwputhesis/build/graduate.pdf。若合入灰紫版，请按 fig:chapter4-four-packings 定位主稿图 4-5，核对 fig44/chapter4.patch 和并行修改。取得 K230 后可按交付包 k230/README.md 补采八个行数。
+1. 后续论文修改直接编辑 /home/jlq/project/thesis/nwputhesis，编译核对 nwputhesis/build/graduate.pdf，除非用户另有说明。若取得 K230，按交付包 k230/README.md 补采八个行数。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-16T10:59:58Z
 
 # Current Checkpoint
 
-第五章增补版图 4-4 采用低饱和灰紫、暖灰和灰粉。四种微内核直接以库名标识，留白分组，删去子图字母和十字分隔线。
+用户明确后续论文修改直接落在 nwputhesis 主稿。灰紫版四种微内核打包图已按标签 fig:chapter4-four-packings 插入主稿，编号为图 4-5，正文图 4-4 写回示例不动。
 
 # Recent Evidence
 
+- 2026-12-16T11:07:30Z — 阅读版 115 页，PDF 第 59 页。印刷版 124 页，PDF 第 65 页。图目录、引用、配色和编译日志已核对。主稿阅读版与交换目录文件 SHA256 同为 7c43f1be9d95d2d17cb59fbbaa9575ba5c7a69bf37fbe16d65cdffa12e9c21a8。
+- 2026-12-16T11:07:30Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-16T10:59:58Z — delivery-ch5-20261216-fig44-soft/fig44/checks.json 核验四个组合、四条方向箭头和 79 个末面板元素，两版第五章与初始增补版逐页渲染一致。
 - 2026-12-16T10:59:58Z — artifact: /home/jlq/project/thesis/delivery-ch5-20261216-fig44-soft.zip
 - 2026-12-16T10:50:52Z — delivery-ch5-20261216-fig44-four/fig44/checks.json 核实 79 个末面板元素，阅读版第 46 页、印刷版第 47 页。两版第五章与原增补版逐页渲染一致。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-16T10:59:58Z
 - 2026-12-16T09:59:55Z — artifact: thesis/nwputhesis/content/thesis/graduate/chapter3.tex
 - 2026-12-16T09:52:30Z — 阅读版 115 页，印刷版 124 页。对照原交付记录核对第五章十图十二表，三处引用随第四章图号更新。34 份输入校验通过，十张重绘图与交付图矢量内容和渲染一致。阅读版与桌面 graduate_new.pdf 的 SHA-256 均为 74a91c749f8596fd3aac999c47742937ed98615e7de75c78da71b2eb9c55fba2。
 - 2026-12-16T09:52:30Z — artifact: thesis/nwputhesis/build/graduate.pdf
-- 2026-12-16T09:43:30Z — delivery-ch5-20261216-fig44/fig44/checks.json 和 qa/verification.json，阅读版第 46 页、印刷版第 47 页。误读是按布局推演。
-- 2026-12-16T09:43:30Z — artifact: /home/jlq/project/thesis/delivery-ch5-20261216-fig44.zip
