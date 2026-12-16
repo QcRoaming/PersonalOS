@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 37
+version: 38
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T01:54:56Z
+last_activity_at: 2026-12-16T02:28:54Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T01:54:56Z
 
 # Doing
 
-- Visio 源图、矢量 PDF、SVG、预览及重建文件已独立保存。图 1-1、4-1、4-3 均尚未插回，现有正文和阅读版未改。
+- 主图以逐块调用连接 MLIR 外层分块与打包和库内手写微内核。下方按契约建模、空间约简、两阶段动态生成和双轨核验展开，跨库用具体适配动作说明。独立试排已完成，未替换论文原图。
 
 # Next
 
-1. 待作者审阅独立图稿。整体框架图优先明确输入、箭头和核验分工，控制字号与算例面积。
+1. 等作者审阅图 1-1 整体路径预览。继续沿用折角框和灰度标记，保留独立 C 模板与 MLIR 主编译链的区分。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-16T01:54:56Z
 
 # Current Checkpoint
 
-图 1-1 已用桌面版 Visio 重绘为单页连通框架。主体展示契约建模、空间约简、两阶段生成与双轨核验，分块矩阵仅作输入小图标。
+图 1-1 用 Visio 黑白折角框展现动态矩阵乘法从输入到输出的两种常规路径及本文融合方案。
 
 # Recent Evidence
 
+- 2026-12-16T02:28:54Z — Microsoft Visio 16.0 重开并验证 37 条连接线的 74 个端点。PDF 逐字一致且字体已嵌入，12.8 厘米独立试排通过。正式图源、第一章、两份论文 PDF 和上一稿校验值均未变化。
+- 2026-12-16T02:28:54Z — artifact: thesis/documents/revisions/20261216/fig1-1-compiler-path/chapter1_problem_roadmap.vsdx
 - 2026-12-16T01:54:56Z — Visio 16.0 保存重开并模拟移动 20 个端点，11 个组合、35 处文字均核对。独立重建的 PDF 三种分辨率渲染相同。12.8 cm XeLaTeX 试排通过。
 - 2026-12-16T01:54:56Z — artifact: thesis/documents/revisions/20261216/fig1-1-visio/fig1-1-visio.zip
 - 2026-12-16T00:52:58Z — 已校验 22 份绘图输入、28 个候选的规范键与编号映射、两种搜索轨迹及灰度缩印效果。原图、正文和工作区 PDF 哈希未变。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-16T01:54:56Z
 - 2026-12-15T08:38:10Z — artifact: thesis/documents/reviews/20261215-kernel-aware-gemm/README.md
 - 2026-12-15T08:02:10Z — 22 份登记输入校验通过。已检查 13.5 cm 独立样张和灰度输出，正文、原图与阅读版校验值未变。
 - 2026-12-15T08:02:10Z — artifact: thesis/documents/revisions/20261215/alternatives/fig4-1_4-3-preview/
-- 2026-12-15T02:01:56Z — 本地校验记录 ~/backups/merge-20261215/status.md 与主工程合并记录。
-- 2026-12-14T11:55:25Z — 本地 Visio 回读校验、调用清单、图前说明及图题补丁。
