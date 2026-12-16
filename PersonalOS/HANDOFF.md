@@ -7,7 +7,7 @@
 - Canonical repository: `QcRoaming/PersonalOS`
 - Repository subdirectory: `PersonalOS`
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-16T10:50:52Z
+- State watermark: 2026-12-16T10:59:58Z
 - Latest successful registered experiment: `thesis.chapter6_contract_space_validation`
 - Experiment completed at: `2026-07-24T06:03:58Z`
 
@@ -15,7 +15,7 @@
 
 | Lane | Last activity | Checkpoint | Doing | Next |
 |---|---|---|---|---|
-| `thesis.writing` | 2026-12-16T10:50:52Z | 第五章增补版图 4-4 已改成四幅子图，分别展示 BLIS、OpenBLAS RVV、BLASFEO、XNNPACK 如何打包同一右矩阵的末组。主稿及前两次独立交付均保留。 | 统一从左侧列分组读到右侧打包结果，删除末组行宽、偏置数及偏移表，解释 BLIS 6×16 每步取 16 个元素而 OpenBLAS RVV 可单独取末列。两版 PDF、Visio 与完整包已同步并核验。 | 主稿入口 nwputhesis/build/graduate.pdf。若合入四子图版，请按 fig:chapter4-four-packings 定位主稿图 4-5，核对 fig44/chapter4.patch 和并行修改。取得 K230 后可按交付包 k230/README.md 补采八个行数。 |
+| `thesis.writing` | 2026-12-16T10:59:58Z | 第五章增补版图 4-4 采用低饱和灰紫、暖灰和灰粉。四种微内核直接以库名标识，留白分组，删去子图字母和十字分隔线。 | 正文对应引用已调整。阅读版第 46 页和印刷版第 47 页通过检查。两版论文、原生 Visio 图、源码已同步到交换目录的第五章实验增补-图4-4灰紫版。主稿及前版保留。 | 主稿入口 nwputhesis/build/graduate.pdf。若合入灰紫版，请按 fig:chapter4-four-packings 定位主稿图 4-5，核对 fig44/chapter4.patch 和并行修改。取得 K230 后可按交付包 k230/README.md 补采八个行数。 |
 | `infra.tooling` | 2026-12-05T10:01:28Z | 2026-12-05 已建成并验证 WSL Ubuntu 24.04 项目内的 MLIR 论文绘图工具链。 | 重新确认当前 Docker 容器、镜像和实验 artifact 的有效状态。 | 为 Transform Dialect 实验建立一条可重复执行的环境检查命令和版本清单。 |
 | `research.kernel_aware_gemm` | 2026-12-04T01:03:29Z | 本机分割完整图与独立复测已归档；降低短轴 Softmax 独立立题优先级。 | 真实模型短轴与标签两个先导已完成，无任务在跑；FPRev 维持保留。 | 若扩展本机 MLIR 方向，先把实际 IREE 热点映射到 3×3 卷积并与 ORT 的同层同布局对照，验证编译可影响的开销。 |
 | `skills.mcp` | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 | 在真实文本窗口和语音窗口验证导入触发、会话选择、触发点截断与覆盖级别。 | 重启 Codex CLI 或 VS Code Codex 扩展，并在真实文本/语音窗口、第二账号和第二设备完成端到端验收。 |

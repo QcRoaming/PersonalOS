@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 58
+version: 59
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T10:50:52Z
+last_activity_at: 2026-12-16T10:59:58Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T10:50:52Z
 
 # Doing
 
-- 统一从左侧列分组读到右侧打包结果，删除末组行宽、偏置数及偏移表，解释 BLIS 6×16 每步取 16 个元素而 OpenBLAS RVV 可单独取末列。两版 PDF、Visio 与完整包已同步并核验。
+- 正文对应引用已调整。阅读版第 46 页和印刷版第 47 页通过检查。两版论文、原生 Visio 图、源码已同步到交换目录的第五章实验增补-图4-4灰紫版。主稿及前版保留。
 
 # Next
 
-1. 主稿入口 nwputhesis/build/graduate.pdf。若合入四子图版，请按 fig:chapter4-four-packings 定位主稿图 4-5，核对 fig44/chapter4.patch 和并行修改。取得 K230 后可按交付包 k230/README.md 补采八个行数。
+1. 主稿入口 nwputhesis/build/graduate.pdf。若合入灰紫版，请按 fig:chapter4-four-packings 定位主稿图 4-5，核对 fig44/chapter4.patch 和并行修改。取得 K230 后可按交付包 k230/README.md 补采八个行数。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-16T10:50:52Z
 
 # Current Checkpoint
 
-第五章增补版图 4-4 已改成四幅子图，分别展示 BLIS、OpenBLAS RVV、BLASFEO、XNNPACK 如何打包同一右矩阵的末组。主稿及前两次独立交付均保留。
+第五章增补版图 4-4 采用低饱和灰紫、暖灰和灰粉。四种微内核直接以库名标识，留白分组，删去子图字母和十字分隔线。
 
 # Recent Evidence
 
+- 2026-12-16T10:59:58Z — delivery-ch5-20261216-fig44-soft/fig44/checks.json 核验四个组合、四条方向箭头和 79 个末面板元素，两版第五章与初始增补版逐页渲染一致。
+- 2026-12-16T10:59:58Z — artifact: /home/jlq/project/thesis/delivery-ch5-20261216-fig44-soft.zip
 - 2026-12-16T10:50:52Z — delivery-ch5-20261216-fig44-four/fig44/checks.json 核实 79 个末面板元素，阅读版第 46 页、印刷版第 47 页。两版第五章与原增补版逐页渲染一致。
 - 2026-12-16T10:50:52Z — artifact: /home/jlq/project/thesis/delivery-ch5-20261216-fig44-four.zip
 - 2026-12-16T09:59:55Z — 复核标签，只有图 3-4 页码前移一页。阅读版 115 页，图 3-4、算法 3-1 在正文 31、32 页，印刷版 124 页，对应正文 32、33 页。编译无警告，桌面副本与主稿 SHA-256 均为 26f50a1106643433d6baec003633ea65c925205ba4816c61135dd89b4851b450。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-16T10:50:52Z
 - 2026-12-16T09:52:30Z — artifact: thesis/nwputhesis/build/graduate.pdf
 - 2026-12-16T09:43:30Z — delivery-ch5-20261216-fig44/fig44/checks.json 和 qa/verification.json，阅读版第 46 页、印刷版第 47 页。误读是按布局推演。
 - 2026-12-16T09:43:30Z — artifact: /home/jlq/project/thesis/delivery-ch5-20261216-fig44.zip
-- 2026-12-16T09:30:41Z — Visio 重新打开，两图合计 36 个连接端点移动测试通过。已核对无填充、同色框线与文字和两版 PDF 中五图的矢量流。阅读版 113 页，图 4-1 与图 4-3 位于 36、42 页，桌面交换副本一致，SHA-256 为 38c273ef3cbebd5c79259b45387a25ab0b5e5ff4fe53e4a9ed7c03f9ca349f33。印刷版 122 页。
-- 2026-12-16T09:30:41Z — artifact: thesis/documents/revisions/20261216/fig4-2-transform/
