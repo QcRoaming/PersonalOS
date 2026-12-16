@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 36
+version: 37
 updated_at: 2026-12-16
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-16T00:52:58Z
+last_activity_at: 2026-12-16T01:54:56Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-16T00:52:58Z
 
 # Doing
 
-- 图 4-1 的两版预览均未插回。当前源码在独立副本中重新编译为 113 页，与工作区阅读版逐页文本相符。109 页为此前合并时的阅读版。
+- Visio 源图、矢量 PDF、SVG、预览及重建文件已独立保存。图 1-1、4-1、4-3 均尚未插回，现有正文和阅读版未改。
 
 # Next
 
-1. 待作者审阅图 4-1 的简图与含全部查询编号的版本。此前的框架图、图 4-3 预览和文献核查报告均保留。
+1. 待作者审阅独立图稿。整体框架图优先明确输入、箭头和核验分工，控制字号与算例面积。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-16T00:52:58Z
 
 # Current Checkpoint
 
-图 4-1 已按固定池重放机制独立重绘。无放回随机搜索和 BaCO 分别在第 3、9 次查询读取候选 #4 的同一条 57.131 μs 记录。
+图 1-1 已用桌面版 Visio 重绘为单页连通框架。主体展示契约建模、空间约简、两阶段生成与双轨核验，分块矩阵仅作输入小图标。
 
 # Recent Evidence
 
+- 2026-12-16T01:54:56Z — Visio 16.0 保存重开并模拟移动 20 个端点，11 个组合、35 处文字均核对。独立重建的 PDF 三种分辨率渲染相同。12.8 cm XeLaTeX 试排通过。
+- 2026-12-16T01:54:56Z — artifact: thesis/documents/revisions/20261216/fig1-1-visio/fig1-1-visio.zip
 - 2026-12-16T00:52:58Z — 已校验 22 份绘图输入、28 个候选的规范键与编号映射、两种搜索轨迹及灰度缩印效果。原图、正文和工作区 PDF 哈希未变。
 - 2026-12-16T00:52:58Z — artifact: thesis/documents/revisions/20261216/fig4-1-conference/
 - 2026-12-15T08:38:10Z — 40 篇核对相关段落，4 篇限出版页或摘要。新增 25 条 Biber 验证、独立排版通过。按原始分类表复算可调用配置从 7514 归并成 3757。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-16T00:52:58Z
 - 2026-12-15T08:02:10Z — artifact: thesis/documents/revisions/20261215/alternatives/fig4-1_4-3-preview/
 - 2026-12-15T02:01:56Z — 本地校验记录 ~/backups/merge-20261215/status.md 与主工程合并记录。
 - 2026-12-14T11:55:25Z — 本地 Visio 回读校验、调用清单、图前说明及图题补丁。
-- 2026-12-14T11:39:56Z — 本地备份、差异及校验日志。
-- 2026-12-14T11:35:46Z — 图 2-3 本地预览与校验记录。
