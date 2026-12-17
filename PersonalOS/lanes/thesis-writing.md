@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 64
+version: 65
 updated_at: 2026-12-17
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-17T02:11:01Z
+last_activity_at: 2026-12-17T02:21:17Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-17T02:11:01Z
 
 # Doing
 
-- 主稿和 Visio 均已更新。收到新指示时两版已完成编译，本轮只在对话展示图，不再编译，不更新交换目录。
+- 按用户要求只展示对话预览，未将此版换入主稿，未调用论文编译。
 
 # Next
 
-1. 等用户看图反馈，按其要求再修改或编译。若取得 K230，按交付包 k230/README.md 补采八个行数。
+1. 按用户对图 4-1 图解版的反馈继续，确认采用后再替换主稿。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-17T02:11:01Z
 
 # Current Checkpoint
 
-图 4-1 已重画，中列突出第 4.1 至 4.3 节的判定、归并与动态 BLIS 调用代码生成。
+图 4-1 已做去节号、减少文字的独立 Visio 预览，以开关合流和分块示意表示归并和代码生成。
 
 # Recent Evidence
 
+- 2026-12-17T02:21:17Z — 图内汉字从 224 减至 87，最大字号从 22 到 18，Visio 回读 16 个端点，核对 19×17 输出示意以及候选统计。
+- 2026-12-17T02:21:17Z — artifact: /home/jlq/project/thesis/documents/revisions/20261217/fig4-1-visual/preview.png
 - 2026-12-17T02:11:01Z — 归档配置与 MLIR 校验通过，120 组归并为 60 组，另 680 组回退；Visio 24 个端点连接完好。
 - 2026-12-17T02:11:01Z — artifact: /home/jlq/project/thesis/nwputhesis/build/chapter4_schedule_overview.png
 - 2026-12-17T01:53:57Z — 阅读版 105 页，印刷版 114 页，编译日志无警告。18 图、29 表编号不变，各表数字核对一致。7 幅图 PDF 及 SVG 复建一致，图 5-5 与表 5-9 在阅读版正文第 59 页。交换目录 graduate_new_引用与术语修订.pdf 与主稿 SHA-256 相同，前缀 f78f99cbcbcb。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-17T02:11:01Z
 - 2026-12-17T01:38:44Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T01:24:43Z — 已核对阅读版 112 页、印刷版 122 页，图目录 23 减至 18，31 个表格数据区与原稿逐一相同。34 个绘图输入校验通过，隔离重绘图 5-5 的 PDF 和 SVG 与主稿一致。交换目录 graduate_new_图5-5.pdf 与主稿 SHA-256 一致，前缀 606d5b454660。
 - 2026-12-17T01:24:43Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-16T11:07:30Z — 阅读版 115 页，PDF 第 59 页。印刷版 124 页，PDF 第 65 页。图目录、引用、配色和编译日志已核对。主稿阅读版与交换目录文件 SHA256 同为 7c43f1be9d95d2d17cb59fbbaa9575ba5c7a69bf37fbe16d65cdffa12e9c21a8。
-- 2026-12-16T11:07:30Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
