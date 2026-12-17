@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 71
+version: 72
 updated_at: 2026-12-17
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-17T03:51:22Z
+last_activity_at: 2026-12-17T04:00:05Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-17T03:51:22Z
 
 # Doing
 
-- 图 3-2 用 2×2 子图呈现生效入口、读写步距、11 步归约与事实分类。Visio 四组可分别编辑。图内非空白字符由 789 减至 170，实际最小字号 9.05 磅。
+- 三栏版图 3-2、正文说明、图题、Visio 和生成脚本、导出图件及两版 PDF 已恢复，当前主稿采用该版本。
 
 # Next
 
-1. 后续审图先读取最新 nwputhesis/build/graduate.pdf 图目录和正文页，再对照图源。继续保留用户对低文字密度、图示优先和不加字母编号的偏好。
+1. 后续按最新编译主稿的图目录和正文逐页定位。四子图版本已撤回，沿用当前三栏图直至收到新要求。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-17T03:51:22Z
 
 # Current Checkpoint
 
-第三章按方案 A 仅保留两幅图。图 3-1 用相同偏移 16 至 31 对照正常取数、误用步距和末列补零。用户要求从最新主稿 PDF 读图，并将文字过密的图 3-2 改为四幅独立子图，已直接替换主稿。
+用户否决图 3-2 的四子图改稿，已回退到 2026-12-17 11:39 编译的上一个三栏版本。图 3-1 及其他内容保留。
 
 # Recent Evidence
 
+- 2026-12-17T04:00:05Z — 两版 PDF 与 11:39 备份逐字节一致。独立重编译无警告，全文文本、目录及两幅图所在页渲染一致。阅读版 PDF 第 36 页为图 3-2，印刷版第 42 页。
+- 2026-12-17T04:00:05Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T03:51:22Z — 2026-12-17 11:50 两版 latexmk 成功。核对 BLIS 注册、加载与打包步距和 OpenBLAS 宏展开。阅读版 105 页，图 3-1、3-2 在 PDF 35、36 页，印刷版 114 页对应 41、42 页。140 项引用编号和页码核对，目录跳转有效，两版图和题注裁图逐像素一致。
 - 2026-12-17T03:51:22Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T03:10:52Z — 已复核 Haswell 单精度 BLIS 配置、打包写入和汇编步距及余项分支。两版 140 个标签编号、页码和图目录不变，图 3-2 和导读同在正文 23 页（印刷版 24 页），最终日志无警告。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-17T03:51:22Z
 - 2026-12-17T02:59:29Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T02:55:58Z — 图 4-1 与 fig4-1-simple 的 PDF 一致。图 4-2 只改 5 种色值，119 个文字项位置一致，Visio 18 个端点。两版终稿编译无警告，图 4-1、4-2 分别位于阅读版正文 32、37 页和印刷版 33、38 页。
 - 2026-12-17T02:55:58Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-17T02:50:44Z — 检查了图内文字、SVG、Visio 和独立图 PDF，16 个连接端点完好。
-- 2026-12-17T02:50:44Z — artifact: /home/jlq/project/thesis/documents/revisions/20261217/fig4-1-simple/preview.png
