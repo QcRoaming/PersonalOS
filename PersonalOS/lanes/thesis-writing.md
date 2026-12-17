@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 67
+version: 68
 updated_at: 2026-12-17
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-17T02:50:44Z
+last_activity_at: 2026-12-17T02:55:58Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-17T02:50:44Z
 
 # Doing
 
-- 根据反馈将归并框与回退支路中的开关文字和参数示例删除，单图导出完成。
+- 阅读版 105 页、印刷版 114 页，已核对两张图和章节引用。图 4-1 仅示意两张卡片归为一张和 120 组到 60 组，图 4-2 蓝色完整块、灰紫色边缘块。
 
 # Next
 
-1. 以 fig4-1-simple 的预览为准，尚未替换主稿或编译，等待用户反馈。
+1. 保持在 nwputhesis 主稿继续修改，按照最新图表目录核对页码。若取得 K230，按交付包 k230/README.md 补采八个行数。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-17T02:50:44Z
 
 # Current Checkpoint
 
-图 4-1 独立预览精简归并部分，仅保留等价配置归并、两张配置卡片合为一张和 120 组到 60 组，去除开关说明。
+简化版图 4-1 已插回主稿，图 4-2 原橙色改为低饱和灰紫等色，Visio、JSON、SVG、PDF 均同步。
 
 # Recent Evidence
 
+- 2026-12-17T02:55:58Z — 图 4-1 与 fig4-1-simple 的 PDF 一致。图 4-2 只改 5 种色值，119 个文字项位置一致，Visio 18 个端点。两版终稿编译无警告，图 4-1、4-2 分别位于阅读版正文 32、37 页和印刷版 33、38 页。
+- 2026-12-17T02:55:58Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T02:50:44Z — 检查了图内文字、SVG、Visio 和独立图 PDF，16 个连接端点完好。
 - 2026-12-17T02:50:44Z — artifact: /home/jlq/project/thesis/documents/revisions/20261217/fig4-1-simple/preview.png
 - 2026-12-17T02:30:00Z — e2_normalized_pool.csv 核对 m24_n32_k64_pab_v0 与 v1，PDF、SVG、Visio 回读通过，主稿源图及两版论文 PDF 校验未变。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-17T02:50:44Z
 - 2026-12-17T02:21:17Z — artifact: /home/jlq/project/thesis/documents/revisions/20261217/fig4-1-visual/preview.png
 - 2026-12-17T02:11:01Z — 归档配置与 MLIR 校验通过，120 组归并为 60 组，另 680 组回退；Visio 24 个端点连接完好。
 - 2026-12-17T02:11:01Z — artifact: /home/jlq/project/thesis/nwputhesis/build/chapter4_schedule_overview.png
-- 2026-12-17T01:53:57Z — 阅读版 105 页，印刷版 114 页，编译日志无警告。18 图、29 表编号不变，各表数字核对一致。7 幅图 PDF 及 SVG 复建一致，图 5-5 与表 5-9 在阅读版正文第 59 页。交换目录 graduate_new_引用与术语修订.pdf 与主稿 SHA-256 相同，前缀 f78f99cbcbcb。
-- 2026-12-17T01:53:57Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
