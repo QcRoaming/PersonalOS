@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 63
+version: 64
 updated_at: 2026-12-17
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-17T01:53:57Z
+last_activity_at: 2026-12-17T02:11:01Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-17T01:53:57Z
 
 # Doing
 
-- 当前 nwputhesis 主稿保留一处附录表 A-8 的括号引用，区分调用条件与契约包、降低与回退，统一边缘微块及跨库适配模板，明确 D、d、n、N、s_r 与实际段长。Visio 图 1-1、1-2、4-1、4-2 的当前可编辑图源位于 nwputhesis/figures-src/visio。
+- 主稿和 Visio 均已更新。收到新指示时两版已完成编译，本轮只在对话展示图，不再编译，不更新交换目录。
 
 # Next
 
-1. 继续直接编辑主稿，按现行图表目录与标签定位。旧指南的 115 页版行号已变。若交换目录的 graduate_new.pdf 仍有文件占用，关闭后再用 make pdf 更新。若取得 K230，按交付包 k230/README.md 补采八个行数。
+1. 等用户看图反馈，按其要求再修改或编译。若取得 K230，按交付包 k230/README.md 补采八个行数。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-17T01:53:57Z
 
 # Current Checkpoint
 
-按 full_thesis_revision_guide.md 六大系统性病灶第 2、5 项修订主稿。清理括号跳转引用，统一全书术语、符号、千分位、插图宽度及图中文字。
+图 4-1 已重画，中列突出第 4.1 至 4.3 节的判定、归并与动态 BLIS 调用代码生成。
 
 # Recent Evidence
 
+- 2026-12-17T02:11:01Z — 归档配置与 MLIR 校验通过，120 组归并为 60 组，另 680 组回退；Visio 24 个端点连接完好。
+- 2026-12-17T02:11:01Z — artifact: /home/jlq/project/thesis/nwputhesis/build/chapter4_schedule_overview.png
 - 2026-12-17T01:53:57Z — 阅读版 105 页，印刷版 114 页，编译日志无警告。18 图、29 表编号不变，各表数字核对一致。7 幅图 PDF 及 SVG 复建一致，图 5-5 与表 5-9 在阅读版正文第 59 页。交换目录 graduate_new_引用与术语修订.pdf 与主稿 SHA-256 相同，前缀 f78f99cbcbcb。
 - 2026-12-17T01:53:57Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T01:38:44Z — 阅读版 110 页、印刷版 120 页，均 18 图 29 表。两版目录及引用核对通过。原始记录复算表 5-12 的三组估值和区间、表 A-8 八项任务的分块和耗时，均与主稿一致。交换目录 graduate_new_附录复核.pdf 与主稿 SHA-256 相同，前缀 3710313d3e29。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-17T01:53:57Z
 - 2026-12-17T01:24:43Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-16T11:07:30Z — 阅读版 115 页，PDF 第 59 页。印刷版 124 页，PDF 第 65 页。图目录、引用、配色和编译日志已核对。主稿阅读版与交换目录文件 SHA256 同为 7c43f1be9d95d2d17cb59fbbaa9575ba5c7a69bf37fbe16d65cdffa12e9c21a8。
 - 2026-12-16T11:07:30Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-16T10:59:58Z — delivery-ch5-20261216-fig44-soft/fig44/checks.json 核验四个组合、四条方向箭头和 79 个末面板元素，两版第五章与初始增补版逐页渲染一致。
-- 2026-12-16T10:59:58Z — artifact: /home/jlq/project/thesis/delivery-ch5-20261216-fig44-soft.zip
