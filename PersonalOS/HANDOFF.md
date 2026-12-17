@@ -7,7 +7,7 @@
 - Canonical repository: `QcRoaming/PersonalOS`
 - Repository subdirectory: `PersonalOS`
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-17T01:38:44Z
+- State watermark: 2026-12-17T01:53:57Z
 - Latest successful registered experiment: `thesis.chapter6_contract_space_validation`
 - Experiment completed at: `2026-07-24T06:03:58Z`
 
@@ -15,7 +15,7 @@
 
 | Lane | Last activity | Checkpoint | Doing | Next |
 |---|---|---|---|---|
-| `thesis.writing` | 2026-12-17T01:38:44Z | 按内容定位主稿附录 A.7，改为《实验数据处理与统计复核》。移除两张文件清单、本地命令及冗余路径，修订第 5 章四处对应引用。 | 附录 A.7 阅读版正文第 91–94 页，印刷版第 96–99 页。保留候选归并、数值与计时核验、重采样和留一方法，区分同步留出和固定完整库参照。原表 A-10 与 A-11 顺延为 A-8 与 A-9。 | 后续直接编辑 /home/jlq/project/thesis/nwputhesis 主稿并核对 build/graduate.pdf。交换目录 graduate_new.pdf 若仍被占用，关闭后用 make pdf 更新。若取得 K230，按交付包 k230/README.md 补采八个行数。 |
+| `thesis.writing` | 2026-12-17T01:53:57Z | 按 full_thesis_revision_guide.md 六大系统性病灶第 2、5 项修订主稿。清理括号跳转引用，统一全书术语、符号、千分位、插图宽度及图中文字。 | 当前 nwputhesis 主稿保留一处附录表 A-8 的括号引用，区分调用条件与契约包、降低与回退，统一边缘微块及跨库适配模板，明确 D、d、n、N、s_r 与实际段长。Visio 图 1-1、1-2、4-1、4-2 的当前可编辑图源位于 nwputhesis/figures-src/visio。 | 继续直接编辑主稿，按现行图表目录与标签定位。旧指南的 115 页版行号已变。若交换目录的 graduate_new.pdf 仍有文件占用，关闭后再用 make pdf 更新。若取得 K230，按交付包 k230/README.md 补采八个行数。 |
 | `infra.tooling` | 2026-12-05T10:01:28Z | 2026-12-05 已建成并验证 WSL Ubuntu 24.04 项目内的 MLIR 论文绘图工具链。 | 重新确认当前 Docker 容器、镜像和实验 artifact 的有效状态。 | 为 Transform Dialect 实验建立一条可重复执行的环境检查命令和版本清单。 |
 | `research.kernel_aware_gemm` | 2026-12-04T01:03:29Z | 本机分割完整图与独立复测已归档；降低短轴 Softmax 独立立题优先级。 | 真实模型短轴与标签两个先导已完成，无任务在跑；FPRev 维持保留。 | 若扩展本机 MLIR 方向，先把实际 IREE 热点映射到 3×3 卷积并与 ORT 的同层同布局对照，验证编译可影响的开销。 |
 | `skills.mcp` | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 | 在真实文本窗口和语音窗口验证导入触发、会话选择、触发点截断与覆盖级别。 | 重启 Codex CLI 或 VS Code Codex 扩展，并在真实文本/语音窗口、第二账号和第二设备完成端到端验收。 |

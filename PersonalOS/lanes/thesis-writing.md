@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 62
+version: 63
 updated_at: 2026-12-17
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-17T01:38:44Z
+last_activity_at: 2026-12-17T01:53:57Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-17T01:38:44Z
 
 # Doing
 
-- 附录 A.7 阅读版正文第 91–94 页，印刷版第 96–99 页。保留候选归并、数值与计时核验、重采样和留一方法，区分同步留出和固定完整库参照。原表 A-10 与 A-11 顺延为 A-8 与 A-9。
+- 当前 nwputhesis 主稿保留一处附录表 A-8 的括号引用，区分调用条件与契约包、降低与回退，统一边缘微块及跨库适配模板，明确 D、d、n、N、s_r 与实际段长。Visio 图 1-1、1-2、4-1、4-2 的当前可编辑图源位于 nwputhesis/figures-src/visio。
 
 # Next
 
-1. 后续直接编辑 /home/jlq/project/thesis/nwputhesis 主稿并核对 build/graduate.pdf。交换目录 graduate_new.pdf 若仍被占用，关闭后用 make pdf 更新。若取得 K230，按交付包 k230/README.md 补采八个行数。
+1. 继续直接编辑主稿，按现行图表目录与标签定位。旧指南的 115 页版行号已变。若交换目录的 graduate_new.pdf 仍有文件占用，关闭后再用 make pdf 更新。若取得 K230，按交付包 k230/README.md 补采八个行数。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-17T01:38:44Z
 
 # Current Checkpoint
 
-按内容定位主稿附录 A.7，改为《实验数据处理与统计复核》。移除两张文件清单、本地命令及冗余路径，修订第 5 章四处对应引用。
+按 full_thesis_revision_guide.md 六大系统性病灶第 2、5 项修订主稿。清理括号跳转引用，统一全书术语、符号、千分位、插图宽度及图中文字。
 
 # Recent Evidence
 
+- 2026-12-17T01:53:57Z — 阅读版 105 页，印刷版 114 页，编译日志无警告。18 图、29 表编号不变，各表数字核对一致。7 幅图 PDF 及 SVG 复建一致，图 5-5 与表 5-9 在阅读版正文第 59 页。交换目录 graduate_new_引用与术语修订.pdf 与主稿 SHA-256 相同，前缀 f78f99cbcbcb。
+- 2026-12-17T01:53:57Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T01:38:44Z — 阅读版 110 页、印刷版 120 页，均 18 图 29 表。两版目录及引用核对通过。原始记录复算表 5-12 的三组估值和区间、表 A-8 八项任务的分块和耗时，均与主稿一致。交换目录 graduate_new_附录复核.pdf 与主稿 SHA-256 相同，前缀 3710313d3e29。
 - 2026-12-17T01:38:44Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T01:24:43Z — 已核对阅读版 112 页、印刷版 122 页，图目录 23 减至 18，31 个表格数据区与原稿逐一相同。34 个绘图输入校验通过，隔离重绘图 5-5 的 PDF 和 SVG 与主稿一致。交换目录 graduate_new_图5-5.pdf 与主稿 SHA-256 一致，前缀 606d5b454660。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-17T01:38:44Z
 - 2026-12-16T11:07:30Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-16T10:59:58Z — delivery-ch5-20261216-fig44-soft/fig44/checks.json 核验四个组合、四条方向箭头和 79 个末面板元素，两版第五章与初始增补版逐页渲染一致。
 - 2026-12-16T10:59:58Z — artifact: /home/jlq/project/thesis/delivery-ch5-20261216-fig44-soft.zip
-- 2026-12-16T10:50:52Z — delivery-ch5-20261216-fig44-four/fig44/checks.json 核实 79 个末面板元素，阅读版第 46 页、印刷版第 47 页。两版第五章与原增补版逐页渲染一致。
-- 2026-12-16T10:50:52Z — artifact: /home/jlq/project/thesis/delivery-ch5-20261216-fig44-four.zip
