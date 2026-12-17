@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 73
+version: 74
 updated_at: 2026-12-17
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-17T04:26:56Z
+last_activity_at: 2026-12-17T06:38:53Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-17T04:26:56Z
 
 # Doing
 
-- 从左上角 BLIS 配置开始，按向下与右上交替的箭头，依次定位生效入口、核对读写步距、检查余项处理、区分接口事实并生成契约包。主稿和可编辑 Visio、SVG、PDF、绘图脚本与导读均已同步。
+- 主稿已替换图 3-2 并同步图前引导段、Visio 源文件、生成脚本和图源说明。完成两版编译与逐页核对。
 
 # Next
 
-1. 后续评图优先按最新编译 PDF 的图目录和正文页定位。相关图件保留可编辑分组，用当前主稿截图核查版面。
+1. 后续修改继续从最新编译的论文定位图号，并使用 nwputhesis/figures-src/visio/make_source_to_model.py 维护图 3-2。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-17T04:26:56Z
 
 # Current Checkpoint
 
-用户指定参考图上半部的 Step 格式。主稿图 3-2 已由回退后的三栏图改为灰色箭头连接的五步图，图号、图题和图 3-1 保持不变。
+按用户要求优化图 3-2 五步版。第 2 步将左右面板每步写入 6 和 16 个元素对齐至汇编读取 24 和 64 字节。第 3 步标出主循环每轮 4 步与 r>0 时逐步处理余项。第 4 步把微块与步距、推荐段长和 OpenBLAS 运行时列块值分别归为调用条件、性能偏好和未定事实。
 
 # Recent Evidence
 
+- 2026-12-17T06:38:53Z — 核查 BLIS Haswell 单精度写入分支、汇编跳转和 OpenBLAS 参数。阅读版 105 页仅第 36 页变化，印刷版 114 页仅第 42 页变化。图 3-2 两版像素一致，140 个标签均未移动，未见排版警告。预览为 nwputhesis/build/chapter3_fig32_in_context.png。
+- 2026-12-17T06:38:53Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T04:26:56Z — 2026-12-17 12:26 两版 latexmk 均无警告。阅读版 PDF 第 36 页及印刷版第 42 页图 3-2 与题注渲染相同，140 项引用编号及页码一致。复核了 BLIS 配置、读写步距、余项与指纹，另以 OpenBLAS 宏展开核实 sgemm_r。
 - 2026-12-17T04:26:56Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T04:00:05Z — 两版 PDF 与 11:39 备份逐字节一致。独立重编译无警告，全文文本、目录及两幅图所在页渲染一致。阅读版 PDF 第 36 页为图 3-2，印刷版第 42 页。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-17T04:26:56Z
 - 2026-12-17T03:51:22Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T03:10:52Z — 已复核 Haswell 单精度 BLIS 配置、打包写入和汇编步距及余项分支。两版 140 个标签编号、页码和图目录不变，图 3-2 和导读同在正文 23 页（印刷版 24 页），最终日志无警告。
 - 2026-12-17T03:10:52Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-17T02:59:29Z — 两版 PDF 外框均为 0.503 磅实线，内部 143 个图元仅整体平移，16 个连接端点完好。图 4-1 阅读版正文 32 页、印刷版正文 33 页，图目录和总页数均不变，无排版警告。
-- 2026-12-17T02:59:29Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
