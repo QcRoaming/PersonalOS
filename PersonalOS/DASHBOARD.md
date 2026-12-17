@@ -5,7 +5,7 @@
 ## Global
 
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-17T06:58:23Z
+- State watermark: 2026-12-17T10:00:37Z
 - Canonical store: `private_git`
 - Remote repository: `QcRoaming/PersonalOS`
 
@@ -14,7 +14,7 @@
 | Lane | Role | Priority | Status | Last activity | Current checkpoint |
 |---|---|---:|---|---|---|
 | `research.kernel_aware_gemm` | main | P0 | active | 2026-12-04T01:03:29Z | 本机分割完整图与独立复测已归档；降低短轴 Softmax 独立立题优先级。 |
-| `infra.tooling` | supporting | P1 | active | 2026-12-05T10:01:28Z | 2026-12-05 已建成并验证 WSL Ubuntu 24.04 项目内的 MLIR 论文绘图工具链。 |
+| `infra.tooling` | supporting | P1 | active | 2026-12-17T10:00:37Z | 2026-12-17 WSL 的项目目录只保留 algo100、buddygraph 和 thesis。已按明确授权永久清理无关项目、本地改动、合并备份、旧论文副本和整个 Buddy-MLIR 项目，未留恢复包。Docker 已清空并停止。BuddyGraph 改用 WSL 本机工具链。当前论文保留 19 幅正文插图的图源、数据和排版 PDF。 |
 | `thesis.writing` | branch | P1 | active | 2026-12-17T06:58:23Z | 在当前总稿第三章导语后原样放回 chapter3_admission_framework.pdf 作图 3-1，并补充读图说明，章首单页总览。取数图、接口事实图顺延为 3-2、3-3。第 3.4.2 节插入 chapter3_candidate_example.pdf 作图 3-4。 |
 | `learning.inference` | independent | P2 | active | 2026-07-10 | 从 Transformers baseline 进入 vLLM 源码调试；框架学习尚未形成已验证的端到端修改实验。 |
 | `skills.mcp` | supporting | P2 | active | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 |
@@ -42,6 +42,6 @@
 ## Active Blockers
 
 - learning.inference: 最近一次 Qwen3.5 import 链路出现 `torchvision::nms` 与 torch/torchvision 兼容问题；当前环境状态需要重新验证。
-- infra.tooling: 历史 Docker 容器曾出现只读、DNS/代理和 content-store 不一致问题；当前是否完全解决需要重新验证。
+- infra.tooling: 旧论文实验脚本可能引用已删除的 `/buddy-mlir`。重跑相关实验前需要单独配置路径和工具链。
 - research.kernel_aware_gemm: 当前覆盖单线程、行主序 f32 6x16 与 f64 6x8 两个 Haswell Contract，并完成 i7-10750H/i9-14900 两主机验证；任意 stride、更多后端 Contract、线程扩展和普遍跨主机泛化仍未验证。
 - skills.mcp: 跨账号恢复仍需在第二个真实 ChatGPT 账号完成 GitHub 私有仓库授权和固定启动消息验收。
