@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 72
+version: 73
 updated_at: 2026-12-17
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-17T04:00:05Z
+last_activity_at: 2026-12-17T04:26:56Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-17T04:00:05Z
 
 # Doing
 
-- 三栏版图 3-2、正文说明、图题、Visio 和生成脚本、导出图件及两版 PDF 已恢复，当前主稿采用该版本。
+- 从左上角 BLIS 配置开始，按向下与右上交替的箭头，依次定位生效入口、核对读写步距、检查余项处理、区分接口事实并生成契约包。主稿和可编辑 Visio、SVG、PDF、绘图脚本与导读均已同步。
 
 # Next
 
-1. 后续按最新编译主稿的图目录和正文逐页定位。四子图版本已撤回，沿用当前三栏图直至收到新要求。
+1. 后续评图优先按最新编译 PDF 的图目录和正文页定位。相关图件保留可编辑分组，用当前主稿截图核查版面。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-17T04:00:05Z
 
 # Current Checkpoint
 
-用户否决图 3-2 的四子图改稿，已回退到 2026-12-17 11:39 编译的上一个三栏版本。图 3-1 及其他内容保留。
+用户指定参考图上半部的 Step 格式。主稿图 3-2 已由回退后的三栏图改为灰色箭头连接的五步图，图号、图题和图 3-1 保持不变。
 
 # Recent Evidence
 
+- 2026-12-17T04:26:56Z — 2026-12-17 12:26 两版 latexmk 均无警告。阅读版 PDF 第 36 页及印刷版第 42 页图 3-2 与题注渲染相同，140 项引用编号及页码一致。复核了 BLIS 配置、读写步距、余项与指纹，另以 OpenBLAS 宏展开核实 sgemm_r。
+- 2026-12-17T04:26:56Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T04:00:05Z — 两版 PDF 与 11:39 备份逐字节一致。独立重编译无警告，全文文本、目录及两幅图所在页渲染一致。阅读版 PDF 第 36 页为图 3-2，印刷版第 42 页。
 - 2026-12-17T04:00:05Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T03:51:22Z — 2026-12-17 11:50 两版 latexmk 成功。核对 BLIS 注册、加载与打包步距和 OpenBLAS 宏展开。阅读版 105 页，图 3-1、3-2 在 PDF 35、36 页，印刷版 114 页对应 41、42 页。140 项引用编号和页码核对，目录跳转有效，两版图和题注裁图逐像素一致。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-17T04:00:05Z
 - 2026-12-17T03:10:52Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T02:59:29Z — 两版 PDF 外框均为 0.503 磅实线，内部 143 个图元仅整体平移，16 个连接端点完好。图 4-1 阅读版正文 32 页、印刷版正文 33 页，图目录和总页数均不变，无排版警告。
 - 2026-12-17T02:59:29Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-17T02:55:58Z — 图 4-1 与 fig4-1-simple 的 PDF 一致。图 4-2 只改 5 种色值，119 个文字项位置一致，Visio 18 个端点。两版终稿编译无警告，图 4-1、4-2 分别位于阅读版正文 32、37 页和印刷版 33、38 页。
-- 2026-12-17T02:55:58Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
