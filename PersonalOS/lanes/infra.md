@@ -4,11 +4,11 @@ title: Development and Experiment Infrastructure
 role: supporting
 priority: P1
 status: active
-version: 14
+version: 15
 updated_at: 2026-12-17
 keywords: Docker|WSL|Conda|CUDA|torch|torchvision|container|容器|artifact|依赖|环境|QEMU|网络|代理|只读
 imports: none
-last_activity_at: 2026-12-17T11:01:34Z
+last_activity_at: 2026-12-17T12:22:26Z
 ---
 
 # Goal
@@ -17,7 +17,7 @@ last_activity_at: 2026-12-17T11:01:34Z
 
 # Current Checkpoint
 
-WSL /home/jlq/project 下 Buddy-MLIR、IREE、TileLang、Triton 的独立环境均已验证，入口 ./compiler-env，见 COMPILERS.md。Buddy-MLIR 0.1.11 的图优化、Transform 分块和 x86 汇编生成可用。原生源码开发尚缺构建依赖，未切换现有环境。
+在 /home/jlq/project 执行 ./compiler-env buddy-dev 进入 Buddy-MLIR 0.1.11 本地源码开发环境，buddy-build 增量构建，./compiler-env buddy-mlir 保留发布包。Buddy 复用 LLVM 24 SDK，支持 Python 图优化、C++ Pass、CPU 降级与调试。原版转置融合后默认向量化有数值错误，候选修复仅在隔离目录验证，见 .compilers/buddy-dev/README.md。
 
 # Verified Milestones
 
@@ -55,19 +55,20 @@ WSL /home/jlq/project 下 Buddy-MLIR、IREE、TileLang、Triton 的独立环境�
 | Host | Windows + WSL Ubuntu + Docker Desktop | confirmed |
 | Transform artifact | 包含 MLIR/LLVM、Python、TensorFlow、BaCO；CPU-only 可进行核心复现 | confirmed from artifact discussion |
 | Docker Desktop | 2026-12-17 清空容器、镜像、卷和构建缓存后已停止。旧 Buddy-MLIR 项目与挂载已删除，新部署独立运行于 WSL | confirmed |
-| 本机编译器 | 2026-12-17 在 /home/jlq/project 使用 ./compiler-env。Buddy 专用 LLVM 与项目专用 CUDA 工具位于 .compilers，清理时保留目录 | confirmed |
+| 本机编译器 | 2026-12-17 在 /home/jlq/project 使用 ./compiler-env。buddy-dev 加载 Buddy 源码和本地 build，buddy-mlir 保留发布包。保留 .compilers 下的 buddy-dev、LLVM、CUDA 和 Python | confirmed |
 | BuddyGraph | WSL 本机使用 `~/.cache/buddygraph/llvm/build` 和同一缓存目录下的 venv、deps、llvm-cmake-relocated | confirmed |
 | Qwen environment | 2026-12-17 已清理旧项目和专用环境 | confirmed |
 | nature-skills | venv requirements 已部分安装；CDP 未验证 | confirmed historical state |
 
 # Recent Evidence
 
+- 2026-12-17T12:22:26Z — 本地 buddy-dev 分支起点 a10fd4d，源码未改。check-buddy 共 799 项，通过 793，硬件或外部方言不适用 6，失败 0。源码和四个发布入口复查通过。Python 源码断点、GDB、外部 Pass、CPU JIT 及本地二进制执行均实测。
+- 2026-12-17T12:22:26Z — buddy-check-fusion 在未改的 0.1.11 上复现 A @ B.T 被当作 A @ B 计算，融合后 15 项错 14 项。buddy-check-fusion --guard 在单独重链的 CLI 和 Python 绑定上通过 12/12 与 15/15 数值检查，未改默认工具。
+- 2026-12-17T12:22:26Z — artifact: /home/jlq/project/COMPILERS.md
+- 2026-12-17T12:22:26Z — artifact: /home/jlq/project/.compilers/buddy-dev/README.md
 - 2026-12-17T11:01:34Z — Buddy 默认使用 wheel。临时指向 frontend/Python 可运行 permute 和 matmul 融合。自定义 C++ Pass 可用配套 mlir-opt 加载并将标准 IR 传给 buddy-opt，同一插件直接加载到发布版 buddy-opt 缺少 mlir::Pass 符号。CMake 找到 LLVM/MLIR 24 后在 flatc 缺失处停止，系统也缺 FlatBuffers、NUMA 开发包。
 - 2026-12-17T10:55:48Z — 四个环境的依赖检查及示例均通过。Buddy 通过 PyTorch 到 TOSA 和 CPU 向量化矩阵乘法测试。IREE 通过 CPU、CUDA 和 ONNX 导入测试。TileLang 和 Triton 用 PyTorch 2.14.1+cu126 在 GTX 1650 上运行加法内核，结果与 CPU 逐项一致。仅验证本机示例，未全量源码构建。
 - 2026-12-17T10:55:48Z — artifact: /home/jlq/project/COMPILERS.md
 - 2026-12-17T10:00:37Z — WSL 根文件系统已用量从 123.09 GiB 降到 28.63 GiB。docker system df 的镜像、容器、卷、构建缓存均为 0。已卸载旧项目的残留绑定挂载，保留 Docker Desktop 程序。
 - 2026-12-17T10:00:37Z — BuddyGraph 独立保留上游 LLVM/MLIR 工具、头文件、库和 198 个 Python 绑定文件。Release 和 Debug 的 CMake 配置完成，已有构建的 14 项 lit 测试全部通过。
 - 2026-12-17T10:00:37Z — 正文使用 6 幅 Visio 和 13 幅 Python 图。已清理旧稿及交付 ZIP 内的过期图件，保留非图片材料与实验数据。阅读版 105 页、印刷版 114 页均编译通过，make check 和 make check-data 通过。旧稿不再具备独立配图。
-- 2026-12-17T10:00:37Z — artifact: /home/jlq/project/thesis/nwputhesis/figures-src/README.md
-- 2026-12-17T10:00:37Z — artifact: /home/jlq/project/buddygraph/README.md
-- 2026-12-05T10:01:28Z — 项目使用 Ubuntu Python 3.12 + uv venv 与项目内 Ubuntu 原生绘图工具。锁记录均已用于干净目录重建。单栏、双栏各 14 图，合计 112 个 PDF、SVG 与 300/600 DPI PNG 通过批量校验。SVG 编辑回写与自定义 CSV 入口通过，系统 LLVM 18 和 Buddy-MLIR 21 的二进制校验和及 MLIR smoke test 前后一致。实验输入是合成测试数据。
