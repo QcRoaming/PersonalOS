@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 65
+version: 66
 updated_at: 2026-12-17
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-17T02:21:17Z
+last_activity_at: 2026-12-17T02:30:00Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-17T02:21:17Z
 
 # Doing
 
-- 按用户要求只展示对话预览，未将此版换入主稿，未调用论文编译。
+- 示例为分块上限 (24,32,64) 的双侧打包配置，通用向量化开、关以关为代表，回退路径保留两种取值。当前只在对话展示。
 
 # Next
 
-1. 按用户对图 4-1 图解版的反馈继续，确认采用后再替换主稿。
+1. 按用户反馈继续，预览未替换主稿，未编译。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-17T02:21:17Z
 
 # Current Checkpoint
 
-图 4-1 已做去节号、减少文字的独立 Visio 预览，以开关合流和分块示意表示归并和代码生成。
+图 4-1 独立预览改为一对具体配置对照，区分两两归并与 120 组归并到 60 组的总数。
 
 # Recent Evidence
 
+- 2026-12-17T02:30:00Z — e2_normalized_pool.csv 核对 m24_n32_k64_pab_v0 与 v1，PDF、SVG、Visio 回读通过，主稿源图及两版论文 PDF 校验未变。
+- 2026-12-17T02:30:00Z — artifact: /home/jlq/project/thesis/documents/revisions/20261217/fig4-1-pair/preview.png
 - 2026-12-17T02:21:17Z — 图内汉字从 224 减至 87，最大字号从 22 到 18，Visio 回读 16 个端点，核对 19×17 输出示意以及候选统计。
 - 2026-12-17T02:21:17Z — artifact: /home/jlq/project/thesis/documents/revisions/20261217/fig4-1-visual/preview.png
 - 2026-12-17T02:11:01Z — 归档配置与 MLIR 校验通过，120 组归并为 60 组，另 680 组回退；Visio 24 个端点连接完好。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-17T02:21:17Z
 - 2026-12-17T01:53:57Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T01:38:44Z — 阅读版 110 页、印刷版 120 页，均 18 图 29 表。两版目录及引用核对通过。原始记录复算表 5-12 的三组估值和区间、表 A-8 八项任务的分块和耗时，均与主稿一致。交换目录 graduate_new_附录复核.pdf 与主稿 SHA-256 相同，前缀 3710313d3e29。
 - 2026-12-17T01:38:44Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-17T01:24:43Z — 已核对阅读版 112 页、印刷版 122 页，图目录 23 减至 18，31 个表格数据区与原稿逐一相同。34 个绘图输入校验通过，隔离重绘图 5-5 的 PDF 和 SVG 与主稿一致。交换目录 graduate_new_图5-5.pdf 与主稿 SHA-256 一致，前缀 606d5b454660。
-- 2026-12-17T01:24:43Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
