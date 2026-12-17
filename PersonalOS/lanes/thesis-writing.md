@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 75
+version: 76
 updated_at: 2026-12-17
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-17T06:50:16Z
+last_activity_at: 2026-12-17T06:58:23Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-17T06:50:16Z
 
 # Doing
 
-- 原图及两版主稿 PDF 未改动。新图独立生成，预览在 nwputhesis/build/chapter3_candidate_example.png。
+- 已重编阅读版和印刷版，更新图源说明及默认重建列表，核对四幅图、图目录、引用和分页。
 
 # Next
 
-1. 如需排入正文，算例对应第三章从一个候选追踪判定结果与实际调用小节。绘图入口为 chapter3.py chapter3_candidate_example。
+1. 第三章四图请以最新总稿为准，四个正文页预览见 nwputhesis/build/chapter3_figure_pages.pdf。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-17T06:50:16Z
 
 # Current Checkpoint
 
-按用户最后确认，用图一 chapter3_candidate_flow.pdf 的纵向流程框、浅蓝判断菱形和右侧四个结果框绘制图二 BLIS Haswell 单精度判定算例，另存 chapter3_candidate_example.pdf 和可编辑 SVG。
+在当前总稿第三章导语后原样放回 chapter3_admission_framework.pdf 作图 3-1，并补充读图说明，章首单页总览。取数图、接口事实图顺延为 3-2、3-3。第 3.4.2 节插入 chapter3_candidate_example.pdf 作图 3-4。
 
 # Recent Evidence
 
+- 2026-12-17T06:58:23Z — 阅读版 107 页，图 3-1 至 3-4 的 PDF 页为 35、36、37、44。印刷版 116 页，对应 41、42、43、50。原图文件未变，四图两版同像素，20 条图目录、142 个标签及编译日志核对通过。
+- 2026-12-17T06:58:23Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T06:50:16Z — 按分块上限与任务尺寸的不同排列复算两组余量分别为 (0,0,0) 和 (4,10,2)。核验全部五条路径、PDF 字体嵌入、SVG 文字可编辑、重绘一致和原图生成逻辑不变。
 - 2026-12-17T06:50:16Z — artifact: /home/jlq/project/thesis/nwputhesis/content/figures/chapter3_candidate_example.pdf
 - 2026-12-17T06:38:53Z — 核查 BLIS Haswell 单精度写入分支、汇编跳转和 OpenBLAS 参数。阅读版 105 页仅第 36 页变化，印刷版 114 页仅第 42 页变化。图 3-2 两版像素一致，140 个标签均未移动，未见排版警告。预览为 nwputhesis/build/chapter3_fig32_in_context.png。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-17T06:50:16Z
 - 2026-12-17T04:26:56Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T04:00:05Z — 两版 PDF 与 11:39 备份逐字节一致。独立重编译无警告，全文文本、目录及两幅图所在页渲染一致。阅读版 PDF 第 36 页为图 3-2，印刷版第 42 页。
 - 2026-12-17T04:00:05Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-17T03:51:22Z — 2026-12-17 11:50 两版 latexmk 成功。核对 BLIS 注册、加载与打包步距和 OpenBLAS 宏展开。阅读版 105 页，图 3-1、3-2 在 PDF 35、36 页，印刷版 114 页对应 41、42 页。140 项引用编号和页码核对，目录跳转有效，两版图和题注裁图逐像素一致。
-- 2026-12-17T03:51:22Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
