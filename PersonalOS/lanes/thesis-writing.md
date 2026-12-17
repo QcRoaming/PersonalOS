@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 68
+version: 69
 updated_at: 2026-12-17
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-17T02:55:58Z
+last_activity_at: 2026-12-17T02:59:29Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-17T02:55:58Z
 
 # Doing
 
-- 阅读版 105 页、印刷版 114 页，已核对两张图和章节引用。图 4-1 仅示意两张卡片归为一张和 120 组到 60 组，图 4-2 蓝色完整块、灰紫色边缘块。
+- 主稿已同步 Visio、图元生成程序及导出图，阅读版和印刷版已编译核对。
 
 # Next
 
-1. 保持在 nwputhesis 主稿继续修改，按照最新图表目录核对页码。若取得 K230，按交付包 k230/README.md 补采八个行数。
+1. 按最新反馈继续在 nwputhesis 主稿中修改，并用新编译的 PDF 核验图表。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-17T02:55:58Z
 
 # Current Checkpoint
 
-简化版图 4-1 已插回主稿，图 4-2 原橙色改为低饱和灰紫等色，Visio、JSON、SVG、PDF 均同步。
+图 4-1 整图外侧新增细实线框，原右上虚线框粗细不变。
 
 # Recent Evidence
 
+- 2026-12-17T02:59:29Z — 两版 PDF 外框均为 0.503 磅实线，内部 143 个图元仅整体平移，16 个连接端点完好。图 4-1 阅读版正文 32 页、印刷版正文 33 页，图目录和总页数均不变，无排版警告。
+- 2026-12-17T02:59:29Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T02:55:58Z — 图 4-1 与 fig4-1-simple 的 PDF 一致。图 4-2 只改 5 种色值，119 个文字项位置一致，Visio 18 个端点。两版终稿编译无警告，图 4-1、4-2 分别位于阅读版正文 32、37 页和印刷版 33、38 页。
 - 2026-12-17T02:55:58Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T02:50:44Z — 检查了图内文字、SVG、Visio 和独立图 PDF，16 个连接端点完好。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-17T02:55:58Z
 - 2026-12-17T02:30:00Z — artifact: /home/jlq/project/thesis/documents/revisions/20261217/fig4-1-pair/preview.png
 - 2026-12-17T02:21:17Z — 图内汉字从 224 减至 87，最大字号从 22 到 18，Visio 回读 16 个端点，核对 19×17 输出示意以及候选统计。
 - 2026-12-17T02:21:17Z — artifact: /home/jlq/project/thesis/documents/revisions/20261217/fig4-1-visual/preview.png
-- 2026-12-17T02:11:01Z — 归档配置与 MLIR 校验通过，120 组归并为 60 组，另 680 组回退；Visio 24 个端点连接完好。
-- 2026-12-17T02:11:01Z — artifact: /home/jlq/project/thesis/nwputhesis/build/chapter4_schedule_overview.png
