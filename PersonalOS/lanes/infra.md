@@ -4,11 +4,11 @@ title: Development and Experiment Infrastructure
 role: supporting
 priority: P1
 status: active
-version: 12
+version: 13
 updated_at: 2026-12-17
 keywords: Docker|WSL|Conda|CUDA|torch|torchvision|container|容器|artifact|依赖|环境|QEMU|网络|代理|只读
 imports: none
-last_activity_at: 2026-12-17T10:00:37Z
+last_activity_at: 2026-12-17T10:55:48Z
 ---
 
 # Goal
@@ -17,7 +17,7 @@ last_activity_at: 2026-12-17T10:00:37Z
 
 # Current Checkpoint
 
-2026-12-17 WSL 的项目目录只保留 algo100、buddygraph 和 thesis。已按明确授权永久清理无关项目、本地改动、合并备份、旧论文副本和整个 Buddy-MLIR 项目，未留恢复包。Docker 已清空并停止。BuddyGraph 改用 WSL 本机工具链。当前论文保留 19 幅正文插图的图源、数据和排版 PDF。
+在 WSL 的 /home/jlq/project 重新部署 Buddy-MLIR 0.1.11，并部署 IREE 3.15.0、TileLang 0.1.16、Triton 3.8.0。四个仓库按发布标签检出，使用各自的 .venv 和官方预编译包。运行 ./compiler-env 项目名进入环境，./compiler-env check 复测。旧的 /buddy-mlir 路径和 Docker 挂载没有恢复。
 
 # Verified Milestones
 
@@ -54,13 +54,16 @@ last_activity_at: 2026-12-17T10:00:37Z
 |---|---|---|
 | Host | Windows + WSL Ubuntu + Docker Desktop | confirmed |
 | Transform artifact | 包含 MLIR/LLVM、Python、TensorFlow、BaCO；CPU-only 可进行核心复现 | confirmed from artifact discussion |
-| Docker Desktop | 2026-12-17 清空容器、镜像、卷和构建缓存后已停止。Buddy-MLIR 宿主项目和挂载已删除 | confirmed |
+| Docker Desktop | 2026-12-17 清空容器、镜像、卷和构建缓存后已停止。旧 Buddy-MLIR 项目与挂载已删除，新部署独立运行于 WSL | confirmed |
+| 本机编译器 | 2026-12-17 在 /home/jlq/project 使用 ./compiler-env。Buddy 专用 LLVM 与项目专用 CUDA 工具位于 .compilers，清理时保留目录 | confirmed |
 | BuddyGraph | WSL 本机使用 `~/.cache/buddygraph/llvm/build` 和同一缓存目录下的 venv、deps、llvm-cmake-relocated | confirmed |
 | Qwen environment | 2026-12-17 已清理旧项目和专用环境 | confirmed |
 | nature-skills | venv requirements 已部分安装；CDP 未验证 | confirmed historical state |
 
 # Recent Evidence
 
+- 2026-12-17T10:55:48Z — 四个环境的依赖检查及示例均通过。Buddy 通过 PyTorch 到 TOSA 和 CPU 向量化矩阵乘法测试。IREE 通过 CPU、CUDA 和 ONNX 导入测试。TileLang 和 Triton 用 PyTorch 2.14.1+cu126 在 GTX 1650 上运行加法内核，结果与 CPU 逐项一致。仅验证本机示例，未全量源码构建。
+- 2026-12-17T10:55:48Z — artifact: /home/jlq/project/COMPILERS.md
 - 2026-12-17T10:00:37Z — WSL 根文件系统已用量从 123.09 GiB 降到 28.63 GiB。docker system df 的镜像、容器、卷、构建缓存均为 0。已卸载旧项目的残留绑定挂载，保留 Docker Desktop 程序。
 - 2026-12-17T10:00:37Z — BuddyGraph 独立保留上游 LLVM/MLIR 工具、头文件、库和 198 个 Python 绑定文件。Release 和 Debug 的 CMake 配置完成，已有构建的 14 项 lit 测试全部通过。
 - 2026-12-17T10:00:37Z — 正文使用 6 幅 Visio 和 13 幅 Python 图。已清理旧稿及交付 ZIP 内的过期图件，保留非图片材料与实验数据。阅读版 105 页、印刷版 114 页均编译通过，make check 和 make check-data 通过。旧稿不再具备独立配图。
@@ -69,5 +72,3 @@ last_activity_at: 2026-12-17T10:00:37Z
 - 2026-12-05T10:01:28Z — 项目使用 Ubuntu Python 3.12 + uv venv 与项目内 Ubuntu 原生绘图工具。锁记录均已用于干净目录重建。单栏、双栏各 14 图，合计 112 个 PDF、SVG 与 300/600 DPI PNG 通过批量校验。SVG 编辑回写与自定义 CSV 入口通过，系统 LLVM 18 和 Buddy-MLIR 21 的二进制校验和及 MLIR smoke test 前后一致。实验输入是合成测试数据。
 - 2026-12-05T10:01:28Z — artifact: /home/jlq/project/thesis/mlir-paper-figures/README.md
 - 2026-11-08T12:03:07Z — 首次提交包含 71836 个文件路径，嵌套仓库以含本地修改的普通文件快照纳入，未上传嵌套 Git 历史，原本地 Git 元数据保留；排除缓存与依赖忽略的可重建产物，保留实验记录和最终 PDF。原工作目录及从提交导出的干净副本均通过 make check（125 条证据引用、205 个源码快照文件及 i9/K230 校验清单）。GitHub API 确认私有、默认分支 main 和远端提交一致，本地工作区干净。
-- 2026-11-08T12:03:07Z — artifact: https://github.com/QcRoaming/thesis/commit/e787bbde5ac4489b78795d75b0e035741e7f265f
-- 2026-11-08T12:03:07Z — artifact: /home/jlq/project/thesis/GITHUB.md
