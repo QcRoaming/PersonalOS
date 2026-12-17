@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 66
+version: 67
 updated_at: 2026-12-17
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-17T02:30:00Z
+last_activity_at: 2026-12-17T02:50:44Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-17T02:30:00Z
 
 # Doing
 
-- 示例为分块上限 (24,32,64) 的双侧打包配置，通用向量化开、关以关为代表，回退路径保留两种取值。当前只在对话展示。
+- 根据反馈将归并框与回退支路中的开关文字和参数示例删除，单图导出完成。
 
 # Next
 
-1. 按用户反馈继续，预览未替换主稿，未编译。
+1. 以 fig4-1-simple 的预览为准，尚未替换主稿或编译，等待用户反馈。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-17T02:30:00Z
 
 # Current Checkpoint
 
-图 4-1 独立预览改为一对具体配置对照，区分两两归并与 120 组归并到 60 组的总数。
+图 4-1 独立预览精简归并部分，仅保留等价配置归并、两张配置卡片合为一张和 120 组到 60 组，去除开关说明。
 
 # Recent Evidence
 
+- 2026-12-17T02:50:44Z — 检查了图内文字、SVG、Visio 和独立图 PDF，16 个连接端点完好。
+- 2026-12-17T02:50:44Z — artifact: /home/jlq/project/thesis/documents/revisions/20261217/fig4-1-simple/preview.png
 - 2026-12-17T02:30:00Z — e2_normalized_pool.csv 核对 m24_n32_k64_pab_v0 与 v1，PDF、SVG、Visio 回读通过，主稿源图及两版论文 PDF 校验未变。
 - 2026-12-17T02:30:00Z — artifact: /home/jlq/project/thesis/documents/revisions/20261217/fig4-1-pair/preview.png
 - 2026-12-17T02:21:17Z — 图内汉字从 224 减至 87，最大字号从 22 到 18，Visio 回读 16 个端点，核对 19×17 输出示意以及候选统计。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-17T02:30:00Z
 - 2026-12-17T02:11:01Z — artifact: /home/jlq/project/thesis/nwputhesis/build/chapter4_schedule_overview.png
 - 2026-12-17T01:53:57Z — 阅读版 105 页，印刷版 114 页，编译日志无警告。18 图、29 表编号不变，各表数字核对一致。7 幅图 PDF 及 SVG 复建一致，图 5-5 与表 5-9 在阅读版正文第 59 页。交换目录 graduate_new_引用与术语修订.pdf 与主稿 SHA-256 相同，前缀 f78f99cbcbcb。
 - 2026-12-17T01:53:57Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-17T01:38:44Z — 阅读版 110 页、印刷版 120 页，均 18 图 29 表。两版目录及引用核对通过。原始记录复算表 5-12 的三组估值和区间、表 A-8 八项任务的分块和耗时，均与主稿一致。交换目录 graduate_new_附录复核.pdf 与主稿 SHA-256 相同，前缀 3710313d3e29。
-- 2026-12-17T01:38:44Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
