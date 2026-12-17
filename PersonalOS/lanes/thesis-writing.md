@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 74
+version: 75
 updated_at: 2026-12-17
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-17T06:38:53Z
+last_activity_at: 2026-12-17T06:50:16Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-17T06:38:53Z
 
 # Doing
 
-- 主稿已替换图 3-2 并同步图前引导段、Visio 源文件、生成脚本和图源说明。完成两版编译与逐页核对。
+- 原图及两版主稿 PDF 未改动。新图独立生成，预览在 nwputhesis/build/chapter3_candidate_example.png。
 
 # Next
 
-1. 后续修改继续从最新编译的论文定位图号，并使用 nwputhesis/figures-src/visio/make_source_to_model.py 维护图 3-2。
+1. 如需排入正文，算例对应第三章从一个候选追踪判定结果与实际调用小节。绘图入口为 chapter3.py chapter3_candidate_example。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-17T06:38:53Z
 
 # Current Checkpoint
 
-按用户要求优化图 3-2 五步版。第 2 步将左右面板每步写入 6 和 16 个元素对齐至汇编读取 24 和 64 字节。第 3 步标出主循环每轮 4 步与 r>0 时逐步处理余项。第 4 步把微块与步距、推荐段长和 OpenBLAS 运行时列块值分别归为调用条件、性能偏好和未定事实。
+按用户最后确认，用图一 chapter3_candidate_flow.pdf 的纵向流程框、浅蓝判断菱形和右侧四个结果框绘制图二 BLIS Haswell 单精度判定算例，另存 chapter3_candidate_example.pdf 和可编辑 SVG。
 
 # Recent Evidence
 
+- 2026-12-17T06:50:16Z — 按分块上限与任务尺寸的不同排列复算两组余量分别为 (0,0,0) 和 (4,10,2)。核验全部五条路径、PDF 字体嵌入、SVG 文字可编辑、重绘一致和原图生成逻辑不变。
+- 2026-12-17T06:50:16Z — artifact: /home/jlq/project/thesis/nwputhesis/content/figures/chapter3_candidate_example.pdf
 - 2026-12-17T06:38:53Z — 核查 BLIS Haswell 单精度写入分支、汇编跳转和 OpenBLAS 参数。阅读版 105 页仅第 36 页变化，印刷版 114 页仅第 42 页变化。图 3-2 两版像素一致，140 个标签均未移动，未见排版警告。预览为 nwputhesis/build/chapter3_fig32_in_context.png。
 - 2026-12-17T06:38:53Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T04:26:56Z — 2026-12-17 12:26 两版 latexmk 均无警告。阅读版 PDF 第 36 页及印刷版第 42 页图 3-2 与题注渲染相同，140 项引用编号及页码一致。复核了 BLIS 配置、读写步距、余项与指纹，另以 OpenBLAS 宏展开核实 sgemm_r。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-17T06:38:53Z
 - 2026-12-17T04:00:05Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T03:51:22Z — 2026-12-17 11:50 两版 latexmk 成功。核对 BLIS 注册、加载与打包步距和 OpenBLAS 宏展开。阅读版 105 页，图 3-1、3-2 在 PDF 35、36 页，印刷版 114 页对应 41、42 页。140 项引用编号和页码核对，目录跳转有效，两版图和题注裁图逐像素一致。
 - 2026-12-17T03:51:22Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-17T03:10:52Z — 已复核 Haswell 单精度 BLIS 配置、打包写入和汇编步距及余项分支。两版 140 个标签编号、页码和图目录不变，图 3-2 和导读同在正文 23 页（印刷版 24 页），最终日志无警告。
-- 2026-12-17T03:10:52Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
