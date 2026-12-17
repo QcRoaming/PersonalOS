@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 69
+version: 70
 updated_at: 2026-12-17
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-17T02:59:29Z
+last_activity_at: 2026-12-17T03:10:52Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-17T02:59:29Z
 
 # Doing
 
-- 主稿已同步 Visio、图元生成程序及导出图，阅读版和印刷版已编译核对。
+- 主稿图 3-2 的可编辑 Visio、JSON、PDF、SVG 及生成程序统一存于 nwputhesis/figures-src/visio。
 
 # Next
 
-1. 按最新反馈继续在 nwputhesis 主稿中修改，并用新编译的 PDF 核验图表。
+1. 后续直接修改 nwputhesis 主稿并核验排版，图 3-2 使用当前 visio 目录下的版本。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-17T02:59:29Z
 
 # Current Checkpoint
 
-图 4-1 整图外侧新增细实线框，原右上虚线框粗细不变。
+图 3-2 重画为读写步距与分段示意，区分调用条件和性能偏好。读图说明移到图前，生效入口对照放图后。
 
 # Recent Evidence
 
+- 2026-12-17T03:10:52Z — 已复核 Haswell 单精度 BLIS 配置、打包写入和汇编步距及余项分支。两版 140 个标签编号、页码和图目录不变，图 3-2 和导读同在正文 23 页（印刷版 24 页），最终日志无警告。
+- 2026-12-17T03:10:52Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T02:59:29Z — 两版 PDF 外框均为 0.503 磅实线，内部 143 个图元仅整体平移，16 个连接端点完好。图 4-1 阅读版正文 32 页、印刷版正文 33 页，图目录和总页数均不变，无排版警告。
 - 2026-12-17T02:59:29Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T02:55:58Z — 图 4-1 与 fig4-1-simple 的 PDF 一致。图 4-2 只改 5 种色值，119 个文字项位置一致，Visio 18 个端点。两版终稿编译无警告，图 4-1、4-2 分别位于阅读版正文 32、37 页和印刷版 33、38 页。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-17T02:59:29Z
 - 2026-12-17T02:50:44Z — artifact: /home/jlq/project/thesis/documents/revisions/20261217/fig4-1-simple/preview.png
 - 2026-12-17T02:30:00Z — e2_normalized_pool.csv 核对 m24_n32_k64_pab_v0 与 v1，PDF、SVG、Visio 回读通过，主稿源图及两版论文 PDF 校验未变。
 - 2026-12-17T02:30:00Z — artifact: /home/jlq/project/thesis/documents/revisions/20261217/fig4-1-pair/preview.png
-- 2026-12-17T02:21:17Z — 图内汉字从 224 减至 87，最大字号从 22 到 18，Visio 回读 16 个端点，核对 19×17 输出示意以及候选统计。
-- 2026-12-17T02:21:17Z — artifact: /home/jlq/project/thesis/documents/revisions/20261217/fig4-1-visual/preview.png
