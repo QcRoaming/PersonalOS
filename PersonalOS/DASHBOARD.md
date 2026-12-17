@@ -5,7 +5,7 @@
 ## Global
 
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-17T10:55:48Z
+- State watermark: 2026-12-17T11:01:34Z
 - Canonical store: `private_git`
 - Remote repository: `QcRoaming/PersonalOS`
 
@@ -14,7 +14,7 @@
 | Lane | Role | Priority | Status | Last activity | Current checkpoint |
 |---|---|---:|---|---|---|
 | `research.kernel_aware_gemm` | main | P0 | active | 2026-12-04T01:03:29Z | 本机分割完整图与独立复测已归档；降低短轴 Softmax 独立立题优先级。 |
-| `infra.tooling` | supporting | P1 | active | 2026-12-17T10:55:48Z | 在 WSL 的 /home/jlq/project 重新部署 Buddy-MLIR 0.1.11，并部署 IREE 3.15.0、TileLang 0.1.16、Triton 3.8.0。四个仓库按发布标签检出，使用各自的 .venv 和官方预编译包。运行 ./compiler-env 项目名进入环境，./compiler-env check 复测。旧的 /buddy-mlir 路径和 Docker 挂载没有恢复。 |
+| `infra.tooling` | supporting | P1 | active | 2026-12-17T11:01:34Z | WSL /home/jlq/project 下 Buddy-MLIR、IREE、TileLang、Triton 的独立环境均已验证，入口 ./compiler-env，见 COMPILERS.md。Buddy-MLIR 0.1.11 的图优化、Transform 分块和 x86 汇编生成可用。原生源码开发尚缺构建依赖，未切换现有环境。 |
 | `thesis.writing` | branch | P1 | active | 2026-12-17T06:58:23Z | 在当前总稿第三章导语后原样放回 chapter3_admission_framework.pdf 作图 3-1，并补充读图说明，章首单页总览。取数图、接口事实图顺延为 3-2、3-3。第 3.4.2 节插入 chapter3_candidate_example.pdf 作图 3-4。 |
 | `learning.inference` | independent | P2 | active | 2026-07-10 | 从 Transformers baseline 进入 vLLM 源码调试；框架学习尚未形成已验证的端到端修改实验。 |
 | `skills.mcp` | supporting | P2 | active | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 |

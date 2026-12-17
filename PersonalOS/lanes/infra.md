@@ -4,11 +4,11 @@ title: Development and Experiment Infrastructure
 role: supporting
 priority: P1
 status: active
-version: 13
+version: 14
 updated_at: 2026-12-17
 keywords: Docker|WSL|Conda|CUDA|torch|torchvision|container|容器|artifact|依赖|环境|QEMU|网络|代理|只读
 imports: none
-last_activity_at: 2026-12-17T10:55:48Z
+last_activity_at: 2026-12-17T11:01:34Z
 ---
 
 # Goal
@@ -17,7 +17,7 @@ last_activity_at: 2026-12-17T10:55:48Z
 
 # Current Checkpoint
 
-在 WSL 的 /home/jlq/project 重新部署 Buddy-MLIR 0.1.11，并部署 IREE 3.15.0、TileLang 0.1.16、Triton 3.8.0。四个仓库按发布标签检出，使用各自的 .venv 和官方预编译包。运行 ./compiler-env 项目名进入环境，./compiler-env check 复测。旧的 /buddy-mlir 路径和 Docker 挂载没有恢复。
+WSL /home/jlq/project 下 Buddy-MLIR、IREE、TileLang、Triton 的独立环境均已验证，入口 ./compiler-env，见 COMPILERS.md。Buddy-MLIR 0.1.11 的图优化、Transform 分块和 x86 汇编生成可用。原生源码开发尚缺构建依赖，未切换现有环境。
 
 # Verified Milestones
 
@@ -62,6 +62,7 @@ last_activity_at: 2026-12-17T10:55:48Z
 
 # Recent Evidence
 
+- 2026-12-17T11:01:34Z — Buddy 默认使用 wheel。临时指向 frontend/Python 可运行 permute 和 matmul 融合。自定义 C++ Pass 可用配套 mlir-opt 加载并将标准 IR 传给 buddy-opt，同一插件直接加载到发布版 buddy-opt 缺少 mlir::Pass 符号。CMake 找到 LLVM/MLIR 24 后在 flatc 缺失处停止，系统也缺 FlatBuffers、NUMA 开发包。
 - 2026-12-17T10:55:48Z — 四个环境的依赖检查及示例均通过。Buddy 通过 PyTorch 到 TOSA 和 CPU 向量化矩阵乘法测试。IREE 通过 CPU、CUDA 和 ONNX 导入测试。TileLang 和 Triton 用 PyTorch 2.14.1+cu126 在 GTX 1650 上运行加法内核，结果与 CPU 逐项一致。仅验证本机示例，未全量源码构建。
 - 2026-12-17T10:55:48Z — artifact: /home/jlq/project/COMPILERS.md
 - 2026-12-17T10:00:37Z — WSL 根文件系统已用量从 123.09 GiB 降到 28.63 GiB。docker system df 的镜像、容器、卷、构建缓存均为 0。已卸载旧项目的残留绑定挂载，保留 Docker Desktop 程序。
@@ -70,5 +71,3 @@ last_activity_at: 2026-12-17T10:55:48Z
 - 2026-12-17T10:00:37Z — artifact: /home/jlq/project/thesis/nwputhesis/figures-src/README.md
 - 2026-12-17T10:00:37Z — artifact: /home/jlq/project/buddygraph/README.md
 - 2026-12-05T10:01:28Z — 项目使用 Ubuntu Python 3.12 + uv venv 与项目内 Ubuntu 原生绘图工具。锁记录均已用于干净目录重建。单栏、双栏各 14 图，合计 112 个 PDF、SVG 与 300/600 DPI PNG 通过批量校验。SVG 编辑回写与自定义 CSV 入口通过，系统 LLVM 18 和 Buddy-MLIR 21 的二进制校验和及 MLIR smoke test 前后一致。实验输入是合成测试数据。
-- 2026-12-05T10:01:28Z — artifact: /home/jlq/project/thesis/mlir-paper-figures/README.md
-- 2026-11-08T12:03:07Z — 首次提交包含 71836 个文件路径，嵌套仓库以含本地修改的普通文件快照纳入，未上传嵌套 Git 历史，原本地 Git 元数据保留；排除缓存与依赖忽略的可重建产物，保留实验记录和最终 PDF。原工作目录及从提交导出的干净副本均通过 make check（125 条证据引用、205 个源码快照文件及 i9/K230 校验清单）。GitHub API 确认私有、默认分支 main 和远端提交一致，本地工作区干净。
