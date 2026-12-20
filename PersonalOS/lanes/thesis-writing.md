@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 86
+version: 87
 updated_at: 2026-12-20
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-20T12:40:49Z
+last_activity_at: 2026-12-20T13:16:21Z
 ---
 
 # Goal
@@ -37,7 +37,7 @@ last_activity_at: 2026-12-20T12:40:49Z
 
 # Doing
 
-- 本轮在 i7 上补全四路 23040 条入口级和 128 条整乘诊断，190×250×250 的临时块申请 188 次减至 1 次，复制量不变。单批计时有后台负载。定向故障检出旧法 40/140，全元素 140/140。未改原工程与正文。
+- 图 1-1 的 Visio、图元 JSON、正文矢量图和插图索引已同步。阅读版第 19 页、印刷版第 26 页均为正文第 8 页。
 
 # Next
 
@@ -71,10 +71,12 @@ last_activity_at: 2026-12-20T12:40:49Z
 
 # Current Checkpoint
 
-独立核查 P0-2、P0-3、P0-4，原论文只读。BLASFEO 原生成和手写版各漏 144/144 非有限初值覆盖用例，独立零源各 0/144。补做 BLIS 四路同核对照，已验证原生能力及循环外复用。原外机投影有确定性盲区。
+图 1-1 与第 1.3 节改为同一动态矩阵乘法任务下的三条路径比较。入口列出矩阵尺寸与任务属性，模型投影保留为背景和实验实例。融合路径用蓝色虚线框，连线统一为 1.30 pt。
 
 # Recent Evidence
 
+- 2026-12-20T13:16:21Z — Visio 88 个连接端点移动与复位通过。两版 PDF 的 42 条直线均无重叠，与两支空心箭头轮廓同为 0.701 pt。阅读版与交换版一致，双版无未解析引用或越界警告。
+- 2026-12-20T13:16:21Z — artifact: /home/jlq/project/thesis/nwputhesis/figures-src/visio/chapter1_problem_roadmap.vsdx
 - 2026-12-20T12:40:49Z — 生成器产物和指定原生源码字节比对一致，GCC13.3两优化档独立重编复现，四路计时压缩包复算一致，完成逻辑输出补录清单与主机脚本自测。
 - 2026-12-20T12:40:49Z — artifact: /home/jlq/project/thesis/documents/reviews/2026-12-20-p0-2-4/README.md
 - 2026-12-20T12:14:32Z — 调度空间56项与契约验证9项测试均通过，隔离重放93600个静态配置，make check通过。复核报告112个索引链接及61页原文和选页比对通过。
@@ -83,5 +85,3 @@ last_activity_at: 2026-12-20T12:40:49Z
 - 2026-12-20T11:58:10Z — artifact: /home/jlq/project/thesis/documents/reviews/2026-12-20_review10.pdf
 - 2026-12-20T11:50:18Z — 原检查器重放36项93600配置得到34267个代表元和3757个目标代表元，另核对51840组静态整除判据、原30例与补充12例。两个BLIS包各11条提取记录中3条交叉核对标记与自动解析重叠，另有8条人工复核记录。608条方阵测量进程核对入选次数2/8/7/15，容量14/54/56/152 KiB。阅读版110页、印刷版120页无警告，关键链接52处通过，双语摘要未改，34页核对稿。
 - 2026-12-20T11:50:18Z — artifact: /home/jlq/project/thesis/nwputhesis/build/review-19-26.pdf
-- 2026-12-20T10:45:10Z — 108000次首次命中模拟、224个候选、80条轨迹、40对10,000轮任务整群重采样、63个动态进程与1152组探针均从归档复算。表5-8平均差+0.0032、-0.0193、-0.0099。阅读版107页、印刷版120页均无警告，21页预览79个跳转，摘要不变，交换版哈希与阅读版d6ecbf5d一致。
-- 2026-12-20T10:45:10Z — artifact: /home/jlq/project/thesis/nwputhesis/build/review-8-18.pdf
