@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 87
+version: 88
 updated_at: 2026-12-20
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-20T13:16:21Z
+last_activity_at: 2026-12-20T13:18:46Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-20T13:16:21Z
 
 # Doing
 
-- 图 1-1 的 Visio、图元 JSON、正文矢量图和插图索引已同步。阅读版第 19 页、印刷版第 26 页均为正文第 8 页。
+- 双版论文和实验复核包已生成。历史数据与补充协议分开留存，未新增GEMM计时。
 
 # Next
 
-1. 如需落稿，保留冻结版历史边界，修订清单4-4、表5-4、两版摘要和边缘能力定位。i9/K230 无历史完整输出，外机结论限定为通过指定投影测试，按清单补录442组共约96 MiB。
+1. 保留第7、20条暂定处理及图1-1修订。P0-2/3/4另行跟进，冻结版历史证据与新实验分开，外机原结论限指定投影，完整输出补录计划沿用上次记录。
 
 # Blockers
 
@@ -71,10 +71,13 @@ last_activity_at: 2026-12-20T13:16:21Z
 
 # Current Checkpoint
 
-图 1-1 与第 1.3 节改为同一动态矩阵乘法任务下的三条路径比较。入口列出矩阵尺寸与任务属性，模型投影保留为背景和实验实例。融合路径用蓝色虚线框，连线统一为 1.30 pt。
+已完成质询4与5。表1-1按候选筛选和内核调用分层，3.4.5与表3-4并入1.2，保留近期图1-1与1.3三条路径说明。2.4.2只述通用理论。5.4.3区分原始局部搜索和固定实测池编码对照，补充附录A.7.6表A-11，更新第6章。
 
 # Recent Evidence
 
+- 2026-12-20T13:18:46Z — BaCO 3.0.0两种编码各40条，另有40条随机，核验224个候选及23520个EI。1e-12内全并列840/840与7/840，第5次三维减独热+0.0406，第10次均27/40，随机30/40。第25次三维与随机均全部找到最优。
+- 2026-12-20T13:18:46Z — 阅读110页、印刷122页，表1-1和A-11及5.4.3分页已核。make check、双版日志、桌面副本、解压后复算与再次导出一致。
+- 2026-12-20T13:18:46Z — artifact: /home/jlq/project/thesis/experiments/review5_encoding，nwputhesis/build/review5-encoding.zip，graduate.pdf，graduate-print.pdf
 - 2026-12-20T13:16:21Z — Visio 88 个连接端点移动与复位通过。两版 PDF 的 42 条直线均无重叠，与两支空心箭头轮廓同为 0.701 pt。阅读版与交换版一致，双版无未解析引用或越界警告。
 - 2026-12-20T13:16:21Z — artifact: /home/jlq/project/thesis/nwputhesis/figures-src/visio/chapter1_problem_roadmap.vsdx
 - 2026-12-20T12:40:49Z — 生成器产物和指定原生源码字节比对一致，GCC13.3两优化档独立重编复现，四路计时压缩包复算一致，完成逻辑输出补录清单与主机脚本自测。
@@ -82,6 +85,3 @@ last_activity_at: 2026-12-20T13:16:21Z
 - 2026-12-20T12:14:32Z — 调度空间56项与契约验证9项测试均通过，隔离重放93600个静态配置，make check通过。复核报告112个索引链接及61页原文和选页比对通过。
 - 2026-12-20T12:14:32Z — artifact: /home/jlq/project/thesis/documents/reviews/2026-12-20_review10-revised.pdf
 - 2026-12-20T11:58:10Z — 核对阅读版415c9ef346da、印刷版4ab4e66af81e及原始记录。原静态检查器在未打包96×256×128上关闭回退后由回退转拒绝，在190×250×250双侧打包上关闭边缘或余项适配由适配转回退。两链接实际可访问。报告110个索引链接与54页摘录已比对，未重测性能。
-- 2026-12-20T11:58:10Z — artifact: /home/jlq/project/thesis/documents/reviews/2026-12-20_review10.pdf
-- 2026-12-20T11:50:18Z — 原检查器重放36项93600配置得到34267个代表元和3757个目标代表元，另核对51840组静态整除判据、原30例与补充12例。两个BLIS包各11条提取记录中3条交叉核对标记与自动解析重叠，另有8条人工复核记录。608条方阵测量进程核对入选次数2/8/7/15，容量14/54/56/152 KiB。阅读版110页、印刷版120页无警告，关键链接52处通过，双语摘要未改，34页核对稿。
-- 2026-12-20T11:50:18Z — artifact: /home/jlq/project/thesis/nwputhesis/build/review-19-26.pdf
