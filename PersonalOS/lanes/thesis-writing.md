@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 76
-updated_at: 2026-12-17
+version: 77
+updated_at: 2026-12-20
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-17T06:58:23Z
+last_activity_at: 2026-12-20T09:20:23Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-17T06:58:23Z
 
 # Doing
 
-- 已重编阅读版和印刷版，更新图源说明及默认重建列表，核对四幅图、图目录、引用和分页。
+- 已完成两版编译与摘要逐段核对，更新桌面交换目录 graduate_new.pdf。
 
 # Next
 
-1. 第三章四图请以最新总稿为准，四个正文页预览见 nwputhesis/build/chapter3_figure_pages.pdf。
+1. 本次中文摘要修改已完成。
 
 # Blockers
 
@@ -69,10 +69,12 @@ last_activity_at: 2026-12-17T06:58:23Z
 
 # Current Checkpoint
 
-在当前总稿第三章导语后原样放回 chapter3_admission_framework.pdf 作图 3-1，并补充读图说明，章首单页总览。取数图、接口事实图顺延为 3-2、3-3。第 3.4.2 节插入 chapter3_candidate_example.pdf 作图 3-4。
+按作者原文替换总稿中文摘要三项工作，去除编号，原总结与关键词同页。英文摘要保留原文与编号。
 
 # Recent Evidence
 
+- 2026-12-20T09:20:23Z — 阅读版 105 页，印刷版 114 页，仅中文摘要两页文本有变化，书签未变，两版编译无警告。
+- 2026-12-20T09:20:23Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/abstract.tex
 - 2026-12-17T06:58:23Z — 阅读版 107 页，图 3-1 至 3-4 的 PDF 页为 35、36、37、44。印刷版 116 页，对应 41、42、43、50。原图文件未变，四图两版同像素，20 条图目录、142 个标签及编译日志核对通过。
 - 2026-12-17T06:58:23Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T06:50:16Z — 按分块上限与任务尺寸的不同排列复算两组余量分别为 (0,0,0) 和 (4,10,2)。核验全部五条路径、PDF 字体嵌入、SVG 文字可编辑、重绘一致和原图生成逻辑不变。
@@ -81,5 +83,3 @@ last_activity_at: 2026-12-17T06:58:23Z
 - 2026-12-17T06:38:53Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T04:26:56Z — 2026-12-17 12:26 两版 latexmk 均无警告。阅读版 PDF 第 36 页及印刷版第 42 页图 3-2 与题注渲染相同，140 项引用编号及页码一致。复核了 BLIS 配置、读写步距、余项与指纹，另以 OpenBLAS 宏展开核实 sgemm_r。
 - 2026-12-17T04:26:56Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-17T04:00:05Z — 两版 PDF 与 11:39 备份逐字节一致。独立重编译无警告，全文文本、目录及两幅图所在页渲染一致。阅读版 PDF 第 36 页为图 3-2，印刷版第 42 页。
-- 2026-12-17T04:00:05Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
