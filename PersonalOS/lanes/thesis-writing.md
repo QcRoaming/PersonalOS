@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 89
+version: 90
 updated_at: 2026-12-20
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-20T13:21:28Z
+last_activity_at: 2026-12-20T13:30:44Z
 ---
 
 # Goal
@@ -37,7 +37,7 @@ last_activity_at: 2026-12-20T13:21:28Z
 
 # Doing
 
-- 图 1-1 的 Visio、图元描述与排版用图已同步更新。阅读版 110 页、印刷版 122 页，图在正文第 8 页。
+- 图 4-1 的可编辑 Visio、JSON、生成脚本、矢量 PDF 和第四章引图段落已同步。阅读版第44页为正文第33页，印刷版第53页为正文第35页。
 
 # Next
 
@@ -71,10 +71,12 @@ last_activity_at: 2026-12-20T13:21:28Z
 
 # Current Checkpoint
 
-图 1-1 左上框保留通用矩阵尺寸，将任务属性换成缩小的 QKV 投影示例，保留 Qwen、PyTorch 跟踪、合并后的矩阵尺寸及两种输入行数。第 1.3 节仍以同一矩阵乘法任务比较三条路径。
+图 4-1 已改为通用总体架构图。去除装饰图标与第 17 项任务计数，正文第 4.1.3 节单独保留并核实算例。BLIS 和 OpenBLAS RVV 从可调用候选分别接入，独立跨库 C 模板从入口条件接入，底行说明各路径核验内容。
 
 # Recent Evidence
 
+- 2026-12-20T13:30:44Z — Visio 重开后 24/24 个端点跟随移动与复位；29 行文字与图元描述一致，PDF 字体已嵌入。双版 110/122 页，图目录与标签页码不变，文本变化限第4章三页，阅读版与交换副本相同。make check 与 make check-data 通过。
+- 2026-12-20T13:30:44Z — artifact: /home/jlq/project/thesis/nwputhesis/figures-src/visio/chapter4_schedule_overview.vsdx，nwputhesis/content/figures/chapter4_schedule_overview.pdf
 - 2026-12-20T13:21:28Z — 在质询4和5修订稿上核验，双版文字变动只在阅读版第19页、印刷版第26页。Visio 92个端点通过移动与复位，46条连接线统一为1.30 pt。双版无未解析引用或越界警告，阅读版与交换版一致。
 - 2026-12-20T13:21:28Z — artifact: /home/jlq/project/thesis/nwputhesis/figures-src/visio/chapter1_problem_roadmap.vsdx
 - 2026-12-20T13:18:46Z — BaCO 3.0.0两种编码各40条，另有40条随机，核验224个候选及23520个EI。1e-12内全并列840/840与7/840，第5次三维减独热+0.0406，第10次均27/40，随机30/40。第25次三维与随机均全部找到最优。
@@ -83,5 +85,3 @@ last_activity_at: 2026-12-20T13:21:28Z
 - 2026-12-20T13:16:21Z — Visio 88 个连接端点移动与复位通过。两版 PDF 的 42 条直线均无重叠，与两支空心箭头轮廓同为 0.701 pt。阅读版与交换版一致，双版无未解析引用或越界警告。
 - 2026-12-20T13:16:21Z — artifact: /home/jlq/project/thesis/nwputhesis/figures-src/visio/chapter1_problem_roadmap.vsdx
 - 2026-12-20T12:40:49Z — 生成器产物和指定原生源码字节比对一致，GCC13.3两优化档独立重编复现，四路计时压缩包复算一致，完成逻辑输出补录清单与主机脚本自测。
-- 2026-12-20T12:40:49Z — artifact: /home/jlq/project/thesis/documents/reviews/2026-12-20-p0-2-4/README.md
-- 2026-12-20T12:14:32Z — 调度空间56项与契约验证9项测试均通过，隔离重放93600个静态配置，make check通过。复核报告112个索引链接及61页原文和选页比对通过。
