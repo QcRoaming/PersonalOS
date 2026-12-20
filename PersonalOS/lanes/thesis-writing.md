@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 80
+version: 81
 updated_at: 2026-12-20
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-20T10:23:16Z
+last_activity_at: 2026-12-20T10:29:37Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-20T10:23:16Z
 
 # Doing
 
-- 已完成两版编译、分页、交叉引用及独立解压复算。原始数据与实验脚本在 experiments/review34，修改预览和数据包在 nwputhesis/build。
+- 第五章、方阵扫描、附录和第六章相关段落已修改。双版编译与交叉引用检查完成，桌面交换目录及 14 页修改预览已更新。
 
 # Next
 
-1. 后续引用估值保持固定基线留一、同步留一及冻结分块复测分开。复测重编并补 64 字节预读区，不能将跨批差异完全归因于择优。
+1. 后续落稿保持段落衔接，避免过多短句，修改摘要时继续中英文同步。
 
 # Blockers
 
@@ -50,6 +50,7 @@ last_activity_at: 2026-12-20T10:23:16Z
 
 # Decisions
 
+- 论文落稿时避免连续使用过多短句。将围绕同一结论的条件、证据和解释自然衔接，比较对象或统计口径变化时保留必要的停顿。
 - 修改中文摘要时同步更新英文摘要，两版的段落、编号、统计口径、实验数据和结论范围须对应。
 - 面试投屏使用精简展示版，保留六步主链与 A/B/C/D 贡献标记；完整原图保留用于备讲与技术追问，不被展示版覆盖。
 - 面试讲解以一段 matmul MLIR 的端到端编译执行链为主轴，在对应步骤标注调用建模、候选生成、微内核接入和验证贡献；Transform 调度独立画为控制箭头。
@@ -70,10 +71,12 @@ last_activity_at: 2026-12-20T10:23:16Z
 
 # Current Checkpoint
 
-落实评阅第 3、4 条。补写 5.5.1 及 5.6 的左面板重复打包、短归约和 QKV 分项开销，保留 0.483 及两平台 0/10。5.4.4 与附录表 A-2 按原始记录并列同批与候选留一估值，表 5-13 新增 i7 双精度冻结分块后的两批同日复测，更新绪论、结论和附录。
+按作者行文偏好润色评阅第 3、4 条相关段落，减少短句堆叠，保留不同统计口径及结论边界。
 
 # Recent Evidence
 
+- 2026-12-20T10:29:37Z — 逐文件比对数字、数学表达式、图表、引用与标签一致。两版摘要未变，阅读版 106 页，印刷版 118 页。
+- 2026-12-20T10:29:37Z — artifact: /home/jlq/project/thesis/nwputhesis/build/review-3-4.pdf
 - 2026-12-20T10:23:16Z — 单精度固定 BLIS 0.966 至 0.801，显式向量化 5.23 至 4.33。原 i7 双精度 1.0638，同步留一 0.9282。冻结 36 项分块和原 19 项任务组合，2 批各 15 轮共 2160 条核验通过，几何均值 0.8063、0.7897，原组合净节省 -0.2343、-0.3248 ms。阅读版 106 页，印刷版 118 页。
 - 2026-12-20T10:23:16Z — artifact: /home/jlq/project/thesis/nwputhesis/build/review-3-4-data.zip
 - 2026-12-20T10:06:06Z — 阅读版 104 页，3.4.5 与表 3-4 分别在正文 31、32 页。印刷版 116 页，对应正文 32、33 页。文献 [11]、[17]、[30] 编号未改，目录与 5.4.3 跳转通过。
@@ -82,5 +85,3 @@ last_activity_at: 2026-12-20T10:23:16Z
 - 2026-12-20T09:50:48Z — artifact: /home/jlq/project/thesis/nwputhesis/build/abstract-section-1-2-4.pdf（四页预览，表 1-1 可跳转文献原页）
 - 2026-12-20T09:20:23Z — 阅读版 105 页，印刷版 114 页，仅中文摘要两页文本有变化，书签未变，两版编译无警告。
 - 2026-12-20T09:20:23Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/abstract.tex
-- 2026-12-17T06:58:23Z — 阅读版 107 页，图 3-1 至 3-4 的 PDF 页为 35、36、37、44。印刷版 116 页，对应 41、42、43、50。原图文件未变，四图两版同像素，20 条图目录、142 个标签及编译日志核对通过。
-- 2026-12-17T06:58:23Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
