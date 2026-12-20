@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 91
+version: 92
 updated_at: 2026-12-20
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-20T13:52:27Z
+last_activity_at: 2026-12-20T14:05:08Z
 ---
 
 # Goal
@@ -37,7 +37,7 @@ last_activity_at: 2026-12-20T13:52:27Z
 
 # Doing
 
-- 第1、4、5、6章与排版稿已同步，保留图4-1与图1-1，不改中英文摘要。
+- 阅读版、印刷版与桌面交换副本已更新。仅阅读版第28、46页与印刷版第35、55页的渲染发生变化。
 
 # Next
 
@@ -71,10 +71,12 @@ last_activity_at: 2026-12-20T13:52:27Z
 
 # Current Checkpoint
 
-完成跨章表述与术语修订。第1.2.4节改为三项共性问题，计数对照与不可交换方阵核验集中于1.3，删除贡献首项三处算法前引。第6.1节据记录补充12项入口描述变异误接纳及登记核验修复结果。统一面板步距和右权重面板零偏置前缀填充。
+正文行内西文字体核对完成。第2章两处 memref 类型与第4章四处 none、ab 枚举和说明改用小四号 Times New Roman。保留学校标题样式、独立清单和图内字体，未改模板。
 
 # Recent Evidence
 
+- 2026-12-20T14:05:08Z — 实测目标文本均为 TimesNewRomanPSMT 11.955 PDF pt。双版逐页核对文字、渲染和目录，页数仍为110和122，编译无警告，make check 通过。
+- 2026-12-20T14:05:08Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/chapter2.tex、chapter4.tex 与 nwputhesis/build/graduate.pdf、graduate-print.pdf
 - 2026-12-20T13:52:27Z — 核对 e1_binding_before.csv、e1_binding_results.csv 和原30项记录。两个字段各6项，修复前全误接纳，后全拒绝并定位，未执行变异原生调用。两版110/122页，目录和图目录不变，日志无警告，make check通过，阅读版已与交换副本核对。
 - 2026-12-20T13:52:27Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/chapter1.tex、chapter4.tex、chapter5.tex、chapter6.tex
 - 2026-12-20T13:30:44Z — Visio 重开后 24/24 个端点跟随移动与复位；29 行文字与图元描述一致，PDF 字体已嵌入。双版 110/122 页，图目录与标签页码不变，文本变化限第4章三页，阅读版与交换副本相同。make check 与 make check-data 通过。
@@ -83,5 +85,3 @@ last_activity_at: 2026-12-20T13:52:27Z
 - 2026-12-20T13:21:28Z — artifact: /home/jlq/project/thesis/nwputhesis/figures-src/visio/chapter1_problem_roadmap.vsdx
 - 2026-12-20T13:18:46Z — BaCO 3.0.0两种编码各40条，另有40条随机，核验224个候选及23520个EI。1e-12内全并列840/840与7/840，第5次三维减独热+0.0406，第10次均27/40，随机30/40。第25次三维与随机均全部找到最优。
 - 2026-12-20T13:18:46Z — 阅读110页、印刷122页，表1-1和A-11及5.4.3分页已核。make check、双版日志、桌面副本、解压后复算与再次导出一致。
-- 2026-12-20T13:18:46Z — artifact: /home/jlq/project/thesis/experiments/review5_encoding，nwputhesis/build/review5-encoding.zip，graduate.pdf，graduate-print.pdf
-- 2026-12-20T13:16:21Z — Visio 88 个连接端点移动与复位通过。两版 PDF 的 42 条直线均无重叠，与两支空心箭头轮廓同为 0.701 pt。阅读版与交换版一致，双版无未解析引用或越界警告。
