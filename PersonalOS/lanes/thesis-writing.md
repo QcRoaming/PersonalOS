@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 81
+version: 82
 updated_at: 2026-12-20
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-20T10:29:37Z
+last_activity_at: 2026-12-20T10:45:10Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-20T10:29:37Z
 
 # Doing
 
-- 第五章、方阵扫描、附录和第六章相关段落已修改。双版编译与交叉引用检查完成，桌面交换目录及 14 页修改预览已更新。
+- 论文已更新并完成双版复核，表A-2新增24组进程计时范围，附录A.7.1新增表A-8，原留一表顺延为A-9。
 
 # Next
 
-1. 后续落稿保持段落衔接，避免过多短句，修改摘要时继续中英文同步。
+1. 后续审阅按节号和标签定位。保持流畅学术长句及中英文摘要对应，区分受测候选池与全空间、25个不同查询与历史25次回调，跨核不比较绝对耗时。
 
 # Blockers
 
@@ -71,10 +71,12 @@ last_activity_at: 2026-12-20T10:29:37Z
 
 # Current Checkpoint
 
-按作者行文偏好润色评阅第 3、4 条相关段落，减少短句堆叠，保留不同统计口径及结论边界。
+完成评阅第8至18条。补足分段累加和28维独热搜索的理论对应、第三与第五章衔接、核绑定与计时协议、投影误差与有效吞吐率、探针构成、任务整群重采样和数据来源。
 
 # Recent Evidence
 
+- 2026-12-20T10:45:10Z — 108000次首次命中模拟、224个候选、80条轨迹、40对10,000轮任务整群重采样、63个动态进程与1152组探针均从归档复算。表5-8平均差+0.0032、-0.0193、-0.0099。阅读版107页、印刷版120页均无警告，21页预览79个跳转，摘要不变，交换版哈希与阅读版d6ecbf5d一致。
+- 2026-12-20T10:45:10Z — artifact: /home/jlq/project/thesis/nwputhesis/build/review-8-18.pdf
 - 2026-12-20T10:29:37Z — 逐文件比对数字、数学表达式、图表、引用与标签一致。两版摘要未变，阅读版 106 页，印刷版 118 页。
 - 2026-12-20T10:29:37Z — artifact: /home/jlq/project/thesis/nwputhesis/build/review-3-4.pdf
 - 2026-12-20T10:23:16Z — 单精度固定 BLIS 0.966 至 0.801，显式向量化 5.23 至 4.33。原 i7 双精度 1.0638，同步留一 0.9282。冻结 36 项分块和原 19 项任务组合，2 批各 15 轮共 2160 条核验通过，几何均值 0.8063、0.7897，原组合净节省 -0.2343、-0.3248 ms。阅读版 106 页，印刷版 118 页。
@@ -83,5 +85,3 @@ last_activity_at: 2026-12-20T10:29:37Z
 - 2026-12-20T10:06:06Z — artifact: /home/jlq/project/thesis/nwputhesis/build/abstract-section-3-4-5.pdf
 - 2026-12-20T09:50:48Z — 阅读版 103 页，印刷版 114 页，摘要各一页。正文第 6–7 页为 1.2.4，表 1-1 在第 7 页。两版 83 条参考文献，新增 [71]–[73]，目录、引用与日志检查通过。
 - 2026-12-20T09:50:48Z — artifact: /home/jlq/project/thesis/nwputhesis/build/abstract-section-1-2-4.pdf（四页预览，表 1-1 可跳转文献原页）
-- 2026-12-20T09:20:23Z — 阅读版 105 页，印刷版 114 页，仅中文摘要两页文本有变化，书签未变，两版编译无警告。
-- 2026-12-20T09:20:23Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/abstract.tex
