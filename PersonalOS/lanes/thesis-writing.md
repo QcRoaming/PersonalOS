@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 78
+version: 79
 updated_at: 2026-12-20
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-20T09:50:48Z
+last_activity_at: 2026-12-20T10:06:06Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-20T09:50:48Z
 
 # Doing
 
-- 已核对相关原文，新增 3 条引文。阅读版、印刷版均编译通过，桌面交换目录 graduate_new.pdf 与阅读版一致。
+- 已完成原文核对、两版编译、交叉引用与分页检查，桌面交换目录 graduate_new.pdf 和阅读版相同。
 
 # Next
 
-1. 后续继续修改论文时保持中英文摘要逐段对应。
+1. 后续修改摘要继续保持中英文逐段对应。
 
 # Blockers
 
@@ -70,10 +70,12 @@ last_activity_at: 2026-12-20T09:50:48Z
 
 # Current Checkpoint
 
-P1-1 已修改。删除中英文摘要的末尾总结，英文按中文三段无编号改写。第 1.2.4 节与表 1-1 在承认现有映射验证、约束调优和微内核生成能力的基础上，限定固定入口的取数、包装、写回及实参核验问题。
+恢复摘要首段“主要工作如下”及英文对应句。保留 3.2.1，在 3.4.4 后插入 3.4.5 与表 3-4，对照 TVM 模板式调优、Ansor、BaCO 和固定微内核候选筛选。链接 5.4.3 的实测子池离线重放，说明 TVM 与 Ansor 仅作机制比较。
 
 # Recent Evidence
 
+- 2026-12-20T10:06:06Z — 阅读版 104 页，3.4.5 与表 3-4 分别在正文 31、32 页。印刷版 116 页，对应正文 32、33 页。文献 [11]、[17]、[30] 编号未改，目录与 5.4.3 跳转通过。
+- 2026-12-20T10:06:06Z — artifact: /home/jlq/project/thesis/nwputhesis/build/abstract-section-3-4-5.pdf
 - 2026-12-20T09:50:48Z — 阅读版 103 页，印刷版 114 页，摘要各一页。正文第 6–7 页为 1.2.4，表 1-1 在第 7 页。两版 83 条参考文献，新增 [71]–[73]，目录、引用与日志检查通过。
 - 2026-12-20T09:50:48Z — artifact: /home/jlq/project/thesis/nwputhesis/build/abstract-section-1-2-4.pdf（四页预览，表 1-1 可跳转文献原页）
 - 2026-12-20T09:20:23Z — 阅读版 105 页，印刷版 114 页，仅中文摘要两页文本有变化，书签未变，两版编译无警告。
@@ -82,5 +84,3 @@ P1-1 已修改。删除中英文摘要的末尾总结，英文按中文三段无
 - 2026-12-17T06:58:23Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-17T06:50:16Z — 按分块上限与任务尺寸的不同排列复算两组余量分别为 (0,0,0) 和 (4,10,2)。核验全部五条路径、PDF 字体嵌入、SVG 文字可编辑、重绘一致和原图生成逻辑不变。
 - 2026-12-17T06:50:16Z — artifact: /home/jlq/project/thesis/nwputhesis/content/figures/chapter3_candidate_example.pdf
-- 2026-12-17T06:38:53Z — 核查 BLIS Haswell 单精度写入分支、汇编跳转和 OpenBLAS 参数。阅读版 105 页仅第 36 页变化，印刷版 114 页仅第 42 页变化。图 3-2 两版像素一致，140 个标签均未移动，未见排版警告。预览为 nwputhesis/build/chapter3_fig32_in_context.png。
-- 2026-12-17T06:38:53Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
