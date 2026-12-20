@@ -5,7 +5,7 @@
 ## Global
 
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-20T10:06:06Z
+- State watermark: 2026-12-20T10:23:16Z
 - Canonical store: `private_git`
 - Remote repository: `QcRoaming/PersonalOS`
 
@@ -15,7 +15,7 @@
 |---|---|---:|---|---|---|
 | `research.kernel_aware_gemm` | main | P0 | active | 2026-12-04T01:03:29Z | 本机分割完整图与独立复测已归档；降低短轴 Softmax 独立立题优先级。 |
 | `infra.tooling` | supporting | P1 | active | 2026-12-17T12:22:26Z | 在 /home/jlq/project 执行 ./compiler-env buddy-dev 进入 Buddy-MLIR 0.1.11 本地源码开发环境，buddy-build 增量构建，./compiler-env buddy-mlir 保留发布包。Buddy 复用 LLVM 24 SDK，支持 Python 图优化、C++ Pass、CPU 降级与调试。原版转置融合后默认向量化有数值错误，候选修复仅在隔离目录验证，见 .compilers/buddy-dev/README.md。 |
-| `thesis.writing` | branch | P1 | active | 2026-12-20T10:06:06Z | 恢复摘要首段“主要工作如下”及英文对应句。保留 3.2.1，在 3.4.4 后插入 3.4.5 与表 3-4，对照 TVM 模板式调优、Ansor、BaCO 和固定微内核候选筛选。链接 5.4.3 的实测子池离线重放，说明 TVM 与 Ansor 仅作机制比较。 |
+| `thesis.writing` | branch | P1 | active | 2026-12-20T10:23:16Z | 落实评阅第 3、4 条。补写 5.5.1 及 5.6 的左面板重复打包、短归约和 QKV 分项开销，保留 0.483 及两平台 0/10。5.4.4 与附录表 A-2 按原始记录并列同批与候选留一估值，表 5-13 新增 i7 双精度冻结分块后的两批同日复测，更新绪论、结论和附录。 |
 | `learning.inference` | independent | P2 | active | 2026-07-10 | 从 Transformers baseline 进入 vLLM 源码调试；框架学习尚未形成已验证的端到端修改实验。 |
 | `skills.mcp` | supporting | P2 | active | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 |
 | `markets.ai_infrastructure` | independent | P3 | paused | 2026-07-10 | 已完成 AI → 存储 → 半导体 → 光模块/CPO → 电力与基础设施的初步讨论；当前没有明确持续任务，支线暂停。 |

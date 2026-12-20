@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 79
+version: 80
 updated_at: 2026-12-20
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-20T10:06:06Z
+last_activity_at: 2026-12-20T10:23:16Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-20T10:06:06Z
 
 # Doing
 
-- 已完成原文核对、两版编译、交叉引用与分页检查，桌面交换目录 graduate_new.pdf 和阅读版相同。
+- 已完成两版编译、分页、交叉引用及独立解压复算。原始数据与实验脚本在 experiments/review34，修改预览和数据包在 nwputhesis/build。
 
 # Next
 
-1. 后续修改摘要继续保持中英文逐段对应。
+1. 后续引用估值保持固定基线留一、同步留一及冻结分块复测分开。复测重编并补 64 字节预读区，不能将跨批差异完全归因于择优。
 
 # Blockers
 
@@ -70,10 +70,12 @@ last_activity_at: 2026-12-20T10:06:06Z
 
 # Current Checkpoint
 
-恢复摘要首段“主要工作如下”及英文对应句。保留 3.2.1，在 3.4.4 后插入 3.4.5 与表 3-4，对照 TVM 模板式调优、Ansor、BaCO 和固定微内核候选筛选。链接 5.4.3 的实测子池离线重放，说明 TVM 与 Ansor 仅作机制比较。
+落实评阅第 3、4 条。补写 5.5.1 及 5.6 的左面板重复打包、短归约和 QKV 分项开销，保留 0.483 及两平台 0/10。5.4.4 与附录表 A-2 按原始记录并列同批与候选留一估值，表 5-13 新增 i7 双精度冻结分块后的两批同日复测，更新绪论、结论和附录。
 
 # Recent Evidence
 
+- 2026-12-20T10:23:16Z — 单精度固定 BLIS 0.966 至 0.801，显式向量化 5.23 至 4.33。原 i7 双精度 1.0638，同步留一 0.9282。冻结 36 项分块和原 19 项任务组合，2 批各 15 轮共 2160 条核验通过，几何均值 0.8063、0.7897，原组合净节省 -0.2343、-0.3248 ms。阅读版 106 页，印刷版 118 页。
+- 2026-12-20T10:23:16Z — artifact: /home/jlq/project/thesis/nwputhesis/build/review-3-4-data.zip
 - 2026-12-20T10:06:06Z — 阅读版 104 页，3.4.5 与表 3-4 分别在正文 31、32 页。印刷版 116 页，对应正文 32、33 页。文献 [11]、[17]、[30] 编号未改，目录与 5.4.3 跳转通过。
 - 2026-12-20T10:06:06Z — artifact: /home/jlq/project/thesis/nwputhesis/build/abstract-section-3-4-5.pdf
 - 2026-12-20T09:50:48Z — 阅读版 103 页，印刷版 114 页，摘要各一页。正文第 6–7 页为 1.2.4，表 1-1 在第 7 页。两版 83 条参考文献，新增 [71]–[73]，目录、引用与日志检查通过。
@@ -82,5 +84,3 @@ last_activity_at: 2026-12-20T10:06:06Z
 - 2026-12-20T09:20:23Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/abstract.tex
 - 2026-12-17T06:58:23Z — 阅读版 107 页，图 3-1 至 3-4 的 PDF 页为 35、36、37、44。印刷版 116 页，对应 41、42、43、50。原图文件未变，四图两版同像素，20 条图目录、142 个标签及编译日志核对通过。
 - 2026-12-17T06:58:23Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-17T06:50:16Z — 按分块上限与任务尺寸的不同排列复算两组余量分别为 (0,0,0) 和 (4,10,2)。核验全部五条路径、PDF 字体嵌入、SVG 文字可编辑、重绘一致和原图生成逻辑不变。
-- 2026-12-17T06:50:16Z — artifact: /home/jlq/project/thesis/nwputhesis/content/figures/chapter3_candidate_example.pdf
