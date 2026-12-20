@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 88
+version: 89
 updated_at: 2026-12-20
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-20T13:18:46Z
+last_activity_at: 2026-12-20T13:21:28Z
 ---
 
 # Goal
@@ -37,7 +37,7 @@ last_activity_at: 2026-12-20T13:18:46Z
 
 # Doing
 
-- 双版论文和实验复核包已生成。历史数据与补充协议分开留存，未新增GEMM计时。
+- 图 1-1 的 Visio、图元描述与排版用图已同步更新。阅读版 110 页、印刷版 122 页，图在正文第 8 页。
 
 # Next
 
@@ -71,10 +71,12 @@ last_activity_at: 2026-12-20T13:18:46Z
 
 # Current Checkpoint
 
-已完成质询4与5。表1-1按候选筛选和内核调用分层，3.4.5与表3-4并入1.2，保留近期图1-1与1.3三条路径说明。2.4.2只述通用理论。5.4.3区分原始局部搜索和固定实测池编码对照，补充附录A.7.6表A-11，更新第6章。
+图 1-1 左上框保留通用矩阵尺寸，将任务属性换成缩小的 QKV 投影示例，保留 Qwen、PyTorch 跟踪、合并后的矩阵尺寸及两种输入行数。第 1.3 节仍以同一矩阵乘法任务比较三条路径。
 
 # Recent Evidence
 
+- 2026-12-20T13:21:28Z — 在质询4和5修订稿上核验，双版文字变动只在阅读版第19页、印刷版第26页。Visio 92个端点通过移动与复位，46条连接线统一为1.30 pt。双版无未解析引用或越界警告，阅读版与交换版一致。
+- 2026-12-20T13:21:28Z — artifact: /home/jlq/project/thesis/nwputhesis/figures-src/visio/chapter1_problem_roadmap.vsdx
 - 2026-12-20T13:18:46Z — BaCO 3.0.0两种编码各40条，另有40条随机，核验224个候选及23520个EI。1e-12内全并列840/840与7/840，第5次三维减独热+0.0406，第10次均27/40，随机30/40。第25次三维与随机均全部找到最优。
 - 2026-12-20T13:18:46Z — 阅读110页、印刷122页，表1-1和A-11及5.4.3分页已核。make check、双版日志、桌面副本、解压后复算与再次导出一致。
 - 2026-12-20T13:18:46Z — artifact: /home/jlq/project/thesis/experiments/review5_encoding，nwputhesis/build/review5-encoding.zip，graduate.pdf，graduate-print.pdf
@@ -83,5 +85,3 @@ last_activity_at: 2026-12-20T13:18:46Z
 - 2026-12-20T12:40:49Z — 生成器产物和指定原生源码字节比对一致，GCC13.3两优化档独立重编复现，四路计时压缩包复算一致，完成逻辑输出补录清单与主机脚本自测。
 - 2026-12-20T12:40:49Z — artifact: /home/jlq/project/thesis/documents/reviews/2026-12-20-p0-2-4/README.md
 - 2026-12-20T12:14:32Z — 调度空间56项与契约验证9项测试均通过，隔离重放93600个静态配置，make check通过。复核报告112个索引链接及61页原文和选页比对通过。
-- 2026-12-20T12:14:32Z — artifact: /home/jlq/project/thesis/documents/reviews/2026-12-20_review10-revised.pdf
-- 2026-12-20T11:58:10Z — 核对阅读版415c9ef346da、印刷版4ab4e66af81e及原始记录。原静态检查器在未打包96×256×128上关闭回退后由回退转拒绝，在190×250×250双侧打包上关闭边缘或余项适配由适配转回退。两链接实际可访问。报告110个索引链接与54页摘录已比对，未重测性能。
