@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 77
+version: 78
 updated_at: 2026-12-20
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-20T09:20:23Z
+last_activity_at: 2026-12-20T09:50:48Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-20T09:20:23Z
 
 # Doing
 
-- 已完成两版编译与摘要逐段核对，更新桌面交换目录 graduate_new.pdf。
+- 已核对相关原文，新增 3 条引文。阅读版、印刷版均编译通过，桌面交换目录 graduate_new.pdf 与阅读版一致。
 
 # Next
 
-1. 本次中文摘要修改已完成。
+1. 后续继续修改论文时保持中英文摘要逐段对应。
 
 # Blockers
 
@@ -50,6 +50,7 @@ last_activity_at: 2026-12-20T09:20:23Z
 
 # Decisions
 
+- 修改中文摘要时同步更新英文摘要，两版的段落、编号、统计口径、实验数据和结论范围须对应。
 - 面试投屏使用精简展示版，保留六步主链与 A/B/C/D 贡献标记；完整原图保留用于备讲与技术追问，不被展示版覆盖。
 - 面试讲解以一段 matmul MLIR 的端到端编译执行链为主轴，在对应步骤标注调用建模、候选生成、微内核接入和验证贡献；Transform 调度独立画为控制箭头。
 - 论文具体内容默认给出 XeLaTeX 可编译片段。
@@ -69,10 +70,12 @@ last_activity_at: 2026-12-20T09:20:23Z
 
 # Current Checkpoint
 
-按作者原文替换总稿中文摘要三项工作，去除编号，原总结与关键词同页。英文摘要保留原文与编号。
+P1-1 已修改。删除中英文摘要的末尾总结，英文按中文三段无编号改写。第 1.2.4 节与表 1-1 在承认现有映射验证、约束调优和微内核生成能力的基础上，限定固定入口的取数、包装、写回及实参核验问题。
 
 # Recent Evidence
 
+- 2026-12-20T09:50:48Z — 阅读版 103 页，印刷版 114 页，摘要各一页。正文第 6–7 页为 1.2.4，表 1-1 在第 7 页。两版 83 条参考文献，新增 [71]–[73]，目录、引用与日志检查通过。
+- 2026-12-20T09:50:48Z — artifact: /home/jlq/project/thesis/nwputhesis/build/abstract-section-1-2-4.pdf（四页预览，表 1-1 可跳转文献原页）
 - 2026-12-20T09:20:23Z — 阅读版 105 页，印刷版 114 页，仅中文摘要两页文本有变化，书签未变，两版编译无警告。
 - 2026-12-20T09:20:23Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/abstract.tex
 - 2026-12-17T06:58:23Z — 阅读版 107 页，图 3-1 至 3-4 的 PDF 页为 35、36、37、44。印刷版 116 页，对应 41、42、43、50。原图文件未变，四图两版同像素，20 条图目录、142 个标签及编译日志核对通过。
@@ -81,5 +84,3 @@ last_activity_at: 2026-12-20T09:20:23Z
 - 2026-12-17T06:50:16Z — artifact: /home/jlq/project/thesis/nwputhesis/content/figures/chapter3_candidate_example.pdf
 - 2026-12-17T06:38:53Z — 核查 BLIS Haswell 单精度写入分支、汇编跳转和 OpenBLAS 参数。阅读版 105 页仅第 36 页变化，印刷版 114 页仅第 42 页变化。图 3-2 两版像素一致，140 个标签均未移动，未见排版警告。预览为 nwputhesis/build/chapter3_fig32_in_context.png。
 - 2026-12-17T06:38:53Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-17T04:26:56Z — 2026-12-17 12:26 两版 latexmk 均无警告。阅读版 PDF 第 36 页及印刷版第 42 页图 3-2 与题注渲染相同，140 项引用编号及页码一致。复核了 BLIS 配置、读写步距、余项与指纹，另以 OpenBLAS 宏展开核实 sgemm_r。
-- 2026-12-17T04:26:56Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
