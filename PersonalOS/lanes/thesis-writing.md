@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 95
+version: 96
 updated_at: 2026-12-21
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-21T08:46:18Z
+last_activity_at: 2026-12-21T09:05:54Z
 ---
 
 # Goal
@@ -71,10 +71,12 @@ last_activity_at: 2026-12-21T08:46:18Z
 
 # Current Checkpoint
 
-按2025版写作指南独立核查 nwputhesis 当前专业硕士稿格式，已交付三页对照表。印刷版符合奇数页起排，正式稿组成和部分样式仍有缺项。
+已定位第3稿核查所用的115页阅读版副本，和后续116页版区分。评阅第1–3、8–10、14条所涉及的摘要、表、公式和章首章末在115页版中均可查。
 
 # Recent Evidence
 
+- 2026-12-21T09:05:54Z — 核查副本的 SHA-256 前缀为 8ea8332d1615。PyMuPDF 默认文本将第4页标题“摘”“要”拆行。第48–49页内链分别指向式(4-8)第47页、表4-1第48页、式(4-9)第49页和表5-9第70页。评阅服务实际输入及解析过程未核实。
+- 2026-12-21T09:05:54Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/基于MLIR 的动态矩阵乘法调度生成与微内核适配.pdf
 - 2026-12-21T08:46:18Z — 从当前源码隔离重编，115页阅读版和128页印刷版逐页文字、目录与项目 PDF 一致。两版均缺名单、致谢、在学成果页，声明未签。19图中15图至少一边超过指南最大列示规格。37表均通栏，52个公式编号正确，85条参考文献与首次引用顺序一致。
 - 2026-12-21T08:46:18Z — artifact: /home/jlq/project/thesis/documents/reviews/20261221-当前稿格式核查.pdf
 - 2026-12-21T08:35:46Z — 核对表 5-8 及 E1_pairs.csv，按候选计数复算图 5-2，复查 40 组各 25 次 BaCO 查询及 736 阶进程记录。当前阅读版 SHA-256 前缀 8ea8332d1615，未取得另命名的送审副本。
@@ -83,5 +85,3 @@ last_activity_at: 2026-12-21T08:46:18Z
 - 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/documents/reviews/20261221-评阅意见修改对照.md
 - 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate-print.pdf
-- 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate-review-response.pdf
-- 2026-12-20T14:05:08Z — 实测目标文本均为 TimesNewRomanPSMT 11.955 PDF pt。双版逐页核对文字、渲染和目录，页数仍为110和122，编译无警告，make check 通过。
