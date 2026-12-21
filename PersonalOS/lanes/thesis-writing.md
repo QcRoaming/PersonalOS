@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 97
+version: 98
 updated_at: 2026-12-21
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-21T09:23:55Z
+last_activity_at: 2026-12-21T11:10:25Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-21T09:23:55Z
 
 # Doing
 
-- 修订稿阅读版115页、印刷版128页，新增表5-1，5.6分三小节，原表5-15现为表5-16并补留一单位说明。原核查阅读版与修订稿同为115页，以哈希区分。
+- 阅读版115页、印刷版128页已重编，交换目录 graduate_new.pdf 与最新阅读版一致。
 
 # Next
 
-1. 后续评阅按修订后表号和页码定位，核对第5章表5-1及第5.6节，区分既有库约定、编译链和独立C模板的验证范围。
+1. 后续改稿沿用正常正文段首格式，检查章节和附录的排版一致性。
 
 # Blockers
 
@@ -71,10 +71,12 @@ last_activity_at: 2026-12-21T09:23:55Z
 
 # Current Checkpoint
 
-按第3稿19条意见的核查和研究定位建议修订中英文摘要、绪论、第3至6章及附录。研究主线为调用判定、动态生成与跨库复用，完整库性能用于解释执行成本和适用边界。
+第3章3处、第4章2处、附录4处段首行内粗体小标题已融入正文，恢复宋体常规字重、首行缩进两字。保留正式标题、独立版本标识、表格和公式所需的粗体。
 
 # Recent Evidence
 
+- 2026-12-21T11:10:25Z — 读版 d0c99efb751c、印版 e4034898b54d。PDF 描边与坐标核对两版各9处，阅读版文字变更限于物理页39、40、48、112，目录及引用未变。
+- 2026-12-21T11:10:25Z — artifact: nwputhesis/content/thesis/graduate/{chapter3,chapter4,appendix}.tex；nwputhesis/build/graduate.pdf、graduate-print.pdf
 - 2026-12-21T09:23:55Z — 2026-12-21 阅读版2cac7539442f，印刷版1cebe55c11af，修改前8ea8332d1615。两版52式38表19图、85条文献顺序与引用通过检查。档案复核2264项路径、24+12项变异、77对编译、96+144项跨库测试，未新增外部计时，历史i9和K230数值限指定投影。
 - 2026-12-21T09:23:55Z — artifact: documents/reviews/20261221-第3稿评阅意见修改说明.md，nwputhesis/build/graduate-review-3-response.pdf、graduate-review-3-before.pdf、graduate-review-3.patch 及 graduate.pdf、graduate-print.pdf（交换目录 graduate_new.pdf 与阅读版一致）
 - 2026-12-21T09:05:54Z — 核查副本的 SHA-256 前缀为 8ea8332d1615。PyMuPDF 默认文本将第4页标题“摘”“要”拆行。第48–49页内链分别指向式(4-8)第47页、表4-1第48页、式(4-9)第49页和表5-9第70页。评阅服务实际输入及解析过程未核实。
@@ -83,5 +85,3 @@ last_activity_at: 2026-12-21T09:23:55Z
 - 2026-12-21T08:46:18Z — artifact: /home/jlq/project/thesis/documents/reviews/20261221-当前稿格式核查.pdf
 - 2026-12-21T08:35:46Z — 核对表 5-8 及 E1_pairs.csv，按候选计数复算图 5-2，复查 40 组各 25 次 BaCO 查询及 736 阶进程记录。当前阅读版 SHA-256 前缀 8ea8332d1615，未取得另命名的送审副本。
 - 2026-12-21T08:35:46Z — artifact: documents/reviews/20261221-第3稿评阅意见核查.md 和 nwputhesis/build/graduate-review-3-audit.pdf（2页）
-- 2026-12-21T01:06:37Z — 20261220T104101Z-i7 档案复算同规则直接枚举3757键，BLASFEO原96与144项非有限值补测分列，核对同核边缘、投影及三批计时。52式均显式引用，双版编译、归档和图表数据检查通过。
-- 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/documents/reviews/20261221-评阅意见修改对照.md
