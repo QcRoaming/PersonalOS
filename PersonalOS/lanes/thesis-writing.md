@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 94
+version: 95
 updated_at: 2026-12-21
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-21T08:35:46Z
+last_activity_at: 2026-12-21T08:46:18Z
 ---
 
 # Goal
@@ -71,10 +71,12 @@ last_activity_at: 2026-12-21T08:35:46Z
 
 # Current Checkpoint
 
-核对 12.21 第3稿评阅书（1）19 条与当前 115 页阅读版。建议优先处理第 17 条留一单位可比性、第 16 条既有约定与新增机制的分工、第 15 条开关术语，局部调整 12、13。4、5、11、18 限定采纳，另 10 条在全文可查。本次未改论文。
+按2025版写作指南独立核查 nwputhesis 当前专业硕士稿格式，已交付三页对照表。印刷版符合奇数页起排，正式稿组成和部分样式仍有缺项。
 
 # Recent Evidence
 
+- 2026-12-21T08:46:18Z — 从当前源码隔离重编，115页阅读版和128页印刷版逐页文字、目录与项目 PDF 一致。两版均缺名单、致谢、在学成果页，声明未签。19图中15图至少一边超过指南最大列示规格。37表均通栏，52个公式编号正确，85条参考文献与首次引用顺序一致。
+- 2026-12-21T08:46:18Z — artifact: /home/jlq/project/thesis/documents/reviews/20261221-当前稿格式核查.pdf
 - 2026-12-21T08:35:46Z — 核对表 5-8 及 E1_pairs.csv，按候选计数复算图 5-2，复查 40 组各 25 次 BaCO 查询及 736 阶进程记录。当前阅读版 SHA-256 前缀 8ea8332d1615，未取得另命名的送审副本。
 - 2026-12-21T08:35:46Z — artifact: documents/reviews/20261221-第3稿评阅意见核查.md 和 nwputhesis/build/graduate-review-3-audit.pdf（2页）
 - 2026-12-21T01:06:37Z — 20261220T104101Z-i7 档案复算同规则直接枚举3757键，BLASFEO原96与144项非有限值补测分列，核对同核边缘、投影及三批计时。52式均显式引用，双版编译、归档和图表数据检查通过。
@@ -83,5 +85,3 @@ last_activity_at: 2026-12-21T08:35:46Z
 - 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate-print.pdf
 - 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate-review-response.pdf
 - 2026-12-20T14:05:08Z — 实测目标文本均为 TimesNewRomanPSMT 11.955 PDF pt。双版逐页核对文字、渲染和目录，页数仍为110和122，编译无警告，make check 通过。
-- 2026-12-20T14:05:08Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/chapter2.tex、chapter4.tex 与 nwputhesis/build/graduate.pdf、graduate-print.pdf
-- 2026-12-20T13:52:27Z — 核对 e1_binding_before.csv、e1_binding_results.csv 和原30项记录。两个字段各6项，修复前全误接纳，后全拒绝并定位，未执行变异原生调用。两版110/122页，目录和图目录不变，日志无警告，make check通过，阅读版已与交换副本核对。
