@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 93
+version: 94
 updated_at: 2026-12-21
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-21T01:06:37Z
+last_activity_at: 2026-12-21T08:35:46Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-21T01:06:37Z
 
 # Doing
 
-- 已完成第1至6章、摘要、附录与图表修订。阅读版115页，印刷版128页，阅读版已按构建流程同步至交换目录。
+- 第3稿19条意见核查表已交付，保留原条号、原文、定位与取舍说明。
 
 # Next
 
-1. 后续若需提升外部正确性证据，在原i9、K230重新采集完整输出并逐元素复核。现有档案只支持指定投影和路径检查。
+1. 后续如修文，先补表 5-15 留一单位的可比性限制，再集中说明方法贡献与统一术语。
 
 # Blockers
 
@@ -71,10 +71,12 @@ last_activity_at: 2026-12-21T01:06:37Z
 
 # Current Checkpoint
 
-按《冀鲁群_基于MLIR的动态矩阵乘法调度生成与微内核适配_评阅意见书》逐项核对22条。双语摘要保留引言与三段工作，修订调用语义、规范键和技术比较，分开报告原始结果、修正后补测与外部投影局限，附两页修改对照。
+核对 12.21 第3稿评阅书（1）19 条与当前 115 页阅读版。建议优先处理第 17 条留一单位可比性、第 16 条既有约定与新增机制的分工、第 15 条开关术语，局部调整 12、13。4、5、11、18 限定采纳，另 10 条在全文可查。本次未改论文。
 
 # Recent Evidence
 
+- 2026-12-21T08:35:46Z — 核对表 5-8 及 E1_pairs.csv，按候选计数复算图 5-2，复查 40 组各 25 次 BaCO 查询及 736 阶进程记录。当前阅读版 SHA-256 前缀 8ea8332d1615，未取得另命名的送审副本。
+- 2026-12-21T08:35:46Z — artifact: documents/reviews/20261221-第3稿评阅意见核查.md 和 nwputhesis/build/graduate-review-3-audit.pdf（2页）
 - 2026-12-21T01:06:37Z — 20261220T104101Z-i7 档案复算同规则直接枚举3757键，BLASFEO原96与144项非有限值补测分列，核对同核边缘、投影及三批计时。52式均显式引用，双版编译、归档和图表数据检查通过。
 - 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/documents/reviews/20261221-评阅意见修改对照.md
 - 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
@@ -83,5 +85,3 @@ last_activity_at: 2026-12-21T01:06:37Z
 - 2026-12-20T14:05:08Z — 实测目标文本均为 TimesNewRomanPSMT 11.955 PDF pt。双版逐页核对文字、渲染和目录，页数仍为110和122，编译无警告，make check 通过。
 - 2026-12-20T14:05:08Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/chapter2.tex、chapter4.tex 与 nwputhesis/build/graduate.pdf、graduate-print.pdf
 - 2026-12-20T13:52:27Z — 核对 e1_binding_before.csv、e1_binding_results.csv 和原30项记录。两个字段各6项，修复前全误接纳，后全拒绝并定位，未执行变异原生调用。两版110/122页，目录和图目录不变，日志无警告，make check通过，阅读版已与交换副本核对。
-- 2026-12-20T13:52:27Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/chapter1.tex、chapter4.tex、chapter5.tex、chapter6.tex
-- 2026-12-20T13:30:44Z — Visio 重开后 24/24 个端点跟随移动与复位；29 行文字与图元描述一致，PDF 字体已嵌入。双版 110/122 页，图目录与标签页码不变，文本变化限第4章三页，阅读版与交换副本相同。make check 与 make check-data 通过。
