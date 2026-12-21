@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 92
-updated_at: 2026-12-20
+version: 93
+updated_at: 2026-12-21
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-20T14:05:08Z
+last_activity_at: 2026-12-21T01:06:37Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-20T14:05:08Z
 
 # Doing
 
-- 阅读版、印刷版与桌面交换副本已更新。仅阅读版第28、46页与印刷版第35、55页的渲染发生变化。
+- 已完成第1至6章、摘要、附录与图表修订。阅读版115页，印刷版128页，阅读版已按构建流程同步至交换目录。
 
 # Next
 
-1. 保留第7、20条暂定处理及图1-1修订。P0-2/3/4另行跟进，冻结版历史证据与新实验分开，外机原结论限指定投影，完整输出补录计划沿用上次记录。
+1. 后续若需提升外部正确性证据，在原i9、K230重新采集完整输出并逐元素复核。现有档案只支持指定投影和路径检查。
 
 # Blockers
 
@@ -71,17 +71,17 @@ last_activity_at: 2026-12-20T14:05:08Z
 
 # Current Checkpoint
 
-正文行内西文字体核对完成。第2章两处 memref 类型与第4章四处 none、ab 枚举和说明改用小四号 Times New Roman。保留学校标题样式、独立清单和图内字体，未改模板。
+按《冀鲁群_基于MLIR的动态矩阵乘法调度生成与微内核适配_评阅意见书》逐项核对22条。双语摘要保留引言与三段工作，修订调用语义、规范键和技术比较，分开报告原始结果、修正后补测与外部投影局限，附两页修改对照。
 
 # Recent Evidence
 
+- 2026-12-21T01:06:37Z — 20261220T104101Z-i7 档案复算同规则直接枚举3757键，BLASFEO原96与144项非有限值补测分列，核对同核边缘、投影及三批计时。52式均显式引用，双版编译、归档和图表数据检查通过。
+- 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/documents/reviews/20261221-评阅意见修改对照.md
+- 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
+- 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate-print.pdf
+- 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate-review-response.pdf
 - 2026-12-20T14:05:08Z — 实测目标文本均为 TimesNewRomanPSMT 11.955 PDF pt。双版逐页核对文字、渲染和目录，页数仍为110和122，编译无警告，make check 通过。
 - 2026-12-20T14:05:08Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/chapter2.tex、chapter4.tex 与 nwputhesis/build/graduate.pdf、graduate-print.pdf
 - 2026-12-20T13:52:27Z — 核对 e1_binding_before.csv、e1_binding_results.csv 和原30项记录。两个字段各6项，修复前全误接纳，后全拒绝并定位，未执行变异原生调用。两版110/122页，目录和图目录不变，日志无警告，make check通过，阅读版已与交换副本核对。
 - 2026-12-20T13:52:27Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/chapter1.tex、chapter4.tex、chapter5.tex、chapter6.tex
 - 2026-12-20T13:30:44Z — Visio 重开后 24/24 个端点跟随移动与复位；29 行文字与图元描述一致，PDF 字体已嵌入。双版 110/122 页，图目录与标签页码不变，文本变化限第4章三页，阅读版与交换副本相同。make check 与 make check-data 通过。
-- 2026-12-20T13:30:44Z — artifact: /home/jlq/project/thesis/nwputhesis/figures-src/visio/chapter4_schedule_overview.vsdx，nwputhesis/content/figures/chapter4_schedule_overview.pdf
-- 2026-12-20T13:21:28Z — 在质询4和5修订稿上核验，双版文字变动只在阅读版第19页、印刷版第26页。Visio 92个端点通过移动与复位，46条连接线统一为1.30 pt。双版无未解析引用或越界警告，阅读版与交换版一致。
-- 2026-12-20T13:21:28Z — artifact: /home/jlq/project/thesis/nwputhesis/figures-src/visio/chapter1_problem_roadmap.vsdx
-- 2026-12-20T13:18:46Z — BaCO 3.0.0两种编码各40条，另有40条随机，核验224个候选及23520个EI。1e-12内全并列840/840与7/840，第5次三维减独热+0.0406，第10次均27/40，随机30/40。第25次三维与随机均全部找到最优。
-- 2026-12-20T13:18:46Z — 阅读110页、印刷122页，表1-1和A-11及5.4.3分页已核。make check、双版日志、桌面副本、解压后复算与再次导出一致。

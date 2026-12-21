@@ -7,7 +7,7 @@
 - Canonical repository: `QcRoaming/PersonalOS`
 - Repository subdirectory: `PersonalOS`
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-20T14:05:08Z
+- State watermark: 2026-12-21T01:06:37Z
 - Latest successful registered experiment: `thesis.chapter6_contract_space_validation`
 - Experiment completed at: `2026-07-24T06:03:58Z`
 
@@ -15,7 +15,7 @@
 
 | Lane | Last activity | Checkpoint | Doing | Next |
 |---|---|---|---|---|
-| `thesis.writing` | 2026-12-20T14:05:08Z | 正文行内西文字体核对完成。第2章两处 memref 类型与第4章四处 none、ab 枚举和说明改用小四号 Times New Roman。保留学校标题样式、独立清单和图内字体，未改模板。 | 阅读版、印刷版与桌面交换副本已更新。仅阅读版第28、46页与印刷版第35、55页的渲染发生变化。 | 保留第7、20条暂定处理及图1-1修订。P0-2/3/4另行跟进，冻结版历史证据与新实验分开，外机原结论限指定投影，完整输出补录计划沿用上次记录。 |
+| `thesis.writing` | 2026-12-21T01:06:37Z | 按《冀鲁群_基于MLIR的动态矩阵乘法调度生成与微内核适配_评阅意见书》逐项核对22条。双语摘要保留引言与三段工作，修订调用语义、规范键和技术比较，分开报告原始结果、修正后补测与外部投影局限，附两页修改对照。 | 已完成第1至6章、摘要、附录与图表修订。阅读版115页，印刷版128页，阅读版已按构建流程同步至交换目录。 | 后续若需提升外部正确性证据，在原i9、K230重新采集完整输出并逐元素复核。现有档案只支持指定投影和路径检查。 |
 | `infra.tooling` | 2026-12-17T12:22:26Z | 在 /home/jlq/project 执行 ./compiler-env buddy-dev 进入 Buddy-MLIR 0.1.11 本地源码开发环境，buddy-build 增量构建，./compiler-env buddy-mlir 保留发布包。Buddy 复用 LLVM 24 SDK，支持 Python 图优化、C++ Pass、CPU 降级与调试。原版转置融合后默认向量化有数值错误，候选修复仅在隔离目录验证，见 .compilers/buddy-dev/README.md。 | BuddyGraph 在 WSL 直接使用项目专属的 Python 与 LLVM/MLIR 依赖，环境入口见 README 的 D0。 | 需要重跑旧论文实验时，先查看现有实验记录与编译器快照，并按目标实验配置路径、依赖和硬件版本。 |
 | `research.kernel_aware_gemm` | 2026-12-04T01:03:29Z | 本机分割完整图与独立复测已归档；降低短轴 Softmax 独立立题优先级。 | 真实模型短轴与标签两个先导已完成，无任务在跑；FPRev 维持保留。 | 若扩展本机 MLIR 方向，先把实际 IREE 热点映射到 3×3 卷积并与 ORT 的同层同布局对照，验证编译可影响的开销。 |
 | `skills.mcp` | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 | 在真实文本窗口和语音窗口验证导入触发、会话选择、触发点截断与覆盖级别。 | 重启 Codex CLI 或 VS Code Codex 扩展，并在真实文本/语音窗口、第二账号和第二设备完成端到端验收。 |
