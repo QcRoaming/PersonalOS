@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 96
+version: 97
 updated_at: 2026-12-21
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-21T09:05:54Z
+last_activity_at: 2026-12-21T09:23:55Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-21T09:05:54Z
 
 # Doing
 
-- 第3稿19条意见核查表已交付，保留原条号、原文、定位与取舍说明。
+- 修订稿阅读版115页、印刷版128页，新增表5-1，5.6分三小节，原表5-15现为表5-16并补留一单位说明。原核查阅读版与修订稿同为115页，以哈希区分。
 
 # Next
 
-1. 后续如修文，先补表 5-15 留一单位的可比性限制，再集中说明方法贡献与统一术语。
+1. 后续评阅按修订后表号和页码定位，核对第5章表5-1及第5.6节，区分既有库约定、编译链和独立C模板的验证范围。
 
 # Blockers
 
@@ -71,10 +71,12 @@ last_activity_at: 2026-12-21T09:05:54Z
 
 # Current Checkpoint
 
-已定位第3稿核查所用的115页阅读版副本，和后续116页版区分。评阅第1–3、8–10、14条所涉及的摘要、表、公式和章首章末在115页版中均可查。
+按第3稿19条意见的核查和研究定位建议修订中英文摘要、绪论、第3至6章及附录。研究主线为调用判定、动态生成与跨库复用，完整库性能用于解释执行成本和适用边界。
 
 # Recent Evidence
 
+- 2026-12-21T09:23:55Z — 2026-12-21 阅读版2cac7539442f，印刷版1cebe55c11af，修改前8ea8332d1615。两版52式38表19图、85条文献顺序与引用通过检查。档案复核2264项路径、24+12项变异、77对编译、96+144项跨库测试，未新增外部计时，历史i9和K230数值限指定投影。
+- 2026-12-21T09:23:55Z — artifact: documents/reviews/20261221-第3稿评阅意见修改说明.md，nwputhesis/build/graduate-review-3-response.pdf、graduate-review-3-before.pdf、graduate-review-3.patch 及 graduate.pdf、graduate-print.pdf（交换目录 graduate_new.pdf 与阅读版一致）
 - 2026-12-21T09:05:54Z — 核查副本的 SHA-256 前缀为 8ea8332d1615。PyMuPDF 默认文本将第4页标题“摘”“要”拆行。第48–49页内链分别指向式(4-8)第47页、表4-1第48页、式(4-9)第49页和表5-9第70页。评阅服务实际输入及解析过程未核实。
 - 2026-12-21T09:05:54Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/基于MLIR 的动态矩阵乘法调度生成与微内核适配.pdf
 - 2026-12-21T08:46:18Z — 从当前源码隔离重编，115页阅读版和128页印刷版逐页文字、目录与项目 PDF 一致。两版均缺名单、致谢、在学成果页，声明未签。19图中15图至少一边超过指南最大列示规格。37表均通栏，52个公式编号正确，85条参考文献与首次引用顺序一致。
@@ -83,5 +85,3 @@ last_activity_at: 2026-12-21T09:05:54Z
 - 2026-12-21T08:35:46Z — artifact: documents/reviews/20261221-第3稿评阅意见核查.md 和 nwputhesis/build/graduate-review-3-audit.pdf（2页）
 - 2026-12-21T01:06:37Z — 20261220T104101Z-i7 档案复算同规则直接枚举3757键，BLASFEO原96与144项非有限值补测分列，核对同核边缘、投影及三批计时。52式均显式引用，双版编译、归档和图表数据检查通过。
 - 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/documents/reviews/20261221-评阅意见修改对照.md
-- 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-21T01:06:37Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate-print.pdf
