@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 147
+version: 148
 updated_at: 2026-12-28
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-28T01:37:19Z
+last_activity_at: 2026-12-28T02:11:32Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-28T01:37:19Z
 
 # Doing
 
-- 本轮只读定位和归档完成。未修改论文、图表或实验记录。活动工程与历史快照分开。
+- 仅做规划与只读复算。保留 A 主模型路径、B 和 C 独立扩展及技术和统计边界。未改稿、改图、编译或新增实验。
 
 # Next
 
-1. 等待作者或外部主审指定下一阶段的修改范围。不得自行继续 T25、T26、T27 的改稿或实验。
+1. 止于 T26，等待主审确认及明确阶段指令。不自行进入 T27。后续先读 planning/T26/00_固定研究决策.md 与 05 核查报告。
 
 # Blockers
 
@@ -71,10 +71,12 @@ last_activity_at: 2026-12-28T01:37:19Z
 
 # Current Checkpoint
 
-暂停自主迭代。原图 4-1 的独立 Visio 预览已保存，原稿和 T25 已封存。T25 阅读版在独立目录重建，137 页一致。完成图表及七组数据索引。
+T26 主审蓝图已按封存 T25 和实验工程核查。七份文件、网页合并版及交换目录 ZIP 已逐项验收。
 
 # Recent Evidence
 
+- 2026-12-28T02:11:32Z — /home/jlq/project/thesis_revision_final_v2/planning/T26/05_逻辑缺口与事实核查报告.md
+- 2026-12-28T02:11:32Z — artifact: /home/jlq/project/thesis_revision_final_v2/planning/T26/T26_ALL_IN_ONE.md
 - 2026-12-28T01:37:19Z — /home/jlq/project/thesis_revision_final_v2/archives/T25_20261228_0914/verify/archive-index.log
 - 2026-12-28T01:37:19Z — artifact: /home/jlq/project/thesis_revision_final_v2/archives/T25_20261228_0914/工程索引.md
 - 2026-12-28T01:12:00Z — /home/jlq/project/thesis_revision_final_v2/audit/STATUS.md
@@ -83,5 +85,3 @@ last_activity_at: 2026-12-28T01:37:19Z
 - 2026-12-28T00:56:56Z — artifact: /home/jlq/project/thesis_revision_final_v2/PROGRESS.md
 - 2026-12-28T00:43:13Z — /home/jlq/project/thesis_revision_final_v2/audit/STATUS.md
 - 2026-12-28T00:43:13Z — artifact: /home/jlq/project/thesis_revision_final_v2/audit/review/t23/editions/visual_book.csv
-- 2026-12-27T19:36:01Z — /home/jlq/project/thesis_revision_final_v2/audit/STATUS.md
-- 2026-12-27T19:36:01Z — artifact: /home/jlq/project/thesis_revision_final_v2/PROGRESS.md
