@@ -7,7 +7,7 @@
 - Canonical repository: `QcRoaming/PersonalOS`
 - Repository subdirectory: `PersonalOS`
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-21T11:10:25Z
+- State watermark: 2026-12-28T01:37:19Z
 - Latest successful registered experiment: `thesis.chapter6_contract_space_validation`
 - Experiment completed at: `2026-07-24T06:03:58Z`
 
@@ -15,9 +15,9 @@
 
 | Lane | Last activity | Checkpoint | Doing | Next |
 |---|---|---|---|---|
-| `thesis.writing` | 2026-12-21T11:10:25Z | 第3章3处、第4章2处、附录4处段首行内粗体小标题已融入正文，恢复宋体常规字重、首行缩进两字。保留正式标题、独立版本标识、表格和公式所需的粗体。 | 阅读版115页、印刷版128页已重编，交换目录 graduate_new.pdf 与最新阅读版一致。 | 后续改稿沿用正常正文段首格式，检查章节和附录的排版一致性。 |
+| `thesis.writing` | 2026-12-28T01:37:19Z | 暂停自主迭代。原图 4-1 的独立 Visio 预览已保存，原稿和 T25 已封存。T25 阅读版在独立目录重建，137 页一致。完成图表及七组数据索引。 | 本轮只读定位和归档完成。未修改论文、图表或实验记录。活动工程与历史快照分开。 | 等待作者或外部主审指定下一阶段的修改范围。不得自行继续 T25、T26、T27 的改稿或实验。 |
+| `research.kernel_aware_gemm` | 2026-12-27T09:20:55Z | 实验清理分窗口接续，原窗口预留给论文重构。 | 已释放 59.64 GiB，experiments 剩 82.91 GiB。原始数据、复核文件和正式评审包保留。切换时停止 rva 只读核验，锁已释放。 | 清理窗口先读 maintenance/20261227T0846Z/HANDOFF.md。沿用 ap01v 的回执，从 rva 复验继续；与论文重构隔离。 |
 | `infra.tooling` | 2026-12-17T12:22:26Z | 在 /home/jlq/project 执行 ./compiler-env buddy-dev 进入 Buddy-MLIR 0.1.11 本地源码开发环境，buddy-build 增量构建，./compiler-env buddy-mlir 保留发布包。Buddy 复用 LLVM 24 SDK，支持 Python 图优化、C++ Pass、CPU 降级与调试。原版转置融合后默认向量化有数值错误，候选修复仅在隔离目录验证，见 .compilers/buddy-dev/README.md。 | BuddyGraph 在 WSL 直接使用项目专属的 Python 与 LLVM/MLIR 依赖，环境入口见 README 的 D0。 | 需要重跑旧论文实验时，先查看现有实验记录与编译器快照，并按目标实验配置路径、依赖和硬件版本。 |
-| `research.kernel_aware_gemm` | 2026-12-04T01:03:29Z | 本机分割完整图与独立复测已归档；降低短轴 Softmax 独立立题优先级。 | 真实模型短轴与标签两个先导已完成，无任务在跑；FPRev 维持保留。 | 若扩展本机 MLIR 方向，先把实际 IREE 热点映射到 3×3 卷积并与 ORT 的同层同布局对照，验证编译可影响的开销。 |
 | `skills.mcp` | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 | 在真实文本窗口和语音窗口验证导入触发、会话选择、触发点截断与覆盖级别。 | 重启 Codex CLI 或 VS Code Codex 扩展，并在真实文本/语音窗口、第二账号和第二设备完成端到端验收。 |
 | `learning.inference` | 2026-07-10 | 从 Transformers baseline 进入 vLLM 源码调试；框架学习尚未形成已验证的端到端修改实验。 | 准备建立可断点进入 Qwen/Transformers 模型和量化层的最小推理脚本。 | 固定一个可运行的 Transformers text-generation baseline，并验证 Qwen3.5 环境。 |
 | `markets.ai_infrastructure` | 2026-07-10 | 已完成 AI → 存储 → 半导体 → 光模块/CPO → 电力与基础设施的初步讨论；当前没有明确持续任务，支线暂停。 | — | 只有在用户重新激活本支线并明确市场、风险偏好和分析范围后再建立任务。 |

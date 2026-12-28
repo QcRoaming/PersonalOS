@@ -4,11 +4,11 @@ title: Kernel-aware GEMM Expert Schedule Space
 role: main
 priority: P0
 status: active
-version: 39
-updated_at: 2026-12-04
+version: 48
+updated_at: 2026-12-27
 keywords: GEMM|BLIS|OpenBLAS|libxsmm|MLIR|Transform Dialect|BaCO|microkernel|packing|tiling|vectorization|search space|compatibility checker
 imports: infra.tooling#Current Blockers|thesis.writing#Current Chapter
-last_activity_at: 2026-12-04T01:03:29Z
+last_activity_at: 2026-12-27T09:20:55Z
 ---
 
 # Goal
@@ -25,7 +25,7 @@ last_activity_at: 2026-12-04T01:03:29Z
 
 # Current Checkpoint
 
-本机分割完整图与独立复测已归档；降低短轴 Softmax 独立立题优先级。
+实验清理分窗口接续，原窗口预留给论文重构。
 
 # Verified Milestones
 
@@ -79,11 +79,11 @@ last_activity_at: 2026-12-04T01:03:29Z
 
 # Doing
 
-- 真实模型短轴与标签两个先导已完成，无任务在跑；FPRev 维持保留。
+- 已释放 59.64 GiB，experiments 剩 82.91 GiB。原始数据、复核文件和正式评审包保留。切换时停止 rva 只读核验，锁已释放。
 
 # Next
 
-1. 若扩展本机 MLIR 方向，先把实际 IREE 热点映射到 3×3 卷积并与 ORT 的同层同布局对照，验证编译可影响的开销。
+1. 清理窗口先读 maintenance/20261227T0846Z/HANDOFF.md。沿用 ap01v 的回执，从 rva 复验继续；与论文重构隔离。
 
 # Current Blockers
 
@@ -138,12 +138,13 @@ last_activity_at: 2026-12-04T01:03:29Z
 
 # Recent Evidence
 
-- 2026-12-04T01:03:29Z — artifact: /home/jlq/project/thesis-softmax-real-20261204/mlir-layout/real/REPORT.md @ a1069fe
-- 2026-12-03T09:34:03Z — artifact: /home/jlq/project/thesis-mlir-local-20261203/mlir-layout/REPORT.md @ b0894fd
-- 2026-12-03T07:38:30Z — artifact: /home/jlq/project/thesis-seed-20261203/seeds/DECISION.md @ dd00822
-- 2026-12-02T11:35:25Z — artifact: /home/jlq/project/thesis-research-20261201/RESEARCH_STATE.md @7996550
-- 2026-12-01T10:41:45Z — artifact: /home/jlq/project/thesis-research-20261201/RESEARCH_STATE.md
-- 2026-07-27T07:49:46Z — 五处题注占位已替换；第1至4章共11幅图由Python统一生成，manifest PASS；全文96页且无LaTeX错误、未定义引用或overfull box
-- 2026-07-27T07:49:46Z — artifact: /buddy-mlir/jlq/thesis/nwputhesis/build/graduate.pdf
-- 2026-07-24T06:04:50Z — 冻结 replay：8 workload x 5 seed x budget 25，共 40 run/1000 callback；最终 D90=0.1875、time-to-90=8.0、reached=0.925；旧 0.1964/11.5 保留为规范化前消融；无编译、无硬件重测
-- 2026-07-24T06:04:50Z — artifact: /buddy-mlir/jlq/thesis/experiments/chapter6_contract_space_validation/reports/contract_space_validation_results.md
+- 2026-12-27T09:20:55Z — 三个清理批次已有移除清单，原始窗口离线复核及桌面 13 项校验通过。
+- 2026-12-27T09:20:55Z — artifact: experiments/abstract_closure/20261223T0805Z-i7/maintenance/20261227T0846Z/HANDOFF.md
+- 2026-12-27T08:32:52Z — web_eval_bundle_20261227.zip 4896798 字节，112 个成员，Windows 和 WSL 均已检查。
+- 2026-12-27T08:32:52Z — artifact: experiments/abstract_closure/20261223T0805Z-i7/delivery/desktop_20261227/receipt.json
+- 2026-12-27T08:17:42Z — q292，17 份主产物与 34 份扩展对照通过。Python 3.12 与 3.13 复算日志相同。根目录正式包包含 18157 份清单项。
+- 2026-12-27T08:17:42Z — artifact: experiments/abstract_closure/20261223T0805Z-i7/delivery/accepted01.json
+- 2026-12-27T08:05:15Z — M25 BLIS 比值 1.136 和 1.129。M31 接收普通历史两步仅 0.919 和 0.921。M32 检查 97 种签名。q289 复核 18 个验证进程与 75 个 IREE 入口。
+- 2026-12-27T08:05:15Z — artifact: experiments/abstract_closure/20261223T0805Z-i7/READING_GUIDE.md
+- 2026-12-27T07:45:55Z — C/HISTORY_IMPORT.md、FOREIGN_CACHE.md。原地 oneMKL / 生成版 0.919、0.921，接收短请求不宜转换。
+- 2026-12-27T07:45:55Z — artifact: /home/jlq/project/thesis/experiments/abstract_closure/20261223T0805Z-i7/figures/final01/reader02/研究决策与证据.pdf

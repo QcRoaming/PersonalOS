@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 98
-updated_at: 2026-12-21
+version: 147
+updated_at: 2026-12-28
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-21T11:10:25Z
+last_activity_at: 2026-12-28T01:37:19Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-21T11:10:25Z
 
 # Doing
 
-- 阅读版115页、印刷版128页已重编，交换目录 graduate_new.pdf 与最新阅读版一致。
+- 本轮只读定位和归档完成。未修改论文、图表或实验记录。活动工程与历史快照分开。
 
 # Next
 
-1. 后续改稿沿用正常正文段首格式，检查章节和附录的排版一致性。
+1. 等待作者或外部主审指定下一阶段的修改范围。不得自行继续 T25、T26、T27 的改稿或实验。
 
 # Blockers
 
@@ -71,17 +71,17 @@ last_activity_at: 2026-12-21T11:10:25Z
 
 # Current Checkpoint
 
-第3章3处、第4章2处、附录4处段首行内粗体小标题已融入正文，恢复宋体常规字重、首行缩进两字。保留正式标题、独立版本标识、表格和公式所需的粗体。
+暂停自主迭代。原图 4-1 的独立 Visio 预览已保存，原稿和 T25 已封存。T25 阅读版在独立目录重建，137 页一致。完成图表及七组数据索引。
 
 # Recent Evidence
 
-- 2026-12-21T11:10:25Z — 读版 d0c99efb751c、印版 e4034898b54d。PDF 描边与坐标核对两版各9处，阅读版文字变更限于物理页39、40、48、112，目录及引用未变。
-- 2026-12-21T11:10:25Z — artifact: nwputhesis/content/thesis/graduate/{chapter3,chapter4,appendix}.tex；nwputhesis/build/graduate.pdf、graduate-print.pdf
-- 2026-12-21T09:23:55Z — 2026-12-21 阅读版2cac7539442f，印刷版1cebe55c11af，修改前8ea8332d1615。两版52式38表19图、85条文献顺序与引用通过检查。档案复核2264项路径、24+12项变异、77对编译、96+144项跨库测试，未新增外部计时，历史i9和K230数值限指定投影。
-- 2026-12-21T09:23:55Z — artifact: documents/reviews/20261221-第3稿评阅意见修改说明.md，nwputhesis/build/graduate-review-3-response.pdf、graduate-review-3-before.pdf、graduate-review-3.patch 及 graduate.pdf、graduate-print.pdf（交换目录 graduate_new.pdf 与阅读版一致）
-- 2026-12-21T09:05:54Z — 核查副本的 SHA-256 前缀为 8ea8332d1615。PyMuPDF 默认文本将第4页标题“摘”“要”拆行。第48–49页内链分别指向式(4-8)第47页、表4-1第48页、式(4-9)第49页和表5-9第70页。评阅服务实际输入及解析过程未核实。
-- 2026-12-21T09:05:54Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/基于MLIR 的动态矩阵乘法调度生成与微内核适配.pdf
-- 2026-12-21T08:46:18Z — 从当前源码隔离重编，115页阅读版和128页印刷版逐页文字、目录与项目 PDF 一致。两版均缺名单、致谢、在学成果页，声明未签。19图中15图至少一边超过指南最大列示规格。37表均通栏，52个公式编号正确，85条参考文献与首次引用顺序一致。
-- 2026-12-21T08:46:18Z — artifact: /home/jlq/project/thesis/documents/reviews/20261221-当前稿格式核查.pdf
-- 2026-12-21T08:35:46Z — 核对表 5-8 及 E1_pairs.csv，按候选计数复算图 5-2，复查 40 组各 25 次 BaCO 查询及 736 阶进程记录。当前阅读版 SHA-256 前缀 8ea8332d1615，未取得另命名的送审副本。
-- 2026-12-21T08:35:46Z — artifact: documents/reviews/20261221-第3稿评阅意见核查.md 和 nwputhesis/build/graduate-review-3-audit.pdf（2页）
+- 2026-12-28T01:37:19Z — /home/jlq/project/thesis_revision_final_v2/archives/T25_20261228_0914/verify/archive-index.log
+- 2026-12-28T01:37:19Z — artifact: /home/jlq/project/thesis_revision_final_v2/archives/T25_20261228_0914/工程索引.md
+- 2026-12-28T01:12:00Z — /home/jlq/project/thesis_revision_final_v2/audit/STATUS.md
+- 2026-12-28T01:12:00Z — artifact: /home/jlq/project/thesis_revision_final_v2/preview/fig1-1_20261228_0907/preview/figure1-1.vsdx
+- 2026-12-28T00:56:56Z — /home/jlq/project/thesis_revision_final_v2/audit/STATUS.md
+- 2026-12-28T00:56:56Z — artifact: /home/jlq/project/thesis_revision_final_v2/PROGRESS.md
+- 2026-12-28T00:43:13Z — /home/jlq/project/thesis_revision_final_v2/audit/STATUS.md
+- 2026-12-28T00:43:13Z — artifact: /home/jlq/project/thesis_revision_final_v2/audit/review/t23/editions/visual_book.csv
+- 2026-12-27T19:36:01Z — /home/jlq/project/thesis_revision_final_v2/audit/STATUS.md
+- 2026-12-27T19:36:01Z — artifact: /home/jlq/project/thesis_revision_final_v2/PROGRESS.md
