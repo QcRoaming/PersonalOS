@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 148
+version: 149
 updated_at: 2026-12-28
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-28T02:11:32Z
+last_activity_at: 2026-12-28T02:18:51Z
 ---
 
 # Goal
@@ -37,7 +37,7 @@ last_activity_at: 2026-12-28T02:11:32Z
 
 # Doing
 
-- 仅做规划与只读复算。保留 A 主模型路径、B 和 C 独立扩展及技术和统计边界。未改稿、改图、编译或新增实验。
+- 活动稿仅改摘要和第 1 至 5 章共 6 个 TeX 文件。双语补入编译器与解码层时间比，明确逐次重选耗时、外部窄核分工及列中位数口径，补齐 21 处节导语。未更改学籍、致谢、成果、文献、插图及实验资料。并行的 T26 仅做规划与只读复算。
 
 # Next
 
@@ -71,10 +71,13 @@ last_activity_at: 2026-12-28T02:11:32Z
 
 # Current Checkpoint
 
-T26 主审蓝图已按封存 T25 和实验工程核查。七份文件、网页合并版及交换目录 ZIP 已逐项验收。
+按作者指定范围修订 /home/jlq/project/thesis 活动稿，落实 2026-12-28 文风再审报告第三部分第 2 至 7 项。独立的 thesis_revision_final_v2 项目仍止于已核查的 T26 主审蓝图。
 
 # Recent Evidence
 
+- 2026-12-28T02:18:51Z — 仓库根目录隔离 Windows 交换目录后，强制 XeLaTeX/Biber 双版重建和 make check 通过。阅读版 112 页、印刷版 118 页，中文摘要 I–II、英文 III–IV，最终警告、越界、欠满、未定义引用及摘要问号均为零。原标签保留，新增 sec:layer-attribution。Acrobat 占用 graduate_new.pdf，交换目录另存 graduate_new_20261228_精修.pdf，已与阅读版逐字节核对。
+- 2026-12-28T02:18:51Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
+- 2026-12-28T02:18:51Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate-print.pdf
 - 2026-12-28T02:11:32Z — /home/jlq/project/thesis_revision_final_v2/planning/T26/05_逻辑缺口与事实核查报告.md
 - 2026-12-28T02:11:32Z — artifact: /home/jlq/project/thesis_revision_final_v2/planning/T26/T26_ALL_IN_ONE.md
 - 2026-12-28T01:37:19Z — /home/jlq/project/thesis_revision_final_v2/archives/T25_20261228_0914/verify/archive-index.log
@@ -82,6 +85,3 @@ T26 主审蓝图已按封存 T25 和实验工程核查。七份文件、网页�
 - 2026-12-28T01:12:00Z — /home/jlq/project/thesis_revision_final_v2/audit/STATUS.md
 - 2026-12-28T01:12:00Z — artifact: /home/jlq/project/thesis_revision_final_v2/preview/fig1-1_20261228_0907/preview/figure1-1.vsdx
 - 2026-12-28T00:56:56Z — /home/jlq/project/thesis_revision_final_v2/audit/STATUS.md
-- 2026-12-28T00:56:56Z — artifact: /home/jlq/project/thesis_revision_final_v2/PROGRESS.md
-- 2026-12-28T00:43:13Z — /home/jlq/project/thesis_revision_final_v2/audit/STATUS.md
-- 2026-12-28T00:43:13Z — artifact: /home/jlq/project/thesis_revision_final_v2/audit/review/t23/editions/visual_book.csv
