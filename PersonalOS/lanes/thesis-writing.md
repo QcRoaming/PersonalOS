@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 149
-updated_at: 2026-12-28
+version: 150
+updated_at: 2026-12-29
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-28T02:18:51Z
+last_activity_at: 2026-12-29T00:37:50Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-28T02:18:51Z
 
 # Doing
 
-- 活动稿仅改摘要和第 1 至 5 章共 6 个 TeX 文件。双语补入编译器与解码层时间比，明确逐次重选耗时、外部窄核分工及列中位数口径，补齐 21 处节导语。未更改学籍、致谢、成果、文献、插图及实验资料。并行的 T26 仅做规划与只读复算。
+- 只改 chapter1.tex 的图1-1引用，宽15.5cm，原图片、图题及正文保留。正式 graduate.pdf 117 页，图在印刷第6页。此前的联合验收包仍为换图前版本。
 
 # Next
 
-1. 止于 T26，等待主审确认及明确阶段指令。不自行进入 T27。后续先读 planning/T26/00_固定研究决策.md 与 05 核查报告。
+1. 等待主审或作者下一条明确指令，未进入 T34。论文仓库禁止提交、推送或重置。
 
 # Blockers
 
@@ -71,10 +71,13 @@ last_activity_at: 2026-12-28T02:18:51Z
 
 # Current Checkpoint
 
-按作者指定范围修订 /home/jlq/project/thesis 活动稿，落实 2026-12-28 文风再审报告第三部分第 2 至 7 项。独立的 thesis_revision_final_v2 项目仍止于已核查的 T26 主审蓝图。
+正式工程 /home/jlq/project/thesis/nwputhesis 已完成 T32 与 T33 联合材料。12月29日按作者单项要求将图1-1换成在原Visio上修改的v02。
 
 # Recent Evidence
 
+- 2026-12-29T00:37:50Z — 正式编译零警告，目录和图表目录不变，逐页文本变化仅印刷6、7页。
+- 2026-12-29T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis/content/figures/figure1-1_v2.pdf
+- 2026-12-29T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis/figures-src/visio/figure1-1_v2.vsdx
 - 2026-12-28T02:18:51Z — 仓库根目录隔离 Windows 交换目录后，强制 XeLaTeX/Biber 双版重建和 make check 通过。阅读版 112 页、印刷版 118 页，中文摘要 I–II、英文 III–IV，最终警告、越界、欠满、未定义引用及摘要问号均为零。原标签保留，新增 sec:layer-attribution。Acrobat 占用 graduate_new.pdf，交换目录另存 graduate_new_20261228_精修.pdf，已与阅读版逐字节核对。
 - 2026-12-28T02:18:51Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-28T02:18:51Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate-print.pdf
@@ -82,6 +85,3 @@ last_activity_at: 2026-12-28T02:18:51Z
 - 2026-12-28T02:11:32Z — artifact: /home/jlq/project/thesis_revision_final_v2/planning/T26/T26_ALL_IN_ONE.md
 - 2026-12-28T01:37:19Z — /home/jlq/project/thesis_revision_final_v2/archives/T25_20261228_0914/verify/archive-index.log
 - 2026-12-28T01:37:19Z — artifact: /home/jlq/project/thesis_revision_final_v2/archives/T25_20261228_0914/工程索引.md
-- 2026-12-28T01:12:00Z — /home/jlq/project/thesis_revision_final_v2/audit/STATUS.md
-- 2026-12-28T01:12:00Z — artifact: /home/jlq/project/thesis_revision_final_v2/preview/fig1-1_20261228_0907/preview/figure1-1.vsdx
-- 2026-12-28T00:56:56Z — /home/jlq/project/thesis_revision_final_v2/audit/STATUS.md
