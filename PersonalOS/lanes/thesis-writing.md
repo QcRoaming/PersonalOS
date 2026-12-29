@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 154
+version: 155
 updated_at: 2026-12-29
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-29T10:16:35Z
+last_activity_at: 2026-12-29T10:19:02Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-29T10:16:35Z
 
 # Doing
 
-- 交付规则已写入项目 AGENTS.md。T35 按原指令保留在项目 T35_20261229/delivery，等待主审。
+- T35 已投递，等待主审。后续论文成果继续自动投递到同一目录。
 
 # Next
 
-1. 先读项目 AGENTS.md。后续论文成果自动放入 /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/。继续复用现有结果，禁止重跑实验或重复复验，补实验须先取得作者同意。
+1. 先读项目 AGENTS.md，遵守不重跑实验和不重复验证的长期约束，等待作者明确的下一阶段任务。
 
 # Blockers
 
@@ -76,10 +76,12 @@ last_activity_at: 2026-12-29T10:16:35Z
 
 # Current Checkpoint
 
-T35 交付后，后续各阶段的全部论文成果自动放入桌面交换目录。保留原件和历史版本，作者自行提交到网页端。
+按作者追加要求，T35 候选 PDF、T35_ALL_IN_ONE.md 与主审材料 ZIP 已复制到桌面交换目录，保留项目原件。
 
 # Recent Evidence
 
+- 2026-12-29T10:19:02Z — 三个 T35 文件均已写入交换目录，文件大小与项目 delivery 目录对应。
+- 2026-12-29T10:19:02Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/
 - 2026-12-29T10:16:35Z — 作者指定后续产物统一自动放入交换目录。该桌面路径可访问。
 - 2026-12-29T10:16:35Z — artifact: /home/jlq/project/thesis/AGENTS.md
 - 2026-12-29T08:17:05Z — T35_20261229/delivery/T35_ALL_IN_ONE.md 收录完整双语摘要、第一和第六章、第四和第五章及附录局部修改、证据与页码。论文单独编译，133 页。交付 PDF 与主审压缩包同目录。
@@ -88,5 +90,3 @@ T35 交付后，后续各阶段的全部论文成果自动放入桌面交换目�
 - 2026-12-29T07:29:58Z — artifact: /home/jlq/project/thesis/AGENTS.md
 - 2026-12-29T07:04:20Z — /home/jlq/project/thesis/T34_20261229/验收结果.md
 - 2026-12-29T07:04:20Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T34_主审材料
-- 2026-12-29T00:37:50Z — 正式编译零警告，目录和图表目录不变，逐页文本变化仅印刷6、7页。
-- 2026-12-29T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis/content/figures/figure1-1_v2.pdf

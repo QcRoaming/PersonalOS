@@ -7,7 +7,7 @@
 - Canonical repository: `QcRoaming/PersonalOS`
 - Repository subdirectory: `PersonalOS`
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-29T10:16:35Z
+- State watermark: 2026-12-29T10:19:02Z
 - Latest successful registered experiment: `thesis.chapter6_contract_space_validation`
 - Experiment completed at: `2026-07-24T06:03:58Z`
 
@@ -15,7 +15,7 @@
 
 | Lane | Last activity | Checkpoint | Doing | Next |
 |---|---|---|---|---|
-| `thesis.writing` | 2026-12-29T10:16:35Z | T35 交付后，后续各阶段的全部论文成果自动放入桌面交换目录。保留原件和历史版本，作者自行提交到网页端。 | 交付规则已写入项目 AGENTS.md。T35 按原指令保留在项目 T35_20261229/delivery，等待主审。 | 先读项目 AGENTS.md。后续论文成果自动放入 /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/。继续复用现有结果，禁止重跑实验或重复复验，补实验须先取得作者同意。 |
+| `thesis.writing` | 2026-12-29T10:19:02Z | 按作者追加要求，T35 候选 PDF、T35_ALL_IN_ONE.md 与主审材料 ZIP 已复制到桌面交换目录，保留项目原件。 | T35 已投递，等待主审。后续论文成果继续自动投递到同一目录。 | 先读项目 AGENTS.md，遵守不重跑实验和不重复验证的长期约束，等待作者明确的下一阶段任务。 |
 | `research.kernel_aware_gemm` | 2026-12-27T09:20:55Z | 实验清理分窗口接续，原窗口预留给论文重构。 | 已释放 59.64 GiB，experiments 剩 82.91 GiB。原始数据、复核文件和正式评审包保留。切换时停止 rva 只读核验，锁已释放。 | 清理窗口先读 maintenance/20261227T0846Z/HANDOFF.md。沿用 ap01v 的回执，从 rva 复验继续；与论文重构隔离。 |
 | `infra.tooling` | 2026-12-17T12:22:26Z | 在 /home/jlq/project 执行 ./compiler-env buddy-dev 进入 Buddy-MLIR 0.1.11 本地源码开发环境，buddy-build 增量构建，./compiler-env buddy-mlir 保留发布包。Buddy 复用 LLVM 24 SDK，支持 Python 图优化、C++ Pass、CPU 降级与调试。原版转置融合后默认向量化有数值错误，候选修复仅在隔离目录验证，见 .compilers/buddy-dev/README.md。 | BuddyGraph 在 WSL 直接使用项目专属的 Python 与 LLVM/MLIR 依赖，环境入口见 README 的 D0。 | 需要重跑旧论文实验时，先查看现有实验记录与编译器快照，并按目标实验配置路径、依赖和硬件版本。 |
 | `skills.mcp` | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 | 在真实文本窗口和语音窗口验证导入触发、会话选择、触发点截断与覆盖级别。 | 重启 Codex CLI 或 VS Code Codex 扩展，并在真实文本/语音窗口、第二账号和第二设备完成端到端验收。 |
