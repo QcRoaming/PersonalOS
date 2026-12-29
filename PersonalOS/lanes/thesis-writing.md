@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 151
+version: 152
 updated_at: 2026-12-29
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-29T07:04:20Z
+last_activity_at: 2026-12-29T07:29:58Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-29T07:04:20Z
 
 # Doing
 
-- 交换/T34_主审材料 内含验收 ZIP、连续阅读版、候选 PDF 和 SHA256SUMS。三项哈希和压缩包内 4501 个条目核验通过。T33 原件保留。
+- 仅更新规则。T34 候选及主审材料已放在桌面交换目录，网页端由作者手动提交，等待主审意见。
 
 # Next
 
-1. 后续由助手直接放到桌面交换目录，作者自行向网页端提交。等待作者新的修订指令，不操作论文仓库的提交与推送。
+1. 后续先读 /home/jlq/project/thesis/AGENTS.md。以论文表达和证据衔接为主，局部核对改动涉及的口径，按需编译排版。等待明确修改任务，不因换会话或版本重做已验收工作。
 
 # Blockers
 
@@ -50,6 +50,9 @@ last_activity_at: 2026-12-29T07:04:20Z
 
 # Decisions
 
+- 2026-12-29 起，所有论文修改遵守项目根目录 `/home/jlq/project/thesis/AGENTS.md` 的长期约束，取代此前冲突的实验执行与复验要求。已有结果默认可信，已验收工作跨会话、任务编号和版本保持完成。修改摘要、正文、章节、图表和结论均不触发实验。
+- 直接使用正式报告、汇总表及已有结果绘图，只做必要换算、加速比计算、格式转换和本次改动涉及的引用、指标口径与表述核对。禁止直接或经脚本、构建、验收流程、子代理重跑性能、正确性、消融、基线、模型回放、全量复验或重复全量审计、统计分析与交叉验证。
+- 仅当核心结论证据不足、存在实质性数据矛盾且查阅记录或调整论述仍无法解决时，才向作者说明问题、必要性、最小实验范围与预计资源消耗。须获作者明确同意后才可补测。其余获授权工作照常推进。重心为已有成果呈现、问题与方法及证据的衔接、摘要正文图表和结论质量，允许修稿所需的 LaTeX 编译及排版检查。
 - 论文落稿时避免连续使用过多短句。将围绕同一结论的条件、证据和解释自然衔接，比较对象或统计口径变化时保留必要的停顿。
 - 修改中文摘要时同步更新英文摘要，两版的段落、编号、统计口径、实验数据和结论范围须对应。
 - 面试投屏使用精简展示版，保留六步主链与 A/B/C/D 贡献标记；完整原图保留用于备讲与技术追问，不被展示版覆盖。
@@ -71,10 +74,12 @@ last_activity_at: 2026-12-29T07:04:20Z
 
 # Current Checkpoint
 
-T34 候选及主审材料已按作者最新要求放入桌面交换目录。网页端由作者手动提交，未收到主审结论。
+作者已更新所有论文任务的长期执行规则。沿用既有实验成果，禁止直接或间接重跑和全量复验，补测须满足项目 AGENTS.md 第 6 条并事先获作者同意。
 
 # Recent Evidence
 
+- 2026-12-29T07:29:58Z — 作者 2026-12-29 指定论文修改与实验执行的七条长期约束。
+- 2026-12-29T07:29:58Z — artifact: /home/jlq/project/thesis/AGENTS.md
 - 2026-12-29T07:04:20Z — /home/jlq/project/thesis/T34_20261229/验收结果.md
 - 2026-12-29T07:04:20Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T34_主审材料
 - 2026-12-29T00:37:50Z — 正式编译零警告，目录和图表目录不变，逐页文本变化仅印刷6、7页。
@@ -83,5 +88,3 @@ T34 候选及主审材料已按作者最新要求放入桌面交换目录。网�
 - 2026-12-28T02:18:51Z — 仓库根目录隔离 Windows 交换目录后，强制 XeLaTeX/Biber 双版重建和 make check 通过。阅读版 112 页、印刷版 118 页，中文摘要 I–II、英文 III–IV，最终警告、越界、欠满、未定义引用及摘要问号均为零。原标签保留，新增 sec:layer-attribution。Acrobat 占用 graduate_new.pdf，交换目录另存 graduate_new_20261228_精修.pdf，已与阅读版逐字节核对。
 - 2026-12-28T02:18:51Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-28T02:18:51Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate-print.pdf
-- 2026-12-28T02:11:32Z — /home/jlq/project/thesis_revision_final_v2/planning/T26/05_逻辑缺口与事实核查报告.md
-- 2026-12-28T02:11:32Z — artifact: /home/jlq/project/thesis_revision_final_v2/planning/T26/T26_ALL_IN_ONE.md
