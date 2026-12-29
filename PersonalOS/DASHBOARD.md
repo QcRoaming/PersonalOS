@@ -5,7 +5,7 @@
 ## Global
 
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-29T16:42:40Z
+- State watermark: 2026-12-29T16:51:49Z
 - Canonical store: `private_git`
 - Remote repository: `QcRoaming/PersonalOS`
 
@@ -15,7 +15,7 @@
 |---|---|---:|---|---|---|
 | `research.kernel_aware_gemm` | main | P0 | active | 2026-12-27T09:20:55Z | 实验清理分窗口接续，原窗口预留给论文重构。 |
 | `infra.tooling` | supporting | P1 | active | 2026-12-17T12:22:26Z | 在 /home/jlq/project 执行 ./compiler-env buddy-dev 进入 Buddy-MLIR 0.1.11 本地源码开发环境，buddy-build 增量构建，./compiler-env buddy-mlir 保留发布包。Buddy 复用 LLVM 24 SDK，支持 Python 图优化、C++ Pass、CPU 降级与调试。原版转置融合后默认向量化有数值错误，候选修复仅在隔离目录验证，见 .compilers/buddy-dev/README.md。 |
-| `thesis.writing` | branch | P1 | active | 2026-12-29T16:42:40Z | 以 T38.2 实名最终清稿和 D01 完整包制作 D02。主讲 21 页、备查 10 页，独立读图与增量复审结束，7 项成果已送桌面交换目录 D02。另一路论文插图预览仍按作者单独指令维护，保留第五章图 5-1 和图 5-2，不恢复已删除的四张框架预览。 |
+| `thesis.writing` | branch | P1 | active | 2026-12-29T16:51:49Z | 完成以 T38.2 为基线的 T39 插图专项。已投递到独立的 T39_插图专项 目录，保留同级已有 T39。新增图 3-1、4-1，原样保留图 1-1 及五层分块图，恢复图 5-2 双热图。未改答辩材料及实验。 |
 | `learning.inference` | independent | P2 | active | 2026-07-10 | 从 Transformers baseline 进入 vLLM 源码调试；框架学习尚未形成已验证的端到端修改实验。 |
 | `skills.mcp` | supporting | P2 | active | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 |
 | `markets.ai_infrastructure` | independent | P3 | paused | 2026-07-10 | 已完成 AI → 存储 → 半导体 → 光模块/CPO → 电力与基础设施的初步讨论；当前没有明确持续任务，支线暂停。 |
