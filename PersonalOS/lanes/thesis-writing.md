@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 152
+version: 153
 updated_at: 2026-12-29
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-29T07:29:58Z
+last_activity_at: 2026-12-29T08:17:05Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-29T07:29:58Z
 
 # Doing
 
-- 仅更新规则。T34 候选及主审材料已放在桌面交换目录，网页端由作者手动提交，等待主审意见。
+- T35 已按本轮要求交付在项目 T35_20261229/delivery，未投递到交换目录。等待主审。
 
 # Next
 
-1. 后续先读 /home/jlq/project/thesis/AGENTS.md。以论文表达和证据衔接为主，局部核对改动涉及的口径，按需编译排版。等待明确修改任务，不因换会话或版本重做已验收工作。
+1. 下一次须先读 /home/jlq/project/thesis/AGENTS.md。已有结果直接复用，禁止直接或间接重跑实验和重复验证，补测须符合第 6 条并先获作者同意。等待明确新任务，不自动开启下一轮。
 
 # Blockers
 
@@ -74,10 +74,12 @@ last_activity_at: 2026-12-29T07:29:58Z
 
 # Current Checkpoint
 
-作者已更新所有论文任务的长期执行规则。沿用既有实验成果，禁止直接或间接重跑和全量复验，补测须满足项目 AGENTS.md 第 6 条并事先获作者同意。
+T35 已在 T34（含 T34.1）基础上完成成果提炼及核心章节精修。保留四项工作和原图，区分单次最少重写与多路累计最少写入，明确完整模型接入范围。沿用已有结果，未新增、重跑或重复验证实验。
 
 # Recent Evidence
 
+- 2026-12-29T08:17:05Z — T35_20261229/delivery/T35_ALL_IN_ONE.md 收录完整双语摘要、第一和第六章、第四和第五章及附录局部修改、证据与页码。论文单独编译，133 页。交付 PDF 与主审压缩包同目录。
+- 2026-12-29T08:17:05Z — artifact: /home/jlq/project/thesis/T35_20261229/delivery
 - 2026-12-29T07:29:58Z — 作者 2026-12-29 指定论文修改与实验执行的七条长期约束。
 - 2026-12-29T07:29:58Z — artifact: /home/jlq/project/thesis/AGENTS.md
 - 2026-12-29T07:04:20Z — /home/jlq/project/thesis/T34_20261229/验收结果.md
@@ -86,5 +88,3 @@ last_activity_at: 2026-12-29T07:29:58Z
 - 2026-12-29T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis/content/figures/figure1-1_v2.pdf
 - 2026-12-29T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis/figures-src/visio/figure1-1_v2.vsdx
 - 2026-12-28T02:18:51Z — 仓库根目录隔离 Windows 交换目录后，强制 XeLaTeX/Biber 双版重建和 make check 通过。阅读版 112 页、印刷版 118 页，中文摘要 I–II、英文 III–IV，最终警告、越界、欠满、未定义引用及摘要问号均为零。原标签保留，新增 sec:layer-attribution。Acrobat 占用 graduate_new.pdf，交换目录另存 graduate_new_20261228_精修.pdf，已与阅读版逐字节核对。
-- 2026-12-28T02:18:51Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-28T02:18:51Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate-print.pdf
