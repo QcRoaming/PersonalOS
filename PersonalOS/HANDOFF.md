@@ -7,7 +7,7 @@
 - Canonical repository: `QcRoaming/PersonalOS`
 - Repository subdirectory: `PersonalOS`
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-29T00:37:50Z
+- State watermark: 2026-12-29T07:04:20Z
 - Latest successful registered experiment: `thesis.chapter6_contract_space_validation`
 - Experiment completed at: `2026-07-24T06:03:58Z`
 
@@ -15,7 +15,7 @@
 
 | Lane | Last activity | Checkpoint | Doing | Next |
 |---|---|---|---|---|
-| `thesis.writing` | 2026-12-29T00:37:50Z | 正式工程 /home/jlq/project/thesis/nwputhesis 已完成 T32 与 T33 联合材料。12月29日按作者单项要求将图1-1换成在原Visio上修改的v02。 | 只改 chapter1.tex 的图1-1引用，宽15.5cm，原图片、图题及正文保留。正式 graduate.pdf 117 页，图在印刷第6页。此前的联合验收包仍为换图前版本。 | 等待主审或作者下一条明确指令，未进入 T34。论文仓库禁止提交、推送或重置。 |
+| `thesis.writing` | 2026-12-29T07:04:20Z | T34 候选及主审材料已按作者最新要求放入桌面交换目录。网页端由作者手动提交，未收到主审结论。 | 交换/T34_主审材料 内含验收 ZIP、连续阅读版、候选 PDF 和 SHA256SUMS。三项哈希和压缩包内 4501 个条目核验通过。T33 原件保留。 | 后续由助手直接放到桌面交换目录，作者自行向网页端提交。等待作者新的修订指令，不操作论文仓库的提交与推送。 |
 | `research.kernel_aware_gemm` | 2026-12-27T09:20:55Z | 实验清理分窗口接续，原窗口预留给论文重构。 | 已释放 59.64 GiB，experiments 剩 82.91 GiB。原始数据、复核文件和正式评审包保留。切换时停止 rva 只读核验，锁已释放。 | 清理窗口先读 maintenance/20261227T0846Z/HANDOFF.md。沿用 ap01v 的回执，从 rva 复验继续；与论文重构隔离。 |
 | `infra.tooling` | 2026-12-17T12:22:26Z | 在 /home/jlq/project 执行 ./compiler-env buddy-dev 进入 Buddy-MLIR 0.1.11 本地源码开发环境，buddy-build 增量构建，./compiler-env buddy-mlir 保留发布包。Buddy 复用 LLVM 24 SDK，支持 Python 图优化、C++ Pass、CPU 降级与调试。原版转置融合后默认向量化有数值错误，候选修复仅在隔离目录验证，见 .compilers/buddy-dev/README.md。 | BuddyGraph 在 WSL 直接使用项目专属的 Python 与 LLVM/MLIR 依赖，环境入口见 README 的 D0。 | 需要重跑旧论文实验时，先查看现有实验记录与编译器快照，并按目标实验配置路径、依赖和硬件版本。 |
 | `skills.mcp` | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 | 在真实文本窗口和语音窗口验证导入触发、会话选择、触发点截断与覆盖级别。 | 重启 Codex CLI 或 VS Code Codex 扩展，并在真实文本/语音窗口、第二账号和第二设备完成端到端验收。 |

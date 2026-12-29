@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 150
+version: 151
 updated_at: 2026-12-29
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-29T00:37:50Z
+last_activity_at: 2026-12-29T07:04:20Z
 ---
 
 # Goal
@@ -37,11 +37,11 @@ last_activity_at: 2026-12-29T00:37:50Z
 
 # Doing
 
-- 只改 chapter1.tex 的图1-1引用，宽15.5cm，原图片、图题及正文保留。正式 graduate.pdf 117 页，图在印刷第6页。此前的联合验收包仍为换图前版本。
+- 交换/T34_主审材料 内含验收 ZIP、连续阅读版、候选 PDF 和 SHA256SUMS。三项哈希和压缩包内 4501 个条目核验通过。T33 原件保留。
 
 # Next
 
-1. 等待主审或作者下一条明确指令，未进入 T34。论文仓库禁止提交、推送或重置。
+1. 后续由助手直接放到桌面交换目录，作者自行向网页端提交。等待作者新的修订指令，不操作论文仓库的提交与推送。
 
 # Blockers
 
@@ -71,10 +71,12 @@ last_activity_at: 2026-12-29T00:37:50Z
 
 # Current Checkpoint
 
-正式工程 /home/jlq/project/thesis/nwputhesis 已完成 T32 与 T33 联合材料。12月29日按作者单项要求将图1-1换成在原Visio上修改的v02。
+T34 候选及主审材料已按作者最新要求放入桌面交换目录。网页端由作者手动提交，未收到主审结论。
 
 # Recent Evidence
 
+- 2026-12-29T07:04:20Z — /home/jlq/project/thesis/T34_20261229/验收结果.md
+- 2026-12-29T07:04:20Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T34_主审材料
 - 2026-12-29T00:37:50Z — 正式编译零警告，目录和图表目录不变，逐页文本变化仅印刷6、7页。
 - 2026-12-29T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis/content/figures/figure1-1_v2.pdf
 - 2026-12-29T00:37:50Z — artifact: /home/jlq/project/thesis/nwputhesis/figures-src/visio/figure1-1_v2.vsdx
@@ -83,5 +85,3 @@ last_activity_at: 2026-12-29T00:37:50Z
 - 2026-12-28T02:18:51Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate-print.pdf
 - 2026-12-28T02:11:32Z — /home/jlq/project/thesis_revision_final_v2/planning/T26/05_逻辑缺口与事实核查报告.md
 - 2026-12-28T02:11:32Z — artifact: /home/jlq/project/thesis_revision_final_v2/planning/T26/T26_ALL_IN_ONE.md
-- 2026-12-28T01:37:19Z — /home/jlq/project/thesis_revision_final_v2/archives/T25_20261228_0914/verify/archive-index.log
-- 2026-12-28T01:37:19Z — artifact: /home/jlq/project/thesis_revision_final_v2/archives/T25_20261228_0914/工程索引.md
