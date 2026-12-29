@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 155
+version: 160
 updated_at: 2026-12-29
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-29T10:19:02Z
+last_activity_at: 2026-12-29T15:02:39Z
 ---
 
 # Goal
@@ -37,11 +37,12 @@ last_activity_at: 2026-12-29T10:19:02Z
 
 # Doing
 
-- T35 已投递，等待主审。后续论文成果继续自动投递到同一目录。
+- D01 已交付，等待主审反馈。论文停在 T38.1，匿名预览沿用校名和院名，正式匿名范围待作者确认。
 
 # Next
 
-1. 先读项目 AGENTS.md，遵守不重跑实验和不重复验证的长期约束，等待作者明确的下一阶段任务。
+1. 等待主审反馈及作者后续指令，不自行启动第二轮制作。
+2. 论文致谢、在学成果及科研情况、评阅人及答辩委员会等正式材料仍待作者提供。
 
 # Blockers
 
@@ -76,17 +77,17 @@ last_activity_at: 2026-12-29T10:19:02Z
 
 # Current Checkpoint
 
-按作者追加要求，T35 候选 PDF、T35_ALL_IN_ONE.md 与主审材料 ZIP 已复制到桌面交换目录，保留项目原件。
+T38 经主审通过，T38.1 完成实名及匿名预览各 141 页。D01 已依据 T38.1 实名稿独立制作答辩初稿，19 页主讲约 15 分钟，另 10 页备查。含备注的可编辑 PPTX、PDF、讲稿、24 题及参考回答、来源索引和含源文件的 ZIP 共六份成品已放入桌面交换目录。
 
 # Recent Evidence
 
-- 2026-12-29T10:19:02Z — 三个 T35 文件均已写入交换目录，文件大小与项目 delivery 目录对应。
-- 2026-12-29T10:19:02Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/
-- 2026-12-29T10:16:35Z — 作者指定后续产物统一自动放入交换目录。该桌面路径可访问。
-- 2026-12-29T10:16:35Z — artifact: /home/jlq/project/thesis/AGENTS.md
-- 2026-12-29T08:17:05Z — T35_20261229/delivery/T35_ALL_IN_ONE.md 收录完整双语摘要、第一和第六章、第四和第五章及附录局部修改、证据与页码。论文单独编译，133 页。交付 PDF 与主审压缩包同目录。
-- 2026-12-29T08:17:05Z — artifact: /home/jlq/project/thesis/T35_20261229/delivery
-- 2026-12-29T07:29:58Z — 作者 2026-12-29 指定论文修改与实验执行的七条长期约束。
-- 2026-12-29T07:29:58Z — artifact: /home/jlq/project/thesis/AGENTS.md
-- 2026-12-29T07:04:20Z — /home/jlq/project/thesis/T34_20261229/验收结果.md
-- 2026-12-29T07:04:20Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T34_主审材料
+- 2026-12-29T15:02:39Z — Windows PowerPoint 16.0 打开交付稿，29 页、8 分节、2 个自定义放映。已检查逐页渲染、演讲备注、导航和打包内容，解压生成的演示内容与交付稿一致。仅使用已有论文与绘图素材，未改论文原稿和历史实验，未重跑或重算。
+- 2026-12-29T15:02:39Z — artifact: /home/jlq/project/thesis/D01_20261229/delivery
+- 2026-12-29T15:02:39Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/D01_硕士论文答辩PPT初稿
+- 2026-12-29T14:25:38Z — 仅定点文字与排版。XeLaTeX 双版编译，封面与元数据检查，交付压缩包完整。未运行任何实验、审计或重算。
+- 2026-12-29T14:25:38Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T38_1
+- 2026-12-29T13:54:29Z — 仅静态查阅有关实现和既有记录。XeLaTeX 与 Biber 编译完成，已检查改动页、交叉引用及压缩包完整性。
+- 2026-12-29T13:54:29Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T38
+- 2026-12-29T13:23:29Z — 已逐个确认 5 个交付文件的副本与项目中的原件一致。只复制交付文件，未改论文或运行实验。
+- 2026-12-29T13:23:29Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T37_论文候选稿与主审材料.zip
+- 2026-12-29T13:22:15Z — T37_20261229/TASK.md，review/print.log，delivery/T37_修改说明.md。本轮仅文稿、引用、页面静读和 LaTeX 编译，数据取自历史记录。
