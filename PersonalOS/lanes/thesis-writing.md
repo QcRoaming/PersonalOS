@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 166
+version: 167
 updated_at: 2026-12-30
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-30T01:11:50Z
+last_activity_at: 2026-12-30T01:26:41Z
 ---
 
 # Goal
@@ -78,17 +78,17 @@ last_activity_at: 2026-12-30T01:11:50Z
 
 # Current Checkpoint
 
-按作者要求把 D02 的文字说明改为真实数据流和局部状态图，D02.2 流程表达版已冻结，项目及桌面交换目录各交付七项。
+T39 维持冻结，另按 24 个读图问题扩展检索。去除旧参考表中的 18 篇后，已交付 56 篇文献的 72 幅原图、与 T39 并排的离线图库及 41 页精读册。未修改论文，未运行实验。答辩仍为 D02.2 流程表达版。
 
 # Recent Evidence
 
+- 2026-12-30T01:26:41Z — 交换目录原件通过 1440 和 390 像素宽离线浏览器检查，72 组参考图与 24 项图号筛选可用。已核对精读册内部跳转、图号和题录，7 个包内文件与交付副本一致。原图仅供个人阅读。
+- 2026-12-30T01:26:41Z — artifact: /home/jlq/project/thesis/documents/reviews/figure_search_20261230/dist/
+- 2026-12-30T01:26:41Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/论文配图深度检索_20261230/
+- 2026-12-30T01:26:41Z — artifact: /home/jlq/project/thesis/documents/reviews/figure_search_20261230/logs/delivery.json
 - 2026-12-30T01:11:50Z — 19 页局部调整，其余 12 页同上版逐像素一致。三组两轮隔离看图复核。PowerPoint 16.0 识别 31 份备注、134 处跳转和 7 张原生图表。包内源重建，演示对象和原生导出无差异。未执行实验。
 - 2026-12-30T01:11:50Z — 七份双端文件逐字节相同，ZIP 中 199 项通过摘要检查，SHA256 08283a2491880af08f7645f09a019f819bb2e880f3043f0ef30f140de0a5aab5。
 - 2026-12-30T01:11:50Z — artifact: /home/jlq/project/thesis/D02_2_20261230/delivery/
 - 2026-12-30T01:11:50Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/D02/D02_2_流程表达版/
 - 2026-12-30T01:11:50Z — artifact: /home/jlq/project/thesis/D02_2_20261230/work/delivery.json
 - 2026-12-29T16:51:49Z — 实名与匿名各 143 页，图册 26 页，对照册 22 页。交付副本、ZIP、补丁可应用性均核对完毕。
-- 2026-12-29T16:51:49Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T39_插图专项/T39_ALL_IN_ONE.md
-- 2026-12-29T16:42:40Z — Windows PowerPoint 16.0 读取 31 份备注、10 个分节、2 组放映和 134 处链接。完整包解压重建无对象差异，导出 31 页图像一致。7 项桌面副本按 SHA-256 一致。只核对答辩材料，未修改论文，未执行实验或数据复验。
-- 2026-12-29T16:42:40Z — artifact: /home/jlq/project/thesis/D02_20261229/delivery
-- 2026-12-29T16:42:40Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/D02
