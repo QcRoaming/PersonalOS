@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 165
+version: 166
 updated_at: 2026-12-30
 keywords: 论文写作|摘要|绪论|章节|第三章|第四章|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-29T16:51:49Z
+last_activity_at: 2026-12-30T01:11:50Z
 ---
 
 # Goal
@@ -38,12 +38,12 @@ last_activity_at: 2026-12-29T16:51:49Z
 # Doing
 
 - T39 插图专项已冻结交付，工作工程 /home/jlq/project/thesis/T39_figures_20261230/nwputhesis/。
-- D02 已独立交付并冻结。第 3、4 页为一次解码与 MLIR 总图，第 19 页回顾，第 20 页为独立展望，第 21 页为致谢导航。未提供正式答辩日期，封面未填。
+- 答辩最新成品为 D02.2 流程表达版。沿用 T38.2 实名稿与 D02 的 21 页主讲、10 页备查。第 3 页查询、键、值三支，第 4 与 19 页共用框架并对照四个局部的前后状态，第 20 页为独立展望。D01、D02 保留。
 
 # Next
 
-1. 等待作者反馈，不自主启动下一轮或实验。纸质打样、匿名范围与个人材料由作者确认。
-2. 答辩后续按作者反馈局部修订。保留 D01、D02 及论文原件，正式答辩前由作者实讲校准 900 秒预算。
+1. 等待作者反馈。后续按具体问题局部修订，已有实验不重跑，不自行启动论文下一阶段。
+2. 正式答辩日期未提供，封面未填。作者实讲时按 15 分钟校准语速与指图停顿，网页端由作者手动提交。
 
 # Blockers
 
@@ -78,17 +78,17 @@ last_activity_at: 2026-12-29T16:51:49Z
 
 # Current Checkpoint
 
-完成以 T38.2 为基线的 T39 插图专项。已投递到独立的 T39_插图专项 目录，保留同级已有 T39。新增图 3-1、4-1，原样保留图 1-1 及五层分块图，恢复图 5-2 双热图。未改答辩材料及实验。
+按作者要求把 D02 的文字说明改为真实数据流和局部状态图，D02.2 流程表达版已冻结，项目及桌面交换目录各交付七项。
 
 # Recent Evidence
 
+- 2026-12-30T01:11:50Z — 19 页局部调整，其余 12 页同上版逐像素一致。三组两轮隔离看图复核。PowerPoint 16.0 识别 31 份备注、134 处跳转和 7 张原生图表。包内源重建，演示对象和原生导出无差异。未执行实验。
+- 2026-12-30T01:11:50Z — 七份双端文件逐字节相同，ZIP 中 199 项通过摘要检查，SHA256 08283a2491880af08f7645f09a019f819bb2e880f3043f0ef30f140de0a5aab5。
+- 2026-12-30T01:11:50Z — artifact: /home/jlq/project/thesis/D02_2_20261230/delivery/
+- 2026-12-30T01:11:50Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/D02/D02_2_流程表达版/
+- 2026-12-30T01:11:50Z — artifact: /home/jlq/project/thesis/D02_2_20261230/work/delivery.json
 - 2026-12-29T16:51:49Z — 实名与匿名各 143 页，图册 26 页，对照册 22 页。交付副本、ZIP、补丁可应用性均核对完毕。
 - 2026-12-29T16:51:49Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T39_插图专项/T39_ALL_IN_ONE.md
 - 2026-12-29T16:42:40Z — Windows PowerPoint 16.0 读取 31 份备注、10 个分节、2 组放映和 134 处链接。完整包解压重建无对象差异，导出 31 页图像一致。7 项桌面副本按 SHA-256 一致。只核对答辩材料，未修改论文，未执行实验或数据复验。
 - 2026-12-29T16:42:40Z — artifact: /home/jlq/project/thesis/D02_20261229/delivery
 - 2026-12-29T16:42:40Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/D02
-- 2026-12-29T16:19:01Z — 交换目录的独立合订 PDF 为 9 页，图源 ZIP 可读。
-- 2026-12-29T16:19:01Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T38_2_插图独立预览_20261230
-- 2026-12-29T16:07:51Z — 仅读取 T38.2、原绘图资料、公开参考论文，未改论文目录。独立预览工程 figure_review_20261229_2355，压缩包可正常读取。
-- 2026-12-29T16:07:51Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T38_2_插图独立预览_20261230
-- 2026-12-29T15:33:02Z — 本轮仅修改文稿术语、图例与排版。两个 LaTeX 入口正常编译，摘要中英各两页，压缩包可解压。未新增、重跑或复核实验。按指令不提交、不推送。
