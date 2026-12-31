@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 184
+version: 185
 updated_at: 2027-01-01
 keywords: 论文|论文写作|修稿|摘要|绪论|章节|第三章|第四章|第五章|第六章|论文插图|答辩|盲审|送审|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-31T22:01:37Z
+last_activity_at: 2026-12-31T22:25:38Z
 ---
 
 # Goal
@@ -38,12 +38,12 @@ last_activity_at: 2026-12-31T22:01:37Z
 
 # Doing
 
-- 主稿 nwputhesis/ 仍是图 3-1、4-1 配色 v7 和 4.4.2 分页调整后的正文定稿。全图专项在 T40_4_全图工作_20270101/art/ 按图号设计，交付目录 T40.4_全图迭代修订/。A 级 5 幅重构，B 级 10 幅优化，C 级 7 幅保留，图 1-1 仅交候选。
+- 唯一主稿 nwputhesis/ 已合入 A 级重构 5 幅与 B 级优化 10 幅，content/figures/t404/ 及 figures-src/t404/ 为现行图和源码。7 幅正式图与图 1-1 保留。阅读版 131 页。图 1-1 甲乙两稿单独交付。
 - D04_20270101/delivery/ 与桌面交换目录 D04/ 已交付可编辑 PPTX、全页 PDF、逐页讲稿、修改与验收记录和 source 制作源码。31 页备注。21 页主讲预算 820 秒，另 10 页备查。保留 D02、D03 原稿。
 
 # Next
 
-1. 完成独立视觉与技术审阅、灰度和整页检查，只改插图及直接关联文字，不重复执行实验或重算统计。
+1. 组装跨章对比、灰度与整页预览、源码补丁及交付材料，在桌面交换目录 T40.4_全图迭代修订/ 完成拷贝和检查。保持原论文数据及统计，不复验实验。
 2. D04 已完成，后续按作者新授权处理。实际答辩设备的字体、投影亮度、翻页笔和真人计时仍待现场复核。论文正文和中英文摘要未动。
 
 # Current Blockers
@@ -74,10 +74,13 @@ last_activity_at: 2026-12-31T22:01:37Z
 
 # Current Checkpoint
 
-T40.4 全图任务已锁定 131 页主稿与 23 幅图，在独立图源目录完成 16 幅逻辑草图和两种构图。
+T40.4 全图专项合入正式主稿，独立复核及五轮整本试排完成，整理多方案材料中。
 
 # Recent Evidence
 
+- 2026-12-31T22:25:38Z — 第 4-1 图的草稿跨窗已修复并复核。13 组匿名读图及 4 份技术审阅记录。独立重绘 15 幅正式图片及 152 份阶段图稿，192 dpi 渲染相符，保留 4.4.2 分页。
+- 2026-12-31T22:25:38Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
+- 2026-12-31T22:25:38Z — artifact: /home/jlq/project/thesis/T40_4_全图工作_20270101/records/choices.json
 - 2026-12-31T22:01:37Z — 图目录实际为 23 幅。原稿全部图件和可恢复源包在 01_原始图片基准，V0 和 V1 对照已存，第一批横向点区间图经盲审增加阅读宽度。
 - 2026-12-31T22:01:37Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/01_原始图片基准
 - 2026-12-31T22:01:37Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/02_V0逻辑关系框架
@@ -85,6 +88,3 @@ T40.4 全图任务已锁定 131 页主稿与 23 幅图，在独立图源目录�
 - 2026-12-31T21:45:09Z — Windows PowerPoint 和最终 PDF 分别逐页渲染，5 幅网格 160 格一致，10 图工作簿 4231 项一致。放映自动化逐一触发 126 个按钮及两条自定义放映跨组路径，通过。PDF 126 处内部链接及 29 条路径通过。43 件交换副本与项目一致，PPTX SHA-256 为 45b99a5d154d729faef52ee1ea2780aff859a217a5b67e7c51ca31fb06264df8。未运行论文实验。
 - 2026-12-31T21:45:09Z — artifact: /home/jlq/project/thesis/D04_20270101/delivery
 - 2026-12-31T21:45:09Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/D04
-- 2026-12-31T21:24:45Z — 仅切换两幅插图路径。两图矢量路径、线宽与文字位置均同 v6。独立图、整页、缩略及灰度预览检查通过。100 dpi 对照仅 PDF 第 32、47 页变化。22 件交付文件与桌面副本一致，未运行实验。
-- 2026-12-31T21:24:45Z — artifact: /home/jlq/project/thesis/图片专项修订_第六轮精简配色_20270101/09_灰度与缩略预览/两图精简配色与灰度预览.pdf
-- 2026-12-31T21:24:45Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/图片专项修订_第六轮精简配色_20270101/
