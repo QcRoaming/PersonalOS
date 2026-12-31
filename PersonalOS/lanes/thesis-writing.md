@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 175
+version: 176
 updated_at: 2027-01-01
 keywords: 论文|论文写作|修稿|摘要|绪论|章节|第三章|第四章|第五章|第六章|论文插图|答辩|盲审|送审|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-31T19:52:22Z
+last_activity_at: 2026-12-31T19:59:13Z
 ---
 
 # Goal
@@ -38,11 +38,11 @@ last_activity_at: 2026-12-31T19:52:22Z
 
 # Doing
 
-- 唯一正式工程 /home/jlq/project/thesis/nwputhesis/。两幅新图在 figures-src/framework/ 与 content/figures/framework/ 下，旧版保留。同期另有正文及表注排版修订，沿用当前主稿。第三轮图片交付 PDF 仅代表导出时的版面。
+- 正式主稿 /home/jlq/project/thesis/nwputhesis/，阅读版 build/graduate.pdf 为 T40.3 实名版。第三章小结现完整排在印刷第 31 页，表 5-10 在第 70 页，展望三项同在第 91 页。项目内 T40_3_20270101/delivery/、baseline/ 留有交付和起始备份。
 
 # Next
 
-1. 图片第三轮已交付。涉及后续全文排版时留意本次交付版印刷第 31 页的第三章小结末段。按作者下一项指令确定修改范围，沿用已有实验。
+1. 本轮已完结，待作者另行指示。继续使用唯一正式主稿和已有实验结果。提交前由作者确认个人信息、日期、成果及分工、答辩评阅、签章和匿名要求。
 
 # Current Blockers
 
@@ -71,10 +71,12 @@ last_activity_at: 2026-12-31T19:52:22Z
 
 # Current Checkpoint
 
-第三轮图 3-1、图 4-1 已在正式主稿接入 v4。先核对章节逻辑，再分别绘制黑白构图和矢量成图。两图为 41、59 个汉字，保留图 1-1 图题“论文总体框架”。已记录后续按插图功能选绘图方法的原则。
+T40.3 已在正式主稿完成摘要、六章、附录的行文和版式精修，整理第五章与附录的核验分工。沿用独立图件任务接入的图 3-1、4-1 v4，图 1-1 未改。五件成品与修改前备份已交付。
 
 # Recent Evidence
 
+- 2026-12-31T19:59:13Z — 独立 LaTeX 排版及 PDF 页面检查通过。未重跑实验、重验实验数据或重绘图件。已核对交付档案与桌面副本一致，补丁相对于起始备份包含并行更新的两幅 v4 图及图源。
+- 2026-12-31T19:59:13Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T40.3_全文行文节奏、学术表达与版式最终精修/
 - 2026-12-31T19:52:22Z — 已核对同一副本合取、候选组距与保留记录、调用宽度及四场景共用条件。导出时共 132 页，印刷第 6、17、32 页，图目录、章首链接及嵌入矢量流相符，整页彩色和灰度已查看。6 份源图可独立编译，补丁仅含两条引用与 4 个图件文件。交换目录 24 个交付件逐一相符，未运行实验。
 - 2026-12-31T19:52:22Z — artifact: /home/jlq/project/thesis/图片专项修订_第三轮逻辑与构图_20270101/09_设计过程/两图三阶段对照.pdf
 - 2026-12-31T19:52:22Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/图片专项修订_第三轮逻辑与构图_20270101/
@@ -83,5 +85,3 @@ last_activity_at: 2026-12-31T19:52:22Z
 - 2026-12-31T19:35:32Z — artifact: /home/jlq/project/thesis/图片专项修订_第二轮总体框架图_20270101
 - 2026-12-31T19:35:32Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/图片专项修订_第二轮总体框架图_20270101
 - 2026-12-31T19:22:02Z — 新旧图内汉字为 310→55、281→60。已看彩色和灰度渲染、论文整页与同尺度对比，图目录和引图链接正确。差异补丁含 3 个章节文件、2 个 TikZ 图源和 2 个 PDF，正反向检查通过。交换目录的 17 个文件与项目交付件逐一相同，未运行实验。
-- 2026-12-31T19:22:02Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-31T19:22:02Z — artifact: /home/jlq/project/thesis/图片专项修订_第一轮总体框架图_20270101
