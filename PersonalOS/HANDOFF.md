@@ -7,13 +7,13 @@
 - Canonical repository: `QcRoaming/PersonalOS`
 - Repository subdirectory: `PersonalOS`
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-31T22:44:16Z
+- State watermark: 2026-12-31T23:11:33Z
 
 ## Recent Lane State
 
 | Lane | Last activity | Checkpoint | Doing | Next |
 |---|---|---|---|---|
-| `thesis.writing` | 2026-12-31T22:44:16Z | T40.4 全图五次排版已定，15 图引用及 11 子图锚点通过核对，23 图页码不变。正反补丁通过，跨章对照、灰度及图 1-1 单独试放已完成。 | T40.4 主稿 nwputhesis/ 正式新版已编译，15 幅修订，7 幅保留，图 1-1 两路独立稿。交付材料位于项目内 T40.4_全图迭代修订/。源码 615 文件，原图源及六份既有出图数据保持不变，独立技术审阅四份、视觉盲读十三组。 | 完成图面比较与修订报告、交互查阅及交付回读，桌面交换目录 T40.4_全图迭代修订/ 尚未复制。 |
+| `thesis.writing` | 2026-12-31T23:11:33Z | T40.4 全图审阅及离线对读页完成。编译自空辅助目录重建，131 页与主稿逐页渲染相同。 | T40.4 唯一正式主稿 nwputhesis/ 已编译，15 幅修订、7 幅保留，图 1-1 只另附甲乙两稿。五份技术审阅、十三组视觉盲读、整页与七组复核收录在 T40.4_全图迭代修订/09_独立审阅记录。离线对读页收录 23 图、152 份去重设计稿和 40 张整页。补丁正反可用，源码 615 文件，不重跑实验或重算统计。 | 完成简短修订报告与交付清单，按文件核对并复制到桌面交换目录 T40.4_全图迭代修订/。 |
 | `research.kernel_aware_gemm` | 2026-12-31T07:18:30Z | 论文实验已收束。现行索引按四项贡献列出成果和适用条件，原始材料留在项目内。 | 沿用已完成的结果。项目磁盘清理另有交接，未在本次操作中续做或验收。 | 论文工作按现有报告取用证据，不从历史清理指令自动恢复复验或删除。 |
 | `infra.tooling` | 2026-12-17T12:22:26Z | 在 /home/jlq/project 执行 ./compiler-env buddy-dev 进入 Buddy-MLIR 0.1.11 本地源码开发环境，buddy-build 增量构建，./compiler-env buddy-mlir 保留发布包。Buddy 复用 LLVM 24 SDK，支持 Python 图优化、C++ Pass、CPU 降级与调试。原版转置融合后默认向量化有数值错误，候选修复仅在隔离目录验证，见 .compilers/buddy-dev/README.md。 | BuddyGraph 在 WSL 直接使用项目专属的 Python 与 LLVM/MLIR 依赖，环境入口见 README 的 D0。 | 需要重跑旧论文实验时，先查看现有实验记录与编译器快照，并按目标实验配置路径、依赖和硬件版本。 |
 | `skills.mcp` | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 | 在真实文本窗口和语音窗口验证导入触发、会话选择、触发点截断与覆盖级别。 | 重启 Codex CLI 或 VS Code Codex 扩展，并在真实文本/语音窗口、第二账号和第二设备完成端到端验收。 |

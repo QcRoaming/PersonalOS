@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 186
+version: 187
 updated_at: 2027-01-01
 keywords: 论文|论文写作|修稿|摘要|绪论|章节|第三章|第四章|第五章|第六章|论文插图|答辩|盲审|送审|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-31T22:44:16Z
+last_activity_at: 2026-12-31T23:11:33Z
 ---
 
 # Goal
@@ -38,12 +38,12 @@ last_activity_at: 2026-12-31T22:44:16Z
 
 # Doing
 
-- T40.4 主稿 nwputhesis/ 正式新版已编译，15 幅修订，7 幅保留，图 1-1 两路独立稿。交付材料位于项目内 T40.4_全图迭代修订/。源码 615 文件，原图源及六份既有出图数据保持不变，独立技术审阅四份、视觉盲读十三组。
+- T40.4 唯一正式主稿 nwputhesis/ 已编译，15 幅修订、7 幅保留，图 1-1 只另附甲乙两稿。五份技术审阅、十三组视觉盲读、整页与七组复核收录在 T40.4_全图迭代修订/09_独立审阅记录。离线对读页收录 23 图、152 份去重设计稿和 40 张整页。补丁正反可用，源码 615 文件，不重跑实验或重算统计。
 - D04_20270101/delivery/ 与桌面交换目录 D04/ 已交付可编辑 PPTX、全页 PDF、逐页讲稿、修改与验收记录和 source 制作源码。31 页备注。21 页主讲预算 820 秒，另 10 页备查。保留 D02、D03 原稿。
 
 # Next
 
-1. 完成图面比较与修订报告、交互查阅及交付回读，桌面交换目录 T40.4_全图迭代修订/ 尚未复制。
+1. 完成简短修订报告与交付清单，按文件核对并复制到桌面交换目录 T40.4_全图迭代修订/。
 2. D04 已完成，后续按作者新授权处理。实际答辩设备的字体、投影亮度、翻页笔和真人计时仍待现场复核。论文正文和中英文摘要未动。
 
 # Current Blockers
@@ -74,17 +74,17 @@ last_activity_at: 2026-12-31T22:44:16Z
 
 # Current Checkpoint
 
-T40.4 全图五次排版已定，15 图引用及 11 子图锚点通过核对，23 图页码不变。正反补丁通过，跨章对照、灰度及图 1-1 单独试放已完成。
+T40.4 全图审阅及离线对读页完成。编译自空辅助目录重建，131 页与主稿逐页渲染相同。
 
 # Recent Evidence
 
+- 2026-12-31T23:11:33Z — T40_4_全图工作_20270101/records/{fresh,press,reader-proof}.json。空辅助目录由 XeLaTeX 和 Biber 生成，67 个本地排版文件均在源码清单。双引擎渲染与离线链接检查完成。
+- 2026-12-31T23:11:33Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/插图对读.html
+- 2026-12-31T23:11:33Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/09_独立审阅记录/审阅处理记录.md
+- 2026-12-31T23:11:33Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/10_最终论文/编译与补丁说明.md
 - 2026-12-31T22:44:16Z — 15 幅主图及全套 152 个阶段设计的 192 dpi 重绘一致。隔离 Git 索引对 54 文件补丁正向与逆向比较通过，无实验执行。
 - 2026-12-31T22:44:16Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/10_最终论文/graduate.pdf
 - 2026-12-31T22:44:16Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/06_修改前后对比/十五图修改前后对比.pdf
 - 2026-12-31T22:44:16Z — artifact: /home/jlq/project/thesis/T40_4_全图工作_20270101/records/patch.json
 - 2026-12-31T22:25:38Z — 第 4-1 图的草稿跨窗已修复并复核。13 组匿名读图及 4 份技术审阅记录。独立重绘 15 幅正式图片及 152 份阶段图稿，192 dpi 渲染相符，保留 4.4.2 分页。
 - 2026-12-31T22:25:38Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-31T22:25:38Z — artifact: /home/jlq/project/thesis/T40_4_全图工作_20270101/records/choices.json
-- 2026-12-31T22:01:37Z — 图目录实际为 23 幅。原稿全部图件和可恢复源包在 01_原始图片基准，V0 和 V1 对照已存，第一批横向点区间图经盲审增加阅读宽度。
-- 2026-12-31T22:01:37Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/01_原始图片基准
-- 2026-12-31T22:01:37Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/02_V0逻辑关系框架
