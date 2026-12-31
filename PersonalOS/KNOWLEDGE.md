@@ -14,9 +14,9 @@
 | `research.kernel_aware_gemm` | RVV 后端 | applied | K230 物理板完成既有560条后端测量、45条MLIR闭环和429条完整候选池测量；10-shape adapter/OpenBLAS为0.6730 [0.6193,0.7253] | 增加第二个 RVV 目标或硬件计数器分析以扩大外部有效性 |
 | `research.kernel_aware_gemm` | performance prior calibration | verified | i7 的低预算校准收益未在 i9 显著复制；当前专家软性能特征相对 Data-only 无显著增量 | 正文报告环境依赖与停止条件，扩展前先证明校准可摊销 |
 | `research.kernel_aware_gemm` | Transformer fan-out shared packing | verified | Optimized QKV and Gate-Up formal probe shows packing-count reduction but no stable latency gain against repeated packing and a significant loss against complete-BLIS portfolio. | Test fused epilogue or phase-specific portfolio mechanisms that cannot be reduced to weight concatenation. |
-| `thesis.writing` | 学位论文格式约束 | applied | NWPU 2025 模板完整编译为 90 页 PDF，第三章页面已检查 | 在后续章节重写后持续回归 |
-| `thesis.writing` | 摘要与绪论边界 | understood | 已多轮讨论目的、方法、结果和意义 | 结合最终实验结果重写定稿 |
-| `thesis.writing` | 方法与实验章节边界 | applied | 第三章已按 Fact/Contract/Rule、证据边界和贯穿案例落稿 | 用同一对象链重写第四至第六章 |
+| `thesis.writing` | 学位论文格式约束 | applied | 插图专项的实名和匿名版均完成排版检查 | 按学院要求确认匿名范围和纸样 |
+| `thesis.writing` | 摘要与绪论边界 | understood | T38.2 的中英文摘要与四项贡献对应 | 后续修订时保持双语一致 |
+| `thesis.writing` | 方法与实验章节边界 | applied | 第三、四章阐明方法，第五章给出对照，第六章说明适用条件 | 后续局部修改时保持结论范围 |
 | `learning.inference` | Qwen attention/mask | understood | 已分析 causal、SW 与随机 mask 代码 | 在真实 forward 调用链断点验证 |
 | `learning.inference` | Weight-only quantization | understood | 已区分 W4A16 与 W4A4、compute dtype 与 activation quantization | 调试一个量化 Linear kernel 调用 |
 | `learning.inference` | Transformers 推理链路 | understood | 已形成 quickstart 级调用流程 | 固化可运行环境并逐层断点 |

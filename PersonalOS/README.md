@@ -7,27 +7,14 @@ PersonalOS 是一个轻量、Git 驱动的个人连续性系统。它默认不�
 - 第一次使用、新设备或新账号：从 `START_HERE.md` 开始。
 - 恢复当前工作：读取 `HANDOFF.md`，再按 `ROUTES.md` 只选择一个 Lane。
 - 查看实时事实：以 `PERSONAL.md`、`ROUTES.md`、`lanes/*.md` 和注册表为准。
-- 查看全部实验链路、设备、协议、结果和路径：读取 `EXPERIMENTS_DETAILED_GUIDE.md`。
+- 查找现稿的结果、结论范围和图表来源时，按需阅读 [论文成果索引](EXPERIMENTS.md)。
 - 理解完整协议与命令：继续阅读本文件。
 
 README 记录稳定设计和操作方法，不承担动态进度事实源的职责。`HANDOFF.md`、`KNOWLEDGE.md`、`DASHBOARD.md`、`EXPERIMENTS.md` 与 `ARCHIVES.md` 由各自的 checkpoint、注册表或归档命令重建，用于反映当前 Git 状态。
 
-## 当前实现状态
+## 如何判断当前状态
 
-下表是 2026-07-18 的发布前验证快照，不替代生成视图或权威状态文件：
-
-| 能力 | 状态 | 当前证据 |
-|---|---|---|
-| 单 Lane 启动与最小上下文恢复 | 已验证 | `start` 路由、依赖隔离和结构检查通过 |
-| 结构化 checkpoint 与生成视图 | 已验证 | Lane version 保护及确定性视图测试通过 |
-| 本地安装和环境诊断 | 已验证 | `install` 幂等，`doctor` 通过 |
-| Git 同步闭环 | 已验证 | commit、rebase、push 流程通过；禁止 force-push |
-| 实验注册表 | 已验证 | 17 条实验记录，生成视图一致 |
-| 会话/语音转写归档 | 自动化已验证 | 3 种覆盖级别、触发前截断、哈希和音频复制测试通过；真实归档数为 0 |
-| 跨账号恢复 | 协议已实现，待验收 | 待第二个真实 ChatGPT 账号授权私有仓库并恢复 |
-| 多设备恢复 | 协议已实现，待验收 | 待第二台设备完成 clone/install/push/pull 往返 |
-
-当前共 14 项单元测试通过。`HANDOFF.md` 提供最近恢复摘要；实时开发事实和待办由 `skills.mcp` Lane 拥有，README 不重复维护会快速变化的任务列表。
+[交接摘要](HANDOFF.md)和[任务总览](DASHBOARD.md)由当前文件生成。实验条目数和路径状态见 [EXPERIMENTS.md](EXPERIMENTS.md)。设备安装、跨账号恢复与真实会话归档的验收状态由各自的工作线维护。
 
 ## 能达到什么程度
 
@@ -70,7 +57,6 @@ GitHub 私有仓库（唯一事实源）
 | KNOWLEDGE.md | 所有 Lane 的知识主题与阶段索引 | 否，自动生成 |
 | DASHBOARD.md | 全局任务总览 | 否，自动生成 |
 | EXPERIMENTS.md | 实验注册表的人类可读视图 | 否，自动生成 |
-| EXPERIMENTS_DETAILED_GUIDE.md | 21 项实验的链路、设备、协议、结果路径和结论边界 | 否，由实验总整理同步 |
 | archives/conversations/ | 用户通过“导入”显式创建的原始会话与语音转写归档 | 是，独立归档 |
 | ARCHIVES.md | 会话归档数量、覆盖级别、完整性和位置索引 | 否，自动生成 |
 | START_HERE.md | 新窗口、新设备和新账号的固定启动入口 | 协议 |
@@ -170,56 +156,43 @@ python3 "$PERSONAL_OS_ROOT/scripts/personal_os.py" start \
 
 GitHub 连接器通常只承担读取。如果当前网页会话没有仓库写入和 Git push 能力，它可以恢复状态，但不能把 checkpoint 或会话归档发布回权威仓库；此时必须把写入步骤交给已安装 PersonalOS 的本地 CLI/IDE 环境。
 
-## VS Code 实验如何同步到网页
+## 既有论文成果如何同步到网页
 
-原始 CSV、IR、二进制、图表和构建目录继续保存在 /buddy-mlir 等实验工作区。PersonalOS 只同步体积小、可审查的元数据和结论边界。
+[实验注册表](registries/experiments.json)只保留现稿使用的成果和证据位置。原始数据、源码和交付件留在论文工作区。网页端可按[生成索引](EXPERIMENTS.md)中的章节目次和适用条件查阅结果。
 
-实验生成器成功后，刷新注册表：
-
-~~~bash
-python3 "$PERSONAL_OS_ROOT/scripts/experiment_registry.py" refresh \
-  --workspace-root /buddy-mlir \
-  --completed-id thesis.chapter6_evaluation
-~~~
-
-该命令会更新 experiments.json、EXPERIMENTS.md、HANDOFF.md、KNOWLEDGE.md 和 DASHBOARD.md，但此时仍然只是本地可见。
-
-确认后推送：
+论文写作沿用已有结果。常规同步时只检查注册表及其视图是否一致。
 
 ~~~bash
-python3 "$PERSONAL_OS_ROOT/scripts/personal_os.py" sync \
-  "$PERSONAL_OS_ROOT" --push \
-  --message "同步 Chapter 6 实验检查点"
+python3 "$PERSONAL_OS_ROOT/scripts/experiment_registry.py" check
 ~~~
 
-如果某个稳定实验入口明确允许自动发布，可显式使用：
+证据位置有变动时，先更新注册表。需要更新文件元数据时，指定实际交付工程的根目录。
 
 ~~~bash
-python3 "$PERSONAL_OS_ROOT/scripts/experiment_registry.py" refresh \
-  --workspace-root /buddy-mlir \
-  --completed-id thesis.chapter6_evaluation \
-  --sync-push
+python3 "$PERSONAL_OS_ROOT/scripts/experiment_registry.py" refresh --workspace-root "$WORKSPACE_ROOT"
 ~~~
 
---sync-push 会产生外部 Git 提交，只应在实验完整成功且当前工作副本属于 PersonalOS 权威仓库时使用。
+刷新时间仅表示元数据更新时间。只有实际获准且运行成功的新实验才能设置 `--completed-id`。登记既有成果时不填写运行时间。确认变更后按照下节的检查点和 Git 同步步骤发布。
 
 ## 记录任务进度和知识阶段
 
-结构化检查点示例：
+将当前任务的摘要、进度、下一步、证据和成果位置分别填入下面的变量。`LANE_ID` 和版本号取自本次 `start` 的输出。
 
 ~~~bash
 read -r -p "输入 start 输出的当前 version: " LANE_BASE_VERSION
+: "${LANE_ID:?}" "${SUMMARY:?}" "${DOING:?}" "${NEXT_ACTION:?}" "${EVIDENCE:?}" "${ARTIFACT:?}"
 
 python3 "$PERSONAL_OS_ROOT/scripts/personal_os.py" checkpoint \
   "$PERSONAL_OS_ROOT" \
-  --lane research.kernel_aware_gemm \
+  --lane "$LANE_ID" \
   --base-version "$LANE_BASE_VERSION" \
-  --summary "第六章正式评估完成，当前转入第四至六章正文写作" \
-  --doing "按正式 evaluator 结果撰写第六章" \
-  --next "先完成表 6-1 至表 6-4 的正文解释" \
-  --evidence "680 次调优与 17000 条轨迹已完成" \
-  --artifact "QcRoaming/buddy-mlir@COMMIT:jlq/thesis/experiments/chapter6_evaluation" \
-  --knowledge "BaCO 固定预算评估|verified|五种子与固定回调预算结果已冻结|扩展第二主机"
+  --summary "$SUMMARY" \
+  --doing "$DOING" \
+  --next "$NEXT_ACTION" \
+  --evidence "$EVIDENCE" \
+  --artifact "$ARTIFACT"
+
+python3 "$PERSONAL_OS_ROOT/scripts/personal_os.py" sync "$PERSONAL_OS_ROOT" --push
 ~~~
 
 知识阶段只允许：
@@ -310,7 +283,7 @@ python3 "$PERSONAL_OS_ROOT/scripts/personal_os.py" sync \
 
 1. start --pull：先拿到远程最新状态并选择一个 Lane。
 2. 完成实际工作；普通问答和临时猜测不记录，只有精确命令“导入”才进入原始会话归档。
-3. 有语义变化时 checkpoint；实验则先 refresh registry。
+3. 有语义变化时创建检查点。仅在实验索引确有变化时更新注册表。
 4. 执行 check 或 doctor。
 5. sync --push：提交、rebase 并推送。
 6. 网页端重新读取 HANDOFF.md；不要以旧窗口缓存为准。

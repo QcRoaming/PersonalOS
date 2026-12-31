@@ -2,9 +2,11 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "experiment_registry.py"
@@ -39,6 +41,26 @@ def minimal_registry() -> dict:
 
 
 class ExperimentRegistryTests(unittest.TestCase):
+    def test_metadata_refresh_uses_registered_workspace_without_marking_a_run(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            workspace = root / "workspace"
+            (workspace / "experiments/test").mkdir(parents=True)
+            (root / "registries").mkdir()
+            data = minimal_registry()
+            data["workspace_root_hint"] = str(workspace)
+            data["storage_policy"] = {"scope": "Published results only"}
+            (root / registry.REGISTRY_RELATIVE_PATH).write_text(json.dumps(data), encoding="utf-8")
+            with patch.dict(os.environ, {"BUDDY_MLIR_ROOT": ""}), patch.object(
+                registry.sys, "argv", ["experiment_registry.py", "refresh", "--root", str(root)]
+            ), patch.object(registry.subprocess, "run") as views:
+                views.return_value.returncode = 0
+                self.assertEqual(registry.main(), 0)
+            observed = registry.load_registry(root)["entries"][0]["observed"]
+            self.assertTrue(observed["all_paths_exist"])
+            self.assertIsNone(observed["last_successful_run_utc"])
+            self.assertIn("Published results only", (root / registry.VIEW_RELATIVE_PATH).read_text())
+
     def test_rejects_duplicate_ids_and_unsafe_paths(self) -> None:
         data = minimal_registry()
         duplicate = json.loads(json.dumps(data["entries"][0]))

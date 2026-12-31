@@ -1,2577 +1,379 @@
 {
   "schema_version": 1,
   "registry_id": "personal.experiments",
-  "workspace_root_hint": "/buddy-mlir",
+  "workspace_root_hint": "/home/jlq/project/thesis/T39_figures_20261230",
   "generated_view": "EXPERIMENTS.md",
-  "paper_selection_source": "jlq/thesis/experiments/data/paper_evidence_selection.json",
   "storage_policy": {
-    "personal_os_role": "metadata_control_plane",
     "raw_data_location": "workspace_only",
-    "refresh_policy": "registered producers refresh after successful completion"
+    "refresh_policy": "manual metadata only",
+    "scope": "T39 插图专项沿用 T38.2 的四项论文成果。仅索引已交付的章节和图表来源。"
   },
-  "excluded_infrastructure_paths": [
-    "jlq/thesis/experiments/config",
-    "jlq/thesis/experiments/scripts",
-    "jlq/thesis/experiments/tools"
-  ],
   "entries": [
     {
-      "id": "historical.host_mlir_aot",
-      "title": "Historical Host MLIR AOT GEMM Benchmark",
-      "chapter": "historical",
-      "category": "historical_experiment",
-      "status": "archived",
+      "id": "thesis.dynamic_gemm",
+      "title": "动态矩阵乘法与固定权重投影",
+      "chapter": "5.2、5.7",
+      "category": "thesis_evidence",
+      "status": "complete_method_evidence",
       "paths": [
         {
-          "role": "input_cases",
-          "path": "jlq/thesis/experiments/config/aot_cases.csv"
+          "role": "evaluation",
+          "path": "nwputhesis/content/thesis/graduate/chapter5.tex"
         },
         {
-          "role": "build_outputs",
-          "path": "jlq/thesis/experiments/outputs/mlir_aot"
+          "role": "plot_data",
+          "path": "delivery/figures/data/boundary.csv"
         },
         {
-          "role": "results",
-          "path": "jlq/thesis/experiments/results/mlir_aot_benchmark.csv"
+          "role": "plot_data",
+          "path": "delivery/figures/data/projections.csv"
         }
       ],
-      "artifact_index": "jlq/thesis/experiments/README.md",
+      "artifact_index": "delivery/figures/data/字段与来源.md",
       "evidence_files": [
-        "jlq/thesis/experiments/results/mlir_aot_benchmark.csv",
-        "jlq/thesis/experiments/results/mlir_aot_benchmark_summary.md"
-      ],
-      "reproduce_command": "bash jlq/thesis/experiments/scripts/run_mlir_aot_benchmark.sh",
-      "claim_boundary": "Host CPU AOT correctness and timing evidence from the earlier generic Transform pipeline; it is not the Chapter 3 frozen dataset and does not demonstrate BLIS replacement.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/scripts/run_mlir_aot_benchmark.sh"
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "input_cases",
-            "path": "jlq/thesis/experiments/config/aot_cases.csv",
-            "exists": true
-          },
-          {
-            "role": "build_outputs",
-            "path": "jlq/thesis/experiments/outputs/mlir_aot",
-            "exists": true
-          },
-          {
-            "role": "results",
-            "path": "jlq/thesis/experiments/results/mlir_aot_benchmark.csv",
-            "exists": true
-          }
-        ],
-        "file_count": 32,
-        "size_bytes": 4060574,
-        "last_modified_utc": "2026-07-01T06:57:15Z",
-        "tree_fingerprint_sha256": "f248aa75fc7db6e04f845b213a570c4ccc089222e13f2d1b9c2b48cade5d25ad",
-        "tracked_files": {
-          "jlq/thesis/experiments/README.md": {
-            "exists": true,
-            "size_bytes": 6587,
-            "modified_at_utc": "2026-07-23T08:21:31Z",
-            "sha256": "82284fe08add5db179330e5b32b09cebf77289003f36cf5e6588e16b72926ca2"
-          },
-          "jlq/thesis/experiments/results/mlir_aot_benchmark.csv": {
-            "exists": true,
-            "size_bytes": 1375,
-            "modified_at_utc": "2026-07-01T06:57:15Z",
-            "sha256": "e3115e881a4a08a17830acff3999faa72d86f7f273b691aaec8cd3deb5d29c32"
-          },
-          "jlq/thesis/experiments/results/mlir_aot_benchmark_summary.md": {
-            "exists": true,
-            "size_bytes": 1941,
-            "modified_at_utc": "2026-07-01T06:57:15Z",
-            "sha256": "745d7033502d25aa932fdf99259e086ec7c4bfac6f098a3ff14ae0d10d6179b0"
-          }
-        },
-        "last_successful_run_utc": null
-      },
-      "paper_use": {
-        "tier": "supporting_main_text",
-        "body_eligible": true,
-        "recommended_sections": [
-          "Chapter 2 baseline pipeline",
-          "Chapter 3 motivation"
-        ],
-        "decision": "Use only to document the earlier generic Transform/AOT pipeline. Use Chapter 3 for frozen preliminary statistics.",
-        "usable_claims": [
-          "The host MLIR Transform-to-AOT path compiled, ran, and checked correctness."
-        ]
-      }
-    },
-    {
-      "id": "historical.native_cpp_tile_sanity",
-      "title": "Historical Native C++ Tile Sanity Benchmark",
-      "chapter": "historical",
-      "category": "historical_experiment",
-      "status": "archived",
-      "paths": [
-        {
-          "role": "executable",
-          "path": "jlq/thesis/experiments/outputs/cpu_matmul_bench"
-        },
-        {
-          "role": "result_csv",
-          "path": "jlq/thesis/experiments/results/cpu_initial_results.csv"
-        },
-        {
-          "role": "result_summary",
-          "path": "jlq/thesis/experiments/results/cpu_benchmark_summary.md"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/README.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/results/cpu_initial_results.csv",
-        "jlq/thesis/experiments/results/cpu_benchmark_summary.md"
-      ],
-      "reproduce_command": "bash jlq/thesis/experiments/scripts/run_cpu_benchmark.sh",
-      "claim_boundary": "A native C++ schedule sanity check retained for historical comparison; it is not primary MLIR performance evidence.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/scripts/run_cpu_benchmark.sh"
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "executable",
-            "path": "jlq/thesis/experiments/outputs/cpu_matmul_bench",
-            "exists": true
-          },
-          {
-            "role": "result_csv",
-            "path": "jlq/thesis/experiments/results/cpu_initial_results.csv",
-            "exists": true
-          },
-          {
-            "role": "result_summary",
-            "path": "jlq/thesis/experiments/results/cpu_benchmark_summary.md",
-            "exists": true
-          }
-        ],
-        "file_count": 3,
-        "size_bytes": 27347,
-        "last_modified_utc": "2026-06-11T02:15:18Z",
-        "tree_fingerprint_sha256": "a54e107db565cd9f9c49365e679a8809132206df44bf323713db24340604627f",
-        "tracked_files": {
-          "jlq/thesis/experiments/README.md": {
-            "exists": true,
-            "size_bytes": 6587,
-            "modified_at_utc": "2026-07-23T08:21:31Z",
-            "sha256": "82284fe08add5db179330e5b32b09cebf77289003f36cf5e6588e16b72926ca2"
-          },
-          "jlq/thesis/experiments/results/cpu_benchmark_summary.md": {
-            "exists": true,
-            "size_bytes": 940,
-            "modified_at_utc": "2026-06-11T02:15:18Z",
-            "sha256": "108dc41ea630ed9f5a0439dfba54ec4fda3975c31d509197a12912df255c10d5"
-          },
-          "jlq/thesis/experiments/results/cpu_initial_results.csv": {
-            "exists": true,
-            "size_bytes": 527,
-            "modified_at_utc": "2026-06-11T02:15:18Z",
-            "sha256": "70d9216cee97b44cdf16ceb28a3e5b4669c2a3b596b3352ba2ff20445abf2008"
-          }
-        },
-        "last_successful_run_utc": null
-      },
-      "paper_use": {
-        "tier": "appendix_only",
-        "body_eligible": false,
-        "recommended_sections": [
-          "Appendix: development history"
-        ],
-        "decision": "Retain as a native C++ sanity check; do not use for the MLIR method's primary performance claim.",
-        "usable_claims": [
-          "Early native tiling variants were executable and measurable."
-        ]
-      }
-    },
-    {
-      "id": "historical.qemu_rvv_correctness",
-      "title": "Historical QEMU Scalar and RVV Correctness Check",
-      "chapter": "historical",
-      "category": "historical_experiment",
-      "status": "archived",
-      "paths": [
-        {
-          "role": "scalar_executable",
-          "path": "jlq/thesis/experiments/outputs/rvv/rv64gc_correctness.elf"
-        },
-        {
-          "role": "scalar_log",
-          "path": "jlq/thesis/experiments/outputs/rvv/rv64gc_correctness.qemu.log"
-        },
-        {
-          "role": "vector_executable",
-          "path": "jlq/thesis/experiments/outputs/rvv/rv64gcv_correctness.elf"
-        },
-        {
-          "role": "vector_disassembly",
-          "path": "jlq/thesis/experiments/outputs/rvv/rv64gcv_correctness.objdump.txt"
-        },
-        {
-          "role": "vector_log",
-          "path": "jlq/thesis/experiments/outputs/rvv/rv64gcv_correctness.qemu.log"
-        },
-        {
-          "role": "vectorizer_log",
-          "path": "jlq/thesis/experiments/outputs/rvv/rv64gcv_correctness.vectorize.log"
-        },
-        {
-          "role": "correctness_report",
-          "path": "jlq/thesis/experiments/results/qemu_correctness_check.md"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/README.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/results/qemu_correctness_check.md"
-      ],
-      "reproduce_command": "bash jlq/thesis/experiments/scripts/run_qemu_correctness.sh",
-      "claim_boundary": "Scalar and RVV emulator correctness evidence only; no real-board performance conclusion is supported.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/scripts/run_qemu_correctness.sh"
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "scalar_executable",
-            "path": "jlq/thesis/experiments/outputs/rvv/rv64gc_correctness.elf",
-            "exists": true
-          },
-          {
-            "role": "scalar_log",
-            "path": "jlq/thesis/experiments/outputs/rvv/rv64gc_correctness.qemu.log",
-            "exists": true
-          },
-          {
-            "role": "vector_executable",
-            "path": "jlq/thesis/experiments/outputs/rvv/rv64gcv_correctness.elf",
-            "exists": true
-          },
-          {
-            "role": "vector_disassembly",
-            "path": "jlq/thesis/experiments/outputs/rvv/rv64gcv_correctness.objdump.txt",
-            "exists": true
-          },
-          {
-            "role": "vector_log",
-            "path": "jlq/thesis/experiments/outputs/rvv/rv64gcv_correctness.qemu.log",
-            "exists": true
-          },
-          {
-            "role": "vectorizer_log",
-            "path": "jlq/thesis/experiments/outputs/rvv/rv64gcv_correctness.vectorize.log",
-            "exists": true
-          },
-          {
-            "role": "correctness_report",
-            "path": "jlq/thesis/experiments/results/qemu_correctness_check.md",
-            "exists": true
-          }
-        ],
-        "file_count": 7,
-        "size_bytes": 14745,
-        "last_modified_utc": "2026-07-01T06:56:02Z",
-        "tree_fingerprint_sha256": "a7dec6493bf53132004e540a8fe0d14a65dec5796286e36d1c00c66a9fa19fec",
-        "tracked_files": {
-          "jlq/thesis/experiments/README.md": {
-            "exists": true,
-            "size_bytes": 6587,
-            "modified_at_utc": "2026-07-23T08:21:31Z",
-            "sha256": "82284fe08add5db179330e5b32b09cebf77289003f36cf5e6588e16b72926ca2"
-          },
-          "jlq/thesis/experiments/results/qemu_correctness_check.md": {
-            "exists": true,
-            "size_bytes": 2719,
-            "modified_at_utc": "2026-07-01T06:56:02Z",
-            "sha256": "69c9c3b867a58c8fae011cf2e6a10aa0b2ac23a8a64dbf2b239e8a6002298572"
-          }
-        },
-        "last_successful_run_utc": null
-      },
-      "paper_use": {
-        "tier": "appendix_only",
-        "body_eligible": false,
-        "recommended_sections": [
-          "Appendix: RVV exploratory evidence"
-        ],
-        "decision": "Correctness-only emulator evidence is outside the current x86 BLIS thesis evaluation.",
-        "usable_claims": [
-          "Scalar and RVV test executables passed the recorded QEMU correctness check."
-        ]
-      }
-    },
-    {
-      "id": "historical.rvv_toolchain",
-      "title": "Historical RVV Toolchain and Instruction-generation Check",
-      "chapter": "historical",
-      "category": "historical_experiment",
-      "status": "archived",
-      "paths": [
-        {
-          "role": "object",
-          "path": "jlq/thesis/experiments/outputs/rvv/rvv_saxpy.o"
-        },
-        {
-          "role": "disassembly",
-          "path": "jlq/thesis/experiments/outputs/rvv/rvv_saxpy.objdump.txt"
-        },
-        {
-          "role": "vectorizer_log",
-          "path": "jlq/thesis/experiments/outputs/rvv/rvv_saxpy.vectorize.log"
-        },
-        {
-          "role": "toolchain_report",
-          "path": "jlq/thesis/experiments/results/rvv_toolchain_check.md"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/README.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/results/rvv_toolchain_check.md"
-      ],
-      "reproduce_command": "bash jlq/thesis/experiments/scripts/run_rvv_toolchain_check.sh",
-      "claim_boundary": "RVV toolchain and instruction-generation evidence only; it does not establish emulator correctness or real-board performance.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/scripts/run_rvv_toolchain_check.sh"
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "object",
-            "path": "jlq/thesis/experiments/outputs/rvv/rvv_saxpy.o",
-            "exists": true
-          },
-          {
-            "role": "disassembly",
-            "path": "jlq/thesis/experiments/outputs/rvv/rvv_saxpy.objdump.txt",
-            "exists": true
-          },
-          {
-            "role": "vectorizer_log",
-            "path": "jlq/thesis/experiments/outputs/rvv/rvv_saxpy.vectorize.log",
-            "exists": true
-          },
-          {
-            "role": "toolchain_report",
-            "path": "jlq/thesis/experiments/results/rvv_toolchain_check.md",
-            "exists": true
-          }
-        ],
-        "file_count": 4,
-        "size_bytes": 6098,
-        "last_modified_utc": "2026-07-01T06:56:02Z",
-        "tree_fingerprint_sha256": "2f3acaed602c37927501784be6dc46aa5ea0809dcb334645a68e6da8d137f033",
-        "tracked_files": {
-          "jlq/thesis/experiments/README.md": {
-            "exists": true,
-            "size_bytes": 6587,
-            "modified_at_utc": "2026-07-23T08:21:31Z",
-            "sha256": "82284fe08add5db179330e5b32b09cebf77289003f36cf5e6588e16b72926ca2"
-          },
-          "jlq/thesis/experiments/results/rvv_toolchain_check.md": {
-            "exists": true,
-            "size_bytes": 1786,
-            "modified_at_utc": "2026-07-01T06:56:02Z",
-            "sha256": "d67b2a9d49b03219008f923a7f27b9bf1b54b745e1b8422f99f691dedad307ab"
-          }
-        },
-        "last_successful_run_utc": null
-      },
-      "paper_use": {
-        "tier": "appendix_only",
-        "body_eligible": false,
-        "recommended_sections": [
-          "Appendix: RVV exploratory evidence"
-        ],
-        "decision": "Toolchain evidence only; it does not support runtime performance conclusions.",
-        "usable_claims": [
-          "The configured toolchain emitted recorded RVV instructions."
-        ]
-      }
-    },
-    {
-      "id": "historical.transform_rvv_codegen",
-      "title": "Historical Transform Dialect to RVV Code-generation Demo",
-      "chapter": "historical",
-      "category": "historical_experiment",
-      "status": "archived",
-      "paths": [
-        {
-          "role": "ir_snapshots",
-          "path": "jlq/thesis/experiments/outputs/transform_ir_snapshots"
-        },
-        {
-          "role": "metrics",
-          "path": "jlq/thesis/experiments/results/transform_metrics.tsv"
-        },
-        {
-          "role": "report",
-          "path": "jlq/thesis/experiments/results/transform_demo_check.md"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/README.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/results/transform_demo_check.md",
-        "jlq/thesis/experiments/results/transform_metrics.tsv"
-      ],
-      "reproduce_command": "bash jlq/thesis/experiments/scripts/run_transform_demo.sh",
-      "claim_boundary": "Transform and RVV code-generation evidence; fixed-size MLIR vectors and generated RVV instructions do not by themselves establish target-hardware speedup.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/scripts/run_transform_demo.sh"
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "ir_snapshots",
-            "path": "jlq/thesis/experiments/outputs/transform_ir_snapshots",
-            "exists": true
-          },
-          {
-            "role": "metrics",
-            "path": "jlq/thesis/experiments/results/transform_metrics.tsv",
-            "exists": true
-          },
-          {
-            "role": "report",
-            "path": "jlq/thesis/experiments/results/transform_demo_check.md",
-            "exists": true
-          }
-        ],
-        "file_count": 24,
-        "size_bytes": 9203121,
-        "last_modified_utc": "2026-07-01T06:55:31Z",
-        "tree_fingerprint_sha256": "22a95787e31aeca8bc889b42f6341011c669baed56107d92257611dffda6b0e3",
-        "tracked_files": {
-          "jlq/thesis/experiments/README.md": {
-            "exists": true,
-            "size_bytes": 6587,
-            "modified_at_utc": "2026-07-23T08:21:31Z",
-            "sha256": "82284fe08add5db179330e5b32b09cebf77289003f36cf5e6588e16b72926ca2"
-          },
-          "jlq/thesis/experiments/results/transform_demo_check.md": {
-            "exists": true,
-            "size_bytes": 1343,
-            "modified_at_utc": "2026-07-01T06:55:31Z",
-            "sha256": "56fa91720f99c9f84d86b4242b92e3e679f4bd331543d3b9237df2186b0c4c73"
-          },
-          "jlq/thesis/experiments/results/transform_metrics.tsv": {
-            "exists": true,
-            "size_bytes": 498,
-            "modified_at_utc": "2026-07-01T06:55:30Z",
-            "sha256": "93fd0fd3011f867c9ea90f897485c0989bcb9efc1802fc4683407cd3440737c0"
-          }
-        },
-        "last_successful_run_utc": null
-      },
-      "paper_use": {
-        "tier": "appendix_only",
-        "body_eligible": false,
-        "recommended_sections": [
-          "Appendix: Transform/RVV exploratory evidence"
-        ],
-        "decision": "Keep as code-generation evidence; fixed vectors and RVV instructions do not establish target speedup.",
-        "usable_claims": [
-          "Transform Dialect generated the recorded RVV-oriented IR and object code."
-        ]
-      }
-    },
-    {
-      "id": "paper.transform_dialect_section_4_5",
-      "title": "CGO 2025 Transform Dialect Section 4.5 Core Materials",
-      "chapter": "4.5 alignment",
-      "category": "paper_reproduction_material",
-      "status": "reference_extraction_only",
-      "paths": [
-        {
-          "role": "extracted_core_files",
-          "path": "jlq/thesis/experiments/4.5"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/4.5/REUSABLE_NOTES.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/4.5/REUSABLE_NOTES.md",
-        "jlq/thesis/experiments/4.5/parametric_transform.mlir",
-        "jlq/thesis/experiments/4.5/search_settings.json"
+        "nwputhesis/content/thesis/graduate/chapter5.tex",
+        "nwputhesis/content/thesis/graduate/chapter6.tex"
       ],
       "reproduce_command": null,
-      "claim_boundary": "The extracted files document the Section 4.5 tuner interface and reusable patterns, but missing support files prevent claiming a standalone local reproduction or observed library replacement.",
       "automation": {
         "auto_refresh": false,
         "producer": null
       },
+      "paper_use": {
+        "tier": "primary_main_text",
+        "body_eligible": true,
+        "recommended_sections": [
+          "5.2、5.7"
+        ],
+        "decision": "原生接口相对 IREE LLVMCPU，两批 32 种边界尺寸的汇总加速比分别为 2.248 和 2.208，四类投影稳态分别为 3.252 和 3.207。",
+        "usable_claims": [
+          "原生接口相对 IREE LLVMCPU，两批 32 种边界尺寸的汇总加速比分别为 2.248 和 2.208，四类投影稳态分别为 3.252 和 3.207。"
+        ]
+      },
+      "claim_boundary": "区分单次乘法、投影首次准备和投影稳态。整套实现的差异不能全部归因于调度生成。",
       "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
+        "refreshed_at_utc": "2026-12-31T07:17:44Z",
         "all_paths_exist": true,
         "path_status": [
           {
-            "role": "extracted_core_files",
-            "path": "jlq/thesis/experiments/4.5",
+            "role": "evaluation",
+            "path": "nwputhesis/content/thesis/graduate/chapter5.tex",
+            "exists": true
+          },
+          {
+            "role": "plot_data",
+            "path": "delivery/figures/data/boundary.csv",
+            "exists": true
+          },
+          {
+            "role": "plot_data",
+            "path": "delivery/figures/data/projections.csv",
             "exists": true
           }
         ],
-        "file_count": 7,
-        "size_bytes": 45678,
-        "last_modified_utc": "2026-07-13T11:50:19Z",
-        "tree_fingerprint_sha256": "a067c601ef5ad15b52cab2bf85ee4e749bfdff8df5178ac3acf6f1dc57b1456d",
+        "file_count": 3,
+        "size_bytes": 209059,
+        "last_modified_utc": "2026-12-29T16:42:10Z",
+        "tree_fingerprint_sha256": "f182008283fa74c2b5d8bef9c3e5d5c42e224be651efeb04d96e6e85bb9763c9",
         "tracked_files": {
-          "jlq/thesis/experiments/4.5/REUSABLE_NOTES.md": {
+          "delivery/figures/data/字段与来源.md": {
             "exists": true,
-            "size_bytes": 20152,
-            "modified_at_utc": "2026-07-13T11:50:19Z",
-            "sha256": "d862b12215e76c8ebe49e10667ca041d3d5dbdcb8c38d8941e0c1429d38ba145"
+            "size_bytes": 3357,
+            "modified_at_utc": "2026-12-29T16:38:14Z",
+            "sha256": "e1743b39bd43cb57eceae6e6885148e31153be931f9e50732d090ab8d91619c9"
           },
-          "jlq/thesis/experiments/4.5/parametric_transform.mlir": {
+          "nwputhesis/content/thesis/graduate/chapter5.tex": {
             "exists": true,
-            "size_bytes": 4826,
-            "modified_at_utc": "2024-08-23T13:16:29Z",
-            "sha256": "7d3534b23e303f6d0e3a91470fecf09919c1070a0292d91ee04412e890cbee68"
+            "size_bytes": 128545,
+            "modified_at_utc": "2026-12-29T16:42:10Z",
+            "sha256": "c97cc66c2c8d240e72ef03229a28dc5012f1c9fa40416ee3fcf5859a24de71e7"
           },
-          "jlq/thesis/experiments/4.5/search_settings.json": {
+          "nwputhesis/content/thesis/graduate/chapter6.tex": {
             "exists": true,
-            "size_bytes": 1862,
-            "modified_at_utc": "2024-08-23T13:16:29Z",
-            "sha256": "0ece88ba608a86782a17f18f930ef788a1c7716353ae5cae904451c15e9f67f0"
+            "size_bytes": 21302,
+            "modified_at_utc": "2026-12-29T15:27:40Z",
+            "sha256": "db485884e4cb756c8805c8314a75935a4f8f97c7d5663ab7a4eadd4f6ba004cb"
           }
         },
         "last_successful_run_utc": null
-      },
-      "paper_use": {
-        "tier": "reference_only",
-        "body_eligible": false,
-        "recommended_sections": [
-          "Chapter 2 related work",
-          "Chapter 4 interface alignment"
-        ],
-        "decision": "Use as a source-grounded interface reference, not as a local reproduction or local measurement.",
-        "usable_claims": [
-          "The extracted Section 4.5 materials expose a reusable parameterized Transform and tuner interface pattern."
-        ]
       }
     },
     {
-      "id": "thesis.cgo_local_extension",
-      "title": "CGO-strengthening f64, True-online, Optuna and Multi-source Evaluation",
-      "chapter": "6 extension",
+      "id": "thesis.panel_reuse",
+      "title": "动态更新与外部布局下的面板复用",
+      "chapter": "5.3",
       "category": "thesis_evidence",
       "status": "complete_method_evidence",
       "paths": [
         {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/cgo_extension"
+          "role": "evaluation",
+          "path": "nwputhesis/content/thesis/graduate/chapter5.tex"
+        },
+        {
+          "role": "plot_data",
+          "path": "delivery/figures/data/retained.csv"
         }
       ],
-      "artifact_index": "jlq/thesis/experiments/cgo_extension/cgo_extension_artifact_index.md",
+      "artifact_index": "delivery/figures/data/字段与来源.md",
       "evidence_files": [
-        "jlq/thesis/experiments/cgo_extension/processed/cgo_extension_summary.json",
-        "jlq/thesis/experiments/cgo_extension/processed/f64_contract_summary.json",
-        "jlq/thesis/experiments/cgo_extension/raw/true_online_traces.csv",
-        "jlq/thesis/experiments/cgo_extension/raw/optuna_traces.csv",
-        "jlq/thesis/experiments/cgo_extension/processed/multisource_fixed_budget.csv",
-        "jlq/thesis/experiments/cgo_extension/processed/paired_bootstrap_comparisons.csv",
-        "jlq/thesis/experiments/cgo_extension/reports/cgo_extension_results.md",
-        "jlq/thesis/experiments/cgo_extension/provenance/cgo_extension_manifest.json"
+        "nwputhesis/content/thesis/graduate/chapter5.tex",
+        "nwputhesis/content/thesis/graduate/chapter6.tex"
       ],
-      "reproduce_command": "python3 jlq/thesis/experiments/cgo_extension/scripts/run_local_extension.py",
-      "claim_boundary": "Single-thread local x86 evidence for f32/f64 BLIS Haswell Contracts, fresh-process online tuning, Optuna TPE and source-labelled soft-prior ranking. It does not establish cross-host or cross-architecture generalization.",
+      "reproduce_command": null,
       "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/cgo_extension/scripts/run_local_extension.py"
+        "auto_refresh": false,
+        "producer": null
       },
       "paper_use": {
         "tier": "primary_main_text",
         "body_eligible": true,
         "recommended_sections": [
-          "Chapter 6 additional dtype and live tuning evaluation",
-          "Chapter 7 conclusions and limitations"
+          "5.3"
         ],
-        "decision": "Primary extension evidence for f64 Contract transfer, genuine online measurement, an equal-budget Optuna TPE baseline, and source-labelled BLIS/OpenBLAS prior ablation. Use the low-budget gains over random and naive source merging; do not claim statistically significant superiority over Optuna or cross-host generalization.",
+        "decision": "338 次连续调用中，整体重建、沿用可行旧深度和精确选距分别写入 3,550,656、607,232 和 606,912 字节。主要节省来自记录复用。",
         "usable_claims": [
-          "The f64 Haswell dgemm 6x8 path passed 3132 trials over 36 shapes, with all direct/adapt predictions matching runtime observations.",
-          "At budget 5, offline and online calibrated policies were 1.192x and 1.155x faster than random in paired geometric comparisons, with both 95% bootstrap intervals above one.",
-          "Online calibration did not significantly outperform Optuna TPE at budget 5 or 25; all 7500 tuner objectives were fresh subprocess measurements with zero objective-cache hits.",
-          "BLIS-only and calibrated source priors both outperformed naive BLIS/OpenBLAS merging at budget 5, while calibrated and BLIS-only performance were statistically indistinguishable."
+          "338 次连续调用中，整体重建、沿用可行旧深度和精确选距分别写入 3,550,656、607,232 和 606,912 字节。主要节省来自记录复用。"
         ]
       },
+      "claim_boundary": "只在给定旧状态、入口、表示、分段、容量与记录粒度下保证本次写入最少。连续调用的全局最优性未获证明。",
       "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
+        "refreshed_at_utc": "2026-12-31T07:17:44Z",
         "all_paths_exist": true,
         "path_status": [
           {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/cgo_extension",
+            "role": "evaluation",
+            "path": "nwputhesis/content/thesis/graduate/chapter5.tex",
             "exists": true
-          }
-        ],
-        "file_count": 13474,
-        "size_bytes": 391641606,
-        "last_modified_utc": "2026-07-16T11:47:24Z",
-        "tree_fingerprint_sha256": "696d9cfe89f0d73903e57c8530cd35286c8e2511238e454e38275112ea6c3d8c",
-        "tracked_files": {
-          "jlq/thesis/experiments/cgo_extension/cgo_extension_artifact_index.md": {
-            "exists": true,
-            "size_bytes": 1105,
-            "modified_at_utc": "2026-07-15T16:40:49Z",
-            "sha256": "3b3ad21f006a57c4f762bfe0bf2e81560ee50b6152af9ede6e5c9a6d262d6320"
           },
-          "jlq/thesis/experiments/cgo_extension/processed/cgo_extension_summary.json": {
-            "exists": true,
-            "size_bytes": 6692,
-            "modified_at_utc": "2026-07-15T16:51:19Z",
-            "sha256": "62c564c4bd2a6122c3cf99fb6086503e0ae711d0a67a1523a2a809f767b04867"
-          },
-          "jlq/thesis/experiments/cgo_extension/processed/f64_contract_summary.json": {
-            "exists": true,
-            "size_bytes": 768,
-            "modified_at_utc": "2026-07-15T16:36:24Z",
-            "sha256": "ced646598f7b503da9fcea10fe252efc215afcef1a306a68a35b1caa6cc67161"
-          },
-          "jlq/thesis/experiments/cgo_extension/processed/multisource_fixed_budget.csv": {
-            "exists": true,
-            "size_bytes": 805,
-            "modified_at_utc": "2026-07-15T16:22:33Z",
-            "sha256": "05a06cabd527cc99041e1a533a14dba249e1ad4966423d12ed906aba33c5cc20"
-          },
-          "jlq/thesis/experiments/cgo_extension/processed/paired_bootstrap_comparisons.csv": {
-            "exists": true,
-            "size_bytes": 1126,
-            "modified_at_utc": "2026-07-15T16:51:19Z",
-            "sha256": "24029dac354deb28378251b0f321a2225a397c351e82397363a99ca4805d5242"
-          },
-          "jlq/thesis/experiments/cgo_extension/provenance/cgo_extension_manifest.json": {
-            "exists": true,
-            "size_bytes": 1381,
-            "modified_at_utc": "2026-07-15T16:51:19Z",
-            "sha256": "038ad457c833aba80c4361c1bbe88d9154a3312c5acc9b389a88d2fde4cfefc8"
-          },
-          "jlq/thesis/experiments/cgo_extension/raw/optuna_traces.csv": {
-            "exists": true,
-            "size_bytes": 586267,
-            "modified_at_utc": "2026-07-15T16:48:56Z",
-            "sha256": "19578ba29eda284156c226b2aa1e3b1aacd6bc9eefc5b35e0aa7c614a6a4c48a"
-          },
-          "jlq/thesis/experiments/cgo_extension/raw/true_online_traces.csv": {
-            "exists": true,
-            "size_bytes": 2466777,
-            "modified_at_utc": "2026-07-15T16:47:58Z",
-            "sha256": "cb15caa355ec6a9dd79c67f2a68fa1f631e1a86c8e0b4a440e3f6bc7b7606a2d"
-          },
-          "jlq/thesis/experiments/cgo_extension/reports/cgo_extension_results.md": {
-            "exists": true,
-            "size_bytes": 3309,
-            "modified_at_utc": "2026-07-15T16:51:19Z",
-            "sha256": "4b917ddc16f929cc0db8963a4728e0c701274c73ac66ad0e4e65aef5083a3ab0"
-          }
-        },
-        "last_successful_run_utc": "2026-07-15T17:01:04Z"
-      }
-    },
-    {
-      "id": "thesis.chapter3_multisource",
-      "title": "Chapter 3 BLIS and OpenBLAS Multi-source Expert Facts",
-      "chapter": "3",
-      "category": "thesis_evidence",
-      "status": "complete_method_evidence",
-      "paths": [
-        {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/chapter3_multisource"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/chapter3_multisource/chapter3_multisource_artifact_index.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/chapter3_multisource/data/multisource_facts.yaml",
-        "jlq/thesis/experiments/chapter3_multisource/data/conflicts.yaml",
-        "jlq/thesis/experiments/chapter3_multisource/processed/summary.json",
-        "jlq/thesis/experiments/chapter3_multisource/processed/openblas_validation_summary.json",
-        "jlq/thesis/experiments/chapter3_multisource/reports/multisource_results.md",
-        "jlq/thesis/experiments/chapter3_multisource/reports/openblas_runtime_validation.md",
-        "jlq/thesis/experiments/chapter3_multisource/provenance/manifest.json"
-      ],
-      "reproduce_command": "python3 jlq/thesis/experiments/chapter3_multisource/scripts/run_multisource.py --skip-openblas-build",
-      "claim_boundary": "Pinned BLIS/OpenBLAS source extraction and four-shape host OpenBLAS CBLAS validation. Facts remain backend-specific: hard compatibility contracts may transfer conditionally, while blocking values are soft implementation hints rather than universal performance laws.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/chapter3_multisource/scripts/run_multisource.py"
-      },
-      "paper_use": {
-        "tier": "primary_main_text",
-        "body_eligible": true,
-        "recommended_sections": [
-          "Chapter 3 multi-source knowledge model",
-          "Chapter 7 discussion"
-        ],
-        "decision": "Primary evidence that hard compatibility knowledge and soft performance hints are separated across BLIS and OpenBLAS. Host OpenBLAS runtime validation supports extraction fidelity; backend-specific conflicts must not be collapsed into universal constants.",
-        "usable_claims": [
-          "BLIS and OpenBLAS expose source-linked but backend-specific microkernel, packing, layout and blocking facts.",
-          "Cross-source conflicts motivate hard compatibility contracts plus calibratable soft performance priors.",
-          "The pinned OpenBLAS Haswell CBLAS probe passed all four shapes and 28 real trials."
-        ]
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
           {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/chapter3_multisource",
+            "role": "plot_data",
+            "path": "delivery/figures/data/retained.csv",
             "exists": true
           }
         ],
-        "file_count": 18,
-        "size_bytes": 121065,
-        "last_modified_utc": "2026-07-15T13:23:02Z",
-        "tree_fingerprint_sha256": "95bccb69ca732981ee95e5e5659dc496dcff9f7bfd766ce4cdfc95c815da62c6",
+        "file_count": 2,
+        "size_bytes": 133025,
+        "last_modified_utc": "2026-12-29T16:42:10Z",
+        "tree_fingerprint_sha256": "eef40a9ae540ec4a7d22083dd5638da7cea9762aa01e049e43aaa60e2b204eb3",
         "tracked_files": {
-          "jlq/thesis/experiments/chapter3_multisource/chapter3_multisource_artifact_index.md": {
+          "delivery/figures/data/字段与来源.md": {
             "exists": true,
-            "size_bytes": 691,
-            "modified_at_utc": "2026-07-15T12:15:19Z",
-            "sha256": "b5ca335b79907b1c05be674691a3de71c7c6047312a7a2e1de133de133a6345e"
+            "size_bytes": 3357,
+            "modified_at_utc": "2026-12-29T16:38:14Z",
+            "sha256": "e1743b39bd43cb57eceae6e6885148e31153be931f9e50732d090ab8d91619c9"
           },
-          "jlq/thesis/experiments/chapter3_multisource/data/conflicts.yaml": {
+          "nwputhesis/content/thesis/graduate/chapter5.tex": {
             "exists": true,
-            "size_bytes": 1208,
-            "modified_at_utc": "2026-07-15T12:15:26Z",
-            "sha256": "b6e1b537b026a9ceff4912ee1d04a3a4e2a3bfc568feedf67a3b70358aca328b"
+            "size_bytes": 128545,
+            "modified_at_utc": "2026-12-29T16:42:10Z",
+            "sha256": "c97cc66c2c8d240e72ef03229a28dc5012f1c9fa40416ee3fcf5859a24de71e7"
           },
-          "jlq/thesis/experiments/chapter3_multisource/data/multisource_facts.yaml": {
+          "nwputhesis/content/thesis/graduate/chapter6.tex": {
             "exists": true,
-            "size_bytes": 9938,
-            "modified_at_utc": "2026-07-15T12:15:26Z",
-            "sha256": "8d08d895242f0bf7d56dcb7a7fcfb356b4a85bc4adbfd68c59efb1ec92e8c599"
-          },
-          "jlq/thesis/experiments/chapter3_multisource/processed/openblas_validation_summary.json": {
-            "exists": true,
-            "size_bytes": 1636,
-            "modified_at_utc": "2026-07-15T12:21:13Z",
-            "sha256": "f3dc0a4cb8e75589447b8080a92b04d30910b35c987dc7285ee7809e093eba4c"
-          },
-          "jlq/thesis/experiments/chapter3_multisource/processed/summary.json": {
-            "exists": true,
-            "size_bytes": 640,
-            "modified_at_utc": "2026-07-15T12:15:26Z",
-            "sha256": "aa2e360ef79a46ad37d11e08abfcd4b7ad09a6da08efb72a747acc2a94aecd11"
-          },
-          "jlq/thesis/experiments/chapter3_multisource/provenance/manifest.json": {
-            "exists": true,
-            "size_bytes": 2508,
-            "modified_at_utc": "2026-07-15T12:15:26Z",
-            "sha256": "127243add344078fc7c84d7860605c020c8e56b9021a73233b69f910476764d3"
-          },
-          "jlq/thesis/experiments/chapter3_multisource/reports/multisource_results.md": {
-            "exists": true,
-            "size_bytes": 1295,
-            "modified_at_utc": "2026-07-15T12:15:26Z",
-            "sha256": "0d59dd281c4f951d26ffb7f9a95f969b80df7c87697c8f9d90aa2f76d3e891b3"
-          },
-          "jlq/thesis/experiments/chapter3_multisource/reports/openblas_runtime_validation.md": {
-            "exists": true,
-            "size_bytes": 556,
-            "modified_at_utc": "2026-07-15T12:21:13Z",
-            "sha256": "35c1c5939c62c36cecd6679e905d676adfdae9e45f35edd653bd3216208f7c2f"
-          }
-        },
-        "last_successful_run_utc": "2026-07-15T13:27:26Z"
-      }
-    },
-    {
-      "id": "thesis.chapter3_rules",
-      "title": "Chapter 3 GEMM Expert Knowledge and Preliminary MLIR Evidence",
-      "chapter": "3",
-      "category": "thesis_evidence",
-      "status": "complete_method_evidence",
-      "paths": [
-        {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/chapter3_rules"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/chapter3_rules/chapter3_artifact_index.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/chapter3_rules/processed/preliminary_summary.json",
-        "jlq/thesis/experiments/chapter3_rules/reports/chapter3_preliminary_results.md",
-        "jlq/thesis/experiments/chapter3_rules/verification/human_signoffs.json",
-        "jlq/thesis/experiments/chapter3_rules/verification/manual_verification.csv",
-        "jlq/thesis/experiments/chapter3_rules/verification/validation_report.json"
-      ],
-      "reproduce_command": "python3 jlq/thesis/experiments/chapter3_rules/scripts/run_chapter3.py",
-      "claim_boundary": "Automated artifacts, the preliminary MLIR AOT path, and all 16 source-backed thesis-author signoffs are complete. All correct Transform candidates were still observed fallback rather than BLIS replacement.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/chapter3_rules/scripts/run_chapter3.py"
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/chapter3_rules",
-            "exists": true
-          }
-        ],
-        "file_count": 801,
-        "size_bytes": 126992588,
-        "last_modified_utc": "2026-07-20T02:40:47Z",
-        "tree_fingerprint_sha256": "f2aff1428bacf931533fe0c899f860788bc5418a223099968932b306e4813a37",
-        "tracked_files": {
-          "jlq/thesis/experiments/chapter3_rules/chapter3_artifact_index.md": {
-            "exists": true,
-            "size_bytes": 1156,
-            "modified_at_utc": "2026-07-15T01:06:47Z",
-            "sha256": "526013ee18d74ce24f123d6a75638970db40aca6ba4a75855f2191f1f7a8c8dd"
-          },
-          "jlq/thesis/experiments/chapter3_rules/processed/preliminary_summary.json": {
-            "exists": true,
-            "size_bytes": 403,
-            "modified_at_utc": "2026-07-13T03:27:09Z",
-            "sha256": "b34f804b8f15b070aac34326b32ad22cbccfe743f5e110e7837d7578f9cfc1c8"
-          },
-          "jlq/thesis/experiments/chapter3_rules/reports/chapter3_preliminary_results.md": {
-            "exists": true,
-            "size_bytes": 1399,
-            "modified_at_utc": "2026-07-15T01:06:47Z",
-            "sha256": "75d4a09c2266ee01bb46c7d88ab0c17eae8f124e013149012a93442758a9865b"
-          },
-          "jlq/thesis/experiments/chapter3_rules/verification/human_signoffs.json": {
-            "exists": true,
-            "size_bytes": 1289,
-            "modified_at_utc": "2026-07-15T00:58:18Z",
-            "sha256": "310a7f602ad1e6b56b441e788442792f3cbb3a6aba09e6c4e8c7861364717edc"
-          },
-          "jlq/thesis/experiments/chapter3_rules/verification/manual_verification.csv": {
-            "exists": true,
-            "size_bytes": 3416,
-            "modified_at_utc": "2026-07-15T01:06:31Z",
-            "sha256": "25023b9fab3c82f260f94d1d50045de2e9a155c290e1be49e3e83a110301bda9"
-          },
-          "jlq/thesis/experiments/chapter3_rules/verification/validation_report.json": {
-            "exists": true,
-            "size_bytes": 485,
-            "modified_at_utc": "2026-07-16T03:26:22Z",
-            "sha256": "5032ad091ed0df9f6b49120d696e0f3fcdeede7a1f1c99fb5970a947f13e4aa1"
-          }
-        },
-        "last_successful_run_utc": "2026-07-15T01:06:58Z"
-      },
-      "paper_use": {
-        "tier": "primary_main_text",
-        "body_eligible": true,
-        "recommended_sections": [
-          "Chapter 3",
-          "Chapter 6 RQ1 preliminary support"
-        ],
-        "decision": "Primary evidence for Fact/Contract/Rule modeling and the eight-shape preliminary MLIR study. All 16 source-backed review cases have explicit thesis-author signoff.",
-        "usable_claims": [
-          "The extractor produced source-linked facts and contracts with explicit evidence and review state.",
-          "The eight-shape preliminary MLIR/AOT dataset quantifies legal-space reduction, fallback, correctness, and compile cost."
-        ]
-      }
-    },
-    {
-      "id": "thesis.chapter4_5_integrated",
-      "title": "Chapter 4 Candidate Space to Chapter 5 BLIS Evaluator Integration",
-      "chapter": "4-5 integration",
-      "category": "thesis_evidence",
-      "status": "complete_method_evidence",
-      "paths": [
-        {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/chapter4_5_integrated"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/chapter4_5_integrated/chapter4_5_artifact_index.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/chapter4_5_integrated/data/integration_config.json",
-        "jlq/thesis/experiments/chapter4_5_integrated/raw/path_matrix.csv",
-        "jlq/thesis/experiments/chapter4_5_integrated/raw/baco_callback_log.jsonl",
-        "jlq/thesis/experiments/chapter4_5_integrated/processed/baco_tuning_trace.csv",
-        "jlq/thesis/experiments/chapter4_5_integrated/processed/integrated_summary.json",
-        "jlq/thesis/experiments/chapter4_5_integrated/reports/integrated_results.md"
-      ],
-      "reproduce_command": "python3 jlq/thesis/experiments/chapter4_5_integrated/scripts/run_integrated_pipeline.py",
-      "claim_boundary": "A six-evaluation integration smoke test on one x86-64 AVX2/FMA host. It proves that Chapter 4 Expert+Shell candidates and unmodified BaCO callbacks drive the Chapter 5 real BLIS direct/adapt/fallback evaluator, but it is not the formal multi-space, multi-seed Chapter 6 comparison.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/chapter4_5_integrated/scripts/run_integrated_pipeline.py"
-      },
-      "paper_use": {
-        "tier": "primary_main_text",
-        "body_eligible": true,
-        "recommended_sections": [
-          "Chapter 5 end-to-end implementation",
-          "Chapter 6 RQ2/RQ4 smoke evidence"
-        ],
-        "decision": "Primary integration evidence that Chapter 4 candidates and BaCO callbacks now drive observed Chapter 5 direct/adapt/fallback execution. The six-point tuning data is not a formal convergence comparison.",
-        "usable_claims": [
-          "Checker-predicted direct, adapt, and fallback cases match observed runtime paths.",
-          "The integrated BaCO callback reaches real BLIS microkernel evaluations with candidate-level correctness and path evidence."
-        ]
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/chapter4_5_integrated",
-            "exists": true
-          }
-        ],
-        "file_count": 101,
-        "size_bytes": 7801924,
-        "last_modified_utc": "2026-07-14T08:51:51Z",
-        "tree_fingerprint_sha256": "34b9fe95fee0b10850f727e54e5fd33283dad5fe13b7b470a9876fb1e3ebffe6",
-        "tracked_files": {
-          "jlq/thesis/experiments/chapter4_5_integrated/chapter4_5_artifact_index.md": {
-            "exists": true,
-            "size_bytes": 826,
-            "modified_at_utc": "2026-07-14T08:51:51Z",
-            "sha256": "2da991469331bec96b0f047c3f8132e5c0650f3a9c2cd5cbccdf4e2ec3883538"
-          },
-          "jlq/thesis/experiments/chapter4_5_integrated/data/integration_config.json": {
-            "exists": true,
-            "size_bytes": 1236,
-            "modified_at_utc": "2026-07-14T08:43:57Z",
-            "sha256": "3b89d141c8c26ee04a277f57bd0240094c4a9ed03381364e4ec3d65d045556cf"
-          },
-          "jlq/thesis/experiments/chapter4_5_integrated/processed/baco_tuning_trace.csv": {
-            "exists": true,
-            "size_bytes": 1021,
-            "modified_at_utc": "2026-07-14T08:51:51Z",
-            "sha256": "361cbc53f6d28fa1500a7de199cfeaddfb12ff54b0c6fff6a0090e6921445184"
-          },
-          "jlq/thesis/experiments/chapter4_5_integrated/processed/integrated_summary.json": {
-            "exists": true,
-            "size_bytes": 7833,
-            "modified_at_utc": "2026-07-14T08:51:51Z",
-            "sha256": "cff1462430bf8dd173fad37c76bb1b137293a1825e9bf8eda860310018448ec5"
-          },
-          "jlq/thesis/experiments/chapter4_5_integrated/raw/baco_callback_log.jsonl": {
-            "exists": true,
-            "size_bytes": 2431,
-            "modified_at_utc": "2026-07-14T08:51:51Z",
-            "sha256": "77a2931c79cb584514e9d6d0d5f641835d00cee34db80c752ddcbd80aff8d855"
-          },
-          "jlq/thesis/experiments/chapter4_5_integrated/raw/path_matrix.csv": {
-            "exists": true,
-            "size_bytes": 2139,
-            "modified_at_utc": "2026-07-14T08:51:51Z",
-            "sha256": "87906c5a190f1543a0eec1b2ca334bc951503db995542a65145da8e104251964"
-          },
-          "jlq/thesis/experiments/chapter4_5_integrated/reports/integrated_results.md": {
-            "exists": true,
-            "size_bytes": 1353,
-            "modified_at_utc": "2026-07-14T08:51:51Z",
-            "sha256": "daac24b676636d770ee269eeb87278b74c7002fda207273f59d0da7af69b8492"
-          }
-        },
-        "last_successful_run_utc": "2026-07-14T08:51:51Z"
-      }
-    },
-    {
-      "id": "thesis.chapter4_space",
-      "title": "Chapter 4 Microkernel-aware Schedule-space Experiment Package",
-      "chapter": "4",
-      "category": "thesis_evidence",
-      "status": "complete_method_evidence",
-      "paths": [
-        {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/chapter4_space"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/chapter4_space/chapter4_artifact_index.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/chapter4_space/processed/baco_tuning_summary.json",
-        "jlq/thesis/experiments/chapter4_space/processed/space_summary.json",
-        "jlq/thesis/experiments/chapter4_space/processed/transform_paths_summary.json",
-        "jlq/thesis/experiments/chapter4_space/reports/figure_qa.json"
-      ],
-      "reproduce_command": "python3 jlq/thesis/experiments/chapter4_space/scripts/run_chapter4.py",
-      "claim_boundary": "The method and tuner loop are complete. Predicted direct/adapt paths remain observed fallback because no real BLIS packing or library-call adapter is present.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/chapter4_space/scripts/run_chapter4.py"
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/chapter4_space",
-            "exists": true
-          }
-        ],
-        "file_count": 216,
-        "size_bytes": 59329944,
-        "last_modified_utc": "2026-07-19T12:39:28Z",
-        "tree_fingerprint_sha256": "8cb6d6a45e155985aaa3928fc9f85d38678023f21f6fade7795b4bb397763937",
-        "tracked_files": {
-          "jlq/thesis/experiments/chapter4_space/chapter4_artifact_index.md": {
-            "exists": true,
-            "size_bytes": 2522,
-            "modified_at_utc": "2026-07-14T02:07:03Z",
-            "sha256": "4a49f89dc847f442087fc957552ddd2dfb5f5bd0f3ef39d86acac3b1143f532b"
-          },
-          "jlq/thesis/experiments/chapter4_space/processed/baco_tuning_summary.json": {
-            "exists": true,
-            "size_bytes": 759,
-            "modified_at_utc": "2026-07-14T02:05:34Z",
-            "sha256": "2fc22fcfb1834a6eacc820e3aabac5ad8740f0b33ac48a61ddab852304ec4c16"
-          },
-          "jlq/thesis/experiments/chapter4_space/processed/space_summary.json": {
-            "exists": true,
-            "size_bytes": 4028,
-            "modified_at_utc": "2026-07-14T02:07:23Z",
-            "sha256": "e1952012b142caa5625aa564f4417bdbca23dd69ee61a5f7708998a3ebb7925c"
-          },
-          "jlq/thesis/experiments/chapter4_space/processed/transform_paths_summary.json": {
-            "exists": true,
-            "size_bytes": 301,
-            "modified_at_utc": "2026-07-14T02:07:24Z",
-            "sha256": "2ead367e41a3502cc93edf7dc5677085361eff3ad343ae01311267a482294bb5"
-          },
-          "jlq/thesis/experiments/chapter4_space/reports/figure_qa.json": {
-            "exists": true,
-            "size_bytes": 1371,
-            "modified_at_utc": "2026-07-14T02:07:29Z",
-            "sha256": "c79930cbdf20878cd774ab7b8da27007dd1aafbeb6b3ab383d6b85f9bd3999ca"
+            "size_bytes": 21302,
+            "modified_at_utc": "2026-12-29T15:27:40Z",
+            "sha256": "db485884e4cb756c8805c8314a75935a4f8f97c7d5663ab7a4eadd4f6ba004cb"
           }
         },
         "last_successful_run_utc": null
+      }
+    },
+    {
+      "id": "thesis.shared_workspace",
+      "title": "有限工作区下多路矩阵乘法的联合调度",
+      "chapter": "5.4",
+      "category": "thesis_evidence",
+      "status": "complete_method_evidence",
+      "paths": [
+        {
+          "role": "evaluation",
+          "path": "nwputhesis/content/thesis/graduate/chapter5.tex"
+        },
+        {
+          "role": "plot_data",
+          "path": "delivery/figures/data/capacity.csv"
+        }
+      ],
+      "artifact_index": "delivery/figures/data/字段与来源.md",
+      "evidence_files": [
+        "nwputhesis/content/thesis/graduate/chapter5.tex",
+        "nwputhesis/content/thesis/graduate/chapter6.tex"
+      ],
+      "reproduce_command": null,
+      "automation": {
+        "auto_refresh": false,
+        "producer": null
       },
       "paper_use": {
         "tier": "primary_main_text",
         "body_eligible": true,
         "recommended_sections": [
-          "Chapter 4",
-          "Chapter 6 RQ2-RQ3 method evidence"
+          "5.4"
         ],
-        "decision": "Primary method evidence for B1-B4 space construction, Checker decisions, provenance, complexity, and BaCO interface. Its old path examples remain observed fallback.",
+        "decision": "归约长度 896、容量 480 条时，相对 GPAT 逐路准备，计入搬移的累计写入量由 1792 条降至 1024 条。",
         "usable_claims": [
-          "The implementation generates Generic, Contract-only, Expert-core, and Expert+Shell spaces with explicit provenance.",
-          "The six-task filtering funnel and generation-overhead measurements are reproducible.",
-          "Unmodified BaCO consumed the exported finite lookup in a bounded smoke run."
+          "归约长度 896、容量 480 条时，相对 GPAT 逐路准备，计入搬移的累计写入量由 1792 条降至 1024 条。"
         ]
+      },
+      "claim_boundary": "固定各路切点，连续请求不可拆分，单块线性工作区初始为空。区分写入量下界、受代码展开限制的实际写入量与运行时间。",
+      "observed": {
+        "refreshed_at_utc": "2026-12-31T07:17:44Z",
+        "all_paths_exist": true,
+        "path_status": [
+          {
+            "role": "evaluation",
+            "path": "nwputhesis/content/thesis/graduate/chapter5.tex",
+            "exists": true
+          },
+          {
+            "role": "plot_data",
+            "path": "delivery/figures/data/capacity.csv",
+            "exists": true
+          }
+        ],
+        "file_count": 2,
+        "size_bytes": 146488,
+        "last_modified_utc": "2026-12-29T16:42:10Z",
+        "tree_fingerprint_sha256": "b0873ca9d915c737463f3ece9839c7bd4fcf28fdda266f85868fedc4928395b7",
+        "tracked_files": {
+          "delivery/figures/data/字段与来源.md": {
+            "exists": true,
+            "size_bytes": 3357,
+            "modified_at_utc": "2026-12-29T16:38:14Z",
+            "sha256": "e1743b39bd43cb57eceae6e6885148e31153be931f9e50732d090ab8d91619c9"
+          },
+          "nwputhesis/content/thesis/graduate/chapter5.tex": {
+            "exists": true,
+            "size_bytes": 128545,
+            "modified_at_utc": "2026-12-29T16:42:10Z",
+            "sha256": "c97cc66c2c8d240e72ef03229a28dc5012f1c9fa40416ee3fcf5859a24de71e7"
+          },
+          "nwputhesis/content/thesis/graduate/chapter6.tex": {
+            "exists": true,
+            "size_bytes": 21302,
+            "modified_at_utc": "2026-12-29T15:27:40Z",
+            "sha256": "db485884e4cb756c8805c8314a75935a4f8f97c7d5663ab7a4eadd4f6ba004cb"
+          }
+        },
+        "last_successful_run_utc": null
       }
     },
     {
-      "id": "thesis.chapter5_blis_adapter",
-      "title": "Chapter 5 Real BLIS Packing and Microkernel Call Adapter",
-      "chapter": "5",
+      "id": "thesis.value_mapping_decode",
+      "title": "键值写入位置推导与长上下文解码",
+      "chapter": "5.5–5.7",
       "category": "thesis_evidence",
       "status": "complete_method_evidence",
       "paths": [
         {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/chapter5_blis_adapter"
+          "role": "evaluation",
+          "path": "nwputhesis/content/thesis/graduate/chapter5.tex"
+        },
+        {
+          "role": "plot_data",
+          "path": "delivery/figures/data/attention.csv"
+        },
+        {
+          "role": "plot_data",
+          "path": "delivery/figures/data/layer_roles.csv"
+        },
+        {
+          "role": "plot_data",
+          "path": "delivery/figures/data/ready_ms.csv"
+        },
+        {
+          "role": "plot_data",
+          "path": "delivery/figures/data/ready_ratios.csv"
+        },
+        {
+          "role": "plot_data",
+          "path": "delivery/figures/data/handoff.csv"
         }
       ],
-      "artifact_index": "jlq/thesis/experiments/chapter5_blis_adapter/chapter5_artifact_index.md",
+      "artifact_index": "delivery/figures/data/字段与来源.md",
       "evidence_files": [
-        "jlq/thesis/experiments/chapter5_blis_adapter/data/experiment_config.json",
-        "jlq/thesis/experiments/chapter5_blis_adapter/raw/path_results.csv",
-        "jlq/thesis/experiments/chapter5_blis_adapter/raw/dynamic_multishape_trials.csv",
-        "jlq/thesis/experiments/chapter5_blis_adapter/processed/chapter5_summary.json",
-        "jlq/thesis/experiments/chapter5_blis_adapter/processed/dynamic_multishape_summary.json",
-        "jlq/thesis/experiments/chapter5_blis_adapter/reports/chapter5_results.md",
-        "jlq/thesis/experiments/chapter5_blis_adapter/reports/dynamic_multishape_results.md",
-        "jlq/thesis/experiments/chapter5_blis_adapter/runtime/dynamic_matmul_bench.cpp",
-        "midend/include/Dialect/Microkernel/TransformOps.td",
-        "midend/lib/Dialect/Microkernel/TransformOps.cpp",
-        "midend/lib/Conversion/MatMulOptimization/MatMulBlisMicrokernel.cpp"
+        "nwputhesis/content/thesis/graduate/chapter5.tex",
+        "nwputhesis/content/thesis/graduate/chapter6.tex"
       ],
-      "reproduce_command": "python3 jlq/thesis/experiments/chapter5_blis_adapter/scripts/run_chapter5_full.py",
-      "claim_boundary": "Rank-2 row-major f32 static direct, M/N/K fringe adapt, and one-binary dynamic-shape execution now perform real BLIS-compatible packing and call bli_sgemm_haswell_asm_6x16. Multi-shape speedups use a scalar-loop dynamic fallback; arbitrary layouts, additional dtypes/contracts, optimized dynamic baselines, parallel execution, and cross-host statistics remain outside this evidence.",
+      "reproduce_command": null,
       "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/chapter5_blis_adapter/scripts/run_chapter5_full.py"
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/chapter5_blis_adapter",
-            "exists": true
-          }
-        ],
-        "file_count": 122,
-        "size_bytes": 9320388,
-        "last_modified_utc": "2026-07-14T10:41:26Z",
-        "tree_fingerprint_sha256": "39a207b0c3dc741f7c5a69c09d44c939535c5b4cd6f35b5b8ff776bc82814d42",
-        "tracked_files": {
-          "jlq/thesis/experiments/chapter5_blis_adapter/chapter5_artifact_index.md": {
-            "exists": true,
-            "size_bytes": 1406,
-            "modified_at_utc": "2026-07-14T08:00:26Z",
-            "sha256": "f0177a22544344c3b74a1d65c99cd1c533f957f744ec458c925de5bba782abbe"
-          },
-          "jlq/thesis/experiments/chapter5_blis_adapter/data/experiment_config.json": {
-            "exists": true,
-            "size_bytes": 1132,
-            "modified_at_utc": "2026-07-14T08:03:27Z",
-            "sha256": "3599a6bed2b65feac6490fde8849fbf2e280ca40452abff2e53cc80d85f479d1"
-          },
-          "jlq/thesis/experiments/chapter5_blis_adapter/processed/chapter5_summary.json": {
-            "exists": true,
-            "size_bytes": 2249,
-            "modified_at_utc": "2026-07-14T08:00:26Z",
-            "sha256": "5abc6360431ab230c4cf24ae851f9adc616e6255bc5b2f9eb019b3950f449c11"
-          },
-          "jlq/thesis/experiments/chapter5_blis_adapter/processed/dynamic_multishape_summary.json": {
-            "exists": true,
-            "size_bytes": 6101,
-            "modified_at_utc": "2026-07-14T08:02:14Z",
-            "sha256": "5740f18cb965a5d9ee01abe1dfca98013bb273935f891c3be2689de33a4b11f8"
-          },
-          "jlq/thesis/experiments/chapter5_blis_adapter/raw/dynamic_multishape_trials.csv": {
-            "exists": true,
-            "size_bytes": 9614,
-            "modified_at_utc": "2026-07-14T08:02:14Z",
-            "sha256": "9ee9e38c8626f007c145de28cd797ca18cecda4925cb0526e004bb6925cddc2a"
-          },
-          "jlq/thesis/experiments/chapter5_blis_adapter/raw/path_results.csv": {
-            "exists": true,
-            "size_bytes": 597,
-            "modified_at_utc": "2026-07-14T08:00:26Z",
-            "sha256": "41a282924e590561d692cce9e8827d143bf3e6996a1e764e4080b26edf89fdf6"
-          },
-          "jlq/thesis/experiments/chapter5_blis_adapter/reports/chapter5_results.md": {
-            "exists": true,
-            "size_bytes": 1347,
-            "modified_at_utc": "2026-07-14T08:00:26Z",
-            "sha256": "a968e196f2ca58d864c50c06650d8713790f1d8df8069b05a1ac45a3a25ed4a5"
-          },
-          "jlq/thesis/experiments/chapter5_blis_adapter/reports/dynamic_multishape_results.md": {
-            "exists": true,
-            "size_bytes": 1561,
-            "modified_at_utc": "2026-07-14T08:02:14Z",
-            "sha256": "7659447d3bf3efdef856ed4f11592d1533197d9e4dec72582529b165722aa9a8"
-          },
-          "jlq/thesis/experiments/chapter5_blis_adapter/runtime/dynamic_matmul_bench.cpp": {
-            "exists": true,
-            "size_bytes": 6517,
-            "modified_at_utc": "2026-07-14T07:53:37Z",
-            "sha256": "7cf9e5c652289c1581a4207a1107ed0adc10cb3655fafccf620f22c2448dcf93"
-          },
-          "midend/include/Dialect/Microkernel/TransformOps.td": {
-            "exists": true,
-            "size_bytes": 1315,
-            "modified_at_utc": "2026-07-14T07:49:49Z",
-            "sha256": "5a1681ffa571ffecfcc98e71711ceeb87455d218619753f509a8756bccc19d2a"
-          },
-          "midend/lib/Conversion/MatMulOptimization/MatMulBlisMicrokernel.cpp": {
-            "exists": true,
-            "size_bytes": 21170,
-            "modified_at_utc": "2026-07-15T15:48:47Z",
-            "sha256": "08d8befd1ccbc61d23efa89110bf499ff0f91ac8cf650bc68c444800ef0b3ce7"
-          },
-          "midend/lib/Dialect/Microkernel/TransformOps.cpp": {
-            "exists": true,
-            "size_bytes": 2437,
-            "modified_at_utc": "2026-07-14T07:49:57Z",
-            "sha256": "11c52dc37a3d1259226b40a06129a7ae9a490fc4632da06cf71af0956795f200"
-          }
-        },
-        "last_successful_run_utc": "2026-07-14T08:04:14Z"
+        "auto_refresh": false,
+        "producer": null
       },
       "paper_use": {
         "tier": "primary_main_text",
         "body_eligible": true,
         "recommended_sections": [
-          "Chapter 5",
-          "Chapter 6 implementation validation"
+          "5.5–5.7"
         ],
-        "decision": "Primary evidence for real packing, BLIS 6x16 invocation, fringe adaptation, and dynamic shape correctness. Performance remains preliminary because the dynamic baseline is scalar-loop.",
+        "decision": "三种受支持排列的推导与显式映射逐槽一致。各自历史就绪时，Qwen2.5-0.5B-Instruct 完整模型相对同宿主 vLLM CPU 向量化注意力的两批每步耗时分别降低 23.6% 和 22.0%。",
         "usable_claims": [
-          "The generated binary contains and executes the real BLIS Haswell f32 6x16 microkernel path.",
-          "Seven dynamic shapes validate direct/adapt execution, nonzero-C accumulation, and runtime fringe counts.",
-          "Reported speedups are only relative to the declared scalar-loop dynamic fallback."
-        ]
-      }
-    },
-    {
-      "id": "thesis.chapter6_application_validation",
-      "title": "Chapter 6 Qwen Trace and K230 MLIR Application Validation",
-      "chapter": "6",
-      "category": "thesis_evidence",
-      "status": "complete_method_evidence",
-      "paths": [
-        {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/chapter6_application_validation"
-        },
-        {
-          "role": "k230_deployment_archive",
-          "path": "jlq/thesis/experiments/chapter6_application_validation/build/packages/chapter6-k230-mlir-closure-validation.tar.gz"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/chapter6_application_validation/APPLICATION_VALIDATION_ARTIFACT_INDEX.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/chapter6_application_validation/processed/qwen_trace_summary.json",
-        "jlq/thesis/experiments/chapter6_application_validation/processed/qwen_trace_workloads.csv",
-        "jlq/thesis/experiments/chapter6_application_validation/provenance/k230_mlir_closure_manifest.json",
-        "jlq/thesis/experiments/chapter6_application_validation/provenance/k230_mlir_closure_deployment.json",
-        "jlq/thesis/experiments/chapter6_application_validation/processed/k230_mlir_closure_summary.json",
-        "jlq/thesis/experiments/chapter6_application_validation/processed/k230_mlir_closure_summary.csv",
-        "jlq/thesis/experiments/chapter6_application_validation/processed/k230_mlir_closure_aggregates.csv",
-        "jlq/thesis/experiments/chapter6_application_validation/reports/k230_mlir_closure_results.md",
-        "jlq/thesis/experiments/chapter6_application_validation/processed/trace_weighted_summary.json",
-        "jlq/thesis/experiments/chapter6_application_validation/processed/trace_weighted_policy_summary.csv",
-        "jlq/thesis/experiments/chapter6_application_validation/processed/guarded_prior_comparisons.csv",
-        "jlq/thesis/experiments/chapter6_application_validation/reports/trace_weighted_results.md",
-        "jlq/thesis/experiments/chapter6_application_validation/targets/i7_10750h/processed/summary.json",
-        "jlq/thesis/experiments/chapter6_application_validation/targets/i7_10750h/qualification/processed/summary.json",
-        "jlq/thesis/experiments/chapter6_application_validation/reports/application_validation_status.md"
-      ],
-      "reproduce_command": "python3 jlq/thesis/experiments/chapter6_application_validation/scripts/analyze_trace_weighted_results.py --i9-root jlq/thesis/experiments/chapter6_external_validation --k230-root jlq/thesis/experiments/chapter6_external_validation",
-      "claim_boundary": "The real Qwen trace, physical MLIR-to-RV64GCV wrapper closure, physical K230 pool and native i9-14900 exact-shape pool are complete. Trace weighting projects measured GEMM times over the frozen call trace and is not end-to-end model latency. The i7 WSL pool remains diagnostic-only; no hardware run remains pending inside the frozen thesis boundary.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/chapter6_application_validation/scripts/analyze_trace_weighted_results.py"
-      },
-      "paper_use": {
-        "tier": "supporting_main_text",
-        "body_eligible": true,
-        "recommended_sections": [
-          "Chapter 6 application trace and deployment closure",
-          "Chapter 7 limitations and external-validity boundary"
-        ],
-        "decision": "Supporting evidence for model-code workload relevance, physical-K230 MLIR-to-RV64GCV library-adapter closure, and trace-weighted projection over completed K230 and i9-14900 exact-shape pools. The local WSL timing pool remains excluded, and all weighted values are measured-GEMM projections rather than end-to-end model latency.",
-        "usable_claims": [
-          "Executing the Hugging Face Qwen2ForCausalLM control flow with stateless shape-preserving modules records 338 raw Linear calls, 336 core projection calls and 192 canonical fused projection calls across two frozen scenarios.",
-          "The eight frozen Qwen workload rows cover 100 percent of the 24-block core projection calls and FLOPs represented by the canonical trace; lm_head is explicitly excluded.",
-          "All 24 per-workload tile-parameter audits are accounted for: 20 are active and four decode tile_m dimensions are conditionally eliminated by static legality.",
-          "Three predeclared direct/fringe cases lower from linalg and Transform parameters to LLVM IR, link the existing OpenBLAS packing/sgemm_kernel adapter into a static RV64GCV ELF, and pass both the host ABI smoke and a 45-row physical K230 correctness/path run without modifying the frozen Chapter 4 generator or adding a compiler pass.",
-          "On the physical K230, the C-adapter/MLIR-adapter geometric time ratio is 0.9887 with a cluster-bootstrap 95 percent interval of [0.9765, 1.0009], satisfying the preregistered wrapper-parity criterion.",
-          "The eight exact Qwen shapes complete their physical K230 candidate pools; the best generated adapter reaches 0.6653 geometric relative performance versus complete OpenBLAS on those shapes.",
-          "For both frozen trace scenarios, a library guard restores projected GEMM latency to the complete-OpenBLAS baseline, but no generated candidate beats the library and the one-time tuning cost therefore has no positive break-even point.",
-          "The 2088-process i7 confirmation and 120-process WSL qualification are retained as negative measurement-quality evidence; neither supports a local performance or search-benefit claim.",
-          "The trace-weighted analysis consumes both the completed native i9-14900 and physical K230 exact-shape pools; no hardware run remains pending within the frozen thesis boundary."
+          "三种受支持排列的推导与显式映射逐槽一致。各自历史就绪时，Qwen2.5-0.5B-Instruct 完整模型相对同宿主 vLLM CPU 向量化注意力的两批每步耗时分别降低 23.6% 和 22.0%。"
         ]
       },
+      "claim_boundary": "i7-10750H 单线程 FP32，从 24,576 个历史位置起连续解码两步。第 13 层回放与完整模型分开。普通历史计入转换后，原地 oneMKL 两步总耗时更短。",
       "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
+        "refreshed_at_utc": "2026-12-31T07:17:44Z",
         "all_paths_exist": true,
         "path_status": [
           {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/chapter6_application_validation",
+            "role": "evaluation",
+            "path": "nwputhesis/content/thesis/graduate/chapter5.tex",
             "exists": true
           },
           {
-            "role": "k230_deployment_archive",
-            "path": "jlq/thesis/experiments/chapter6_application_validation/build/packages/chapter6-k230-mlir-closure-validation.tar.gz",
+            "role": "plot_data",
+            "path": "delivery/figures/data/attention.csv",
+            "exists": true
+          },
+          {
+            "role": "plot_data",
+            "path": "delivery/figures/data/layer_roles.csv",
+            "exists": true
+          },
+          {
+            "role": "plot_data",
+            "path": "delivery/figures/data/ready_ms.csv",
+            "exists": true
+          },
+          {
+            "role": "plot_data",
+            "path": "delivery/figures/data/ready_ratios.csv",
+            "exists": true
+          },
+          {
+            "role": "plot_data",
+            "path": "delivery/figures/data/handoff.csv",
             "exists": true
           }
         ],
-        "file_count": 3927,
-        "size_bytes": 124029597,
-        "last_modified_utc": "2026-07-23T08:20:15Z",
-        "tree_fingerprint_sha256": "7b3e8aff144080d57c80324e6cdebf08100c693c37cfe98309764441d59d6980",
+        "file_count": 6,
+        "size_bytes": 131005,
+        "last_modified_utc": "2026-12-29T16:42:10Z",
+        "tree_fingerprint_sha256": "2a2980108369206f4ff97850baafa086cfb2ae549327c9dd81dba0f665a29d7b",
         "tracked_files": {
-          "jlq/thesis/experiments/chapter6_application_validation/APPLICATION_VALIDATION_ARTIFACT_INDEX.md": {
+          "delivery/figures/data/字段与来源.md": {
             "exists": true,
-            "size_bytes": 2500,
-            "modified_at_utc": "2026-07-23T08:20:15Z",
-            "sha256": "d918e650bf0422ec1d4415812c7794980138c1b898b00e9be56ef8cd26b092ad"
+            "size_bytes": 3357,
+            "modified_at_utc": "2026-12-29T16:38:14Z",
+            "sha256": "e1743b39bd43cb57eceae6e6885148e31153be931f9e50732d090ab8d91619c9"
           },
-          "jlq/thesis/experiments/chapter6_application_validation/processed/guarded_prior_comparisons.csv": {
+          "nwputhesis/content/thesis/graduate/chapter5.tex": {
             "exists": true,
-            "size_bytes": 1759,
-            "modified_at_utc": "2026-07-23T08:20:15Z",
-            "sha256": "8292af264239d7e40b5e1e4a87e0ea5e1c111d37aee770c8e3088402e702a946"
+            "size_bytes": 128545,
+            "modified_at_utc": "2026-12-29T16:42:10Z",
+            "sha256": "c97cc66c2c8d240e72ef03229a28dc5012f1c9fa40416ee3fcf5859a24de71e7"
           },
-          "jlq/thesis/experiments/chapter6_application_validation/processed/k230_mlir_closure_aggregates.csv": {
+          "nwputhesis/content/thesis/graduate/chapter6.tex": {
             "exists": true,
-            "size_bytes": 1993,
-            "modified_at_utc": "2026-07-22T03:21:47Z",
-            "sha256": "3dbb0545c1fe7a46373e54b551c837af042e53b41ad066bd31cc6f8160cd6071"
-          },
-          "jlq/thesis/experiments/chapter6_application_validation/processed/k230_mlir_closure_summary.csv": {
-            "exists": true,
-            "size_bytes": 749,
-            "modified_at_utc": "2026-07-22T03:21:47Z",
-            "sha256": "8082edcc056d208c3825b3e1602c3fa421c1d0ddc953783c95c3774e8ad73737"
-          },
-          "jlq/thesis/experiments/chapter6_application_validation/processed/k230_mlir_closure_summary.json": {
-            "exists": true,
-            "size_bytes": 908,
-            "modified_at_utc": "2026-07-22T03:21:47Z",
-            "sha256": "3aae50a1408b7e0c0c70a82bbb931c9cfbee08fa66eecbffc1f1e43b0c80ca73"
-          },
-          "jlq/thesis/experiments/chapter6_application_validation/processed/qwen_trace_summary.json": {
-            "exists": true,
-            "size_bytes": 1114,
-            "modified_at_utc": "2026-07-22T01:18:44Z",
-            "sha256": "85babe669ae5fbde400f788aed327165d50d1ec2cb96f9498d32fa8a91076a6d"
-          },
-          "jlq/thesis/experiments/chapter6_application_validation/processed/qwen_trace_workloads.csv": {
-            "exists": true,
-            "size_bytes": 708,
-            "modified_at_utc": "2026-07-22T01:18:44Z",
-            "sha256": "b2d1eabc85e9d868d83bf018fe8e1fb26773cea7cbd613467a2de5d21a7a8074"
-          },
-          "jlq/thesis/experiments/chapter6_application_validation/processed/trace_weighted_policy_summary.csv": {
-            "exists": true,
-            "size_bytes": 5852,
-            "modified_at_utc": "2026-07-23T08:20:15Z",
-            "sha256": "d70b7da8d2393f7df0cef9f5eea83198adc7740d43a89aaf53f2041475970b7f"
-          },
-          "jlq/thesis/experiments/chapter6_application_validation/processed/trace_weighted_summary.json": {
-            "exists": true,
-            "size_bytes": 466,
-            "modified_at_utc": "2026-07-23T08:20:15Z",
-            "sha256": "031f72d7371bea2baf898e85d1833618c86ec07f36edd9951b16588b4aaeeb83"
-          },
-          "jlq/thesis/experiments/chapter6_application_validation/provenance/k230_mlir_closure_deployment.json": {
-            "exists": true,
-            "size_bytes": 1833,
-            "modified_at_utc": "2026-07-22T03:25:23Z",
-            "sha256": "1cacf4e0839cfc12828d97d86523e79627312eb4c650cefca96e643ac092b750"
-          },
-          "jlq/thesis/experiments/chapter6_application_validation/provenance/k230_mlir_closure_manifest.json": {
-            "exists": true,
-            "size_bytes": 20650,
-            "modified_at_utc": "2026-07-22T03:25:23Z",
-            "sha256": "6a2072b640a454e368bab1f1f2e78c57ede07f127b1b6467462222f8e8520ba1"
-          },
-          "jlq/thesis/experiments/chapter6_application_validation/reports/application_validation_status.md": {
-            "exists": true,
-            "size_bytes": 2176,
-            "modified_at_utc": "2026-07-23T08:20:15Z",
-            "sha256": "6ea20f84e19b40dcf9b6d72e4305057c7ea1a63da22f621d62887085fe60fc24"
-          },
-          "jlq/thesis/experiments/chapter6_application_validation/reports/k230_mlir_closure_results.md": {
-            "exists": true,
-            "size_bytes": 793,
-            "modified_at_utc": "2026-07-22T03:24:50Z",
-            "sha256": "8c8ff601c130c52af58f6e75a3b923b587438919fc16f9138a21a5566f9aa877"
-          },
-          "jlq/thesis/experiments/chapter6_application_validation/reports/trace_weighted_results.md": {
-            "exists": true,
-            "size_bytes": 5355,
-            "modified_at_utc": "2026-07-23T08:20:15Z",
-            "sha256": "afd10a1d12465f373baf29c6fe818f02b2b358fe9630d06101f0cdb3c4f77c1c"
-          },
-          "jlq/thesis/experiments/chapter6_application_validation/targets/i7_10750h/processed/summary.json": {
-            "exists": true,
-            "size_bytes": 1477,
-            "modified_at_utc": "2026-07-19T17:34:38Z",
-            "sha256": "f0add725af4cf5832edd0ad50375c0fa5eec70bdc8b090826d343c250bccd7e2"
-          },
-          "jlq/thesis/experiments/chapter6_application_validation/targets/i7_10750h/qualification/processed/summary.json": {
-            "exists": true,
-            "size_bytes": 618,
-            "modified_at_utc": "2026-07-22T01:08:36Z",
-            "sha256": "9e57aa351cae610850972adce34270e1d541a87a14b5104b55ec6a32c90e2a0c"
+            "size_bytes": 21302,
+            "modified_at_utc": "2026-12-29T15:27:40Z",
+            "sha256": "db485884e4cb756c8805c8314a75935a4f8f97c7d5663ab7a4eadd4f6ba004cb"
           }
         },
-        "last_successful_run_utc": "2026-07-22T01:19:03Z"
-      }
-    },
-    {
-      "id": "thesis.chapter6_contract_space_validation",
-      "title": "Chapter 6 Contract and Schedule-space Validation",
-      "chapter": "6",
-      "category": "thesis_evidence",
-      "status": "complete_method_evidence",
-      "paths": [
-        {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/chapter6_contract_space_validation"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/chapter6_contract_space_validation/README.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/chapter6_contract_space_validation/processed/summary.json",
-        "jlq/thesis/experiments/chapter6_contract_space_validation/processed/e1_mutation_results.csv",
-        "jlq/thesis/experiments/chapter6_contract_space_validation/processed/e2_space_classification.csv",
-        "jlq/thesis/experiments/chapter6_contract_space_validation/processed/e3_reuse_audit.csv",
-        "jlq/thesis/experiments/chapter6_contract_space_validation/processed/e4_break_even_summary.csv",
-        "jlq/thesis/experiments/chapter6_contract_space_validation/reports/contract_space_validation_results.md",
-        "jlq/thesis/experiments/chapter6_contract_space_validation/provenance/manifest.json"
-      ],
-      "reproduce_command": "python3 jlq/thesis/experiments/chapter6_contract_space_validation/scripts/run_all.py",
-      "claim_boundary": "Static and replay-based validation over three frozen Contract packages. It supports mutation safety, callable-density and bounded reuse/economic claims; it does not turn manifest replay into fresh compilation, prove universal zero-core-change onboarding, or claim that generated schedules outperform complete BLIS/OpenBLAS.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/chapter6_contract_space_validation/scripts/run_all.py"
-      },
-      "paper_use": {
-        "tier": "primary_main_text",
-        "body_eligible": true,
-        "recommended_sections": [
-          "Chapter 4 compatibility checker and schedule-space construction",
-          "Chapter 6 extensibility and economic analysis",
-          "Chapter 7 conclusions and limitations"
-        ],
-        "decision": "Primary audit evidence for Contract mutation safety, canonicalized intrinsic schedule-space statistics, a frozen normalized-pool BaCO replay, quantified schema reuse boundaries and horizon-aware search economics. Report the final normalized replay together with its pre-normalization ablation, partial cross-library generator reuse and complete-library no-break-even results.",
-        "usable_claims": [
-          "Across three independently frozen package manifests, all 24 dangerous single-field mutations were rejected or safely downgraded, with zero false accepts and zero false rejects over 30 gold cases.",
-          "Across 36 workloads and 2600 raw candidates per workload, canonicalizing inactive vectorize on direct/adapt microkernel paths reduced the mean Contract-only set from 208.7 to 104.4 unique schedules, with callable density 1.000 and zero residual normalized-IR duplication in C.",
-          "Under the frozen normalized-pool protocol, 40 offline BaCO runs (8 workloads, 5 seeds, budget 25) produced final D90 0.1875, median time-to-90%-pool-best 8.0 and a 0.925 reached fraction without compilation or hardware remeasurement; the pre-normalization D90 0.1964 and time 11.5 are retained only as ablation results.",
-          "The frozen replay worsened D90 by 0.0089 while improving time-to-90% by 3.5 callbacks; both directions are reported regardless of outcome. Of 224 selected schedules, 166 have paired existing canonical-IR evidence and 58 rely only on the audited inactive-parameter rule because no compiled vectorize=false counterpart exists.",
-          "The three package schemas have 31 intersection and 34 union leaf paths (IoU 0.912), but the OpenBLAS RVV package currently uses a package-local generation path; universal zero-core-change onboarding is not established.",
-          "A finite positive break-even exists only for an explicitly post-hoc i7 upper-bound scenario: point and LCB95 break-even are 165865 and 741587 synthetic deployment cycles; the frozen i9 and K230 exact traces have negative savings denominators against complete BLIS/OpenBLAS."
-        ]
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/chapter6_contract_space_validation",
-            "exists": true
-          }
-        ],
-        "file_count": 271,
-        "size_bytes": 7969269,
-        "last_modified_utc": "2026-07-24T03:46:04Z",
-        "tree_fingerprint_sha256": "856761b8b5e65f826138af265f858d2a4b26deaffb18260cb21a5c3a6c8d93a0",
-        "tracked_files": {
-          "jlq/thesis/experiments/chapter6_contract_space_validation/README.md": {
-            "exists": true,
-            "size_bytes": 4855,
-            "modified_at_utc": "2026-07-24T03:41:23Z",
-            "sha256": "4ccf83872c9225bc0fd38afd70861ef4d5110d4213d91a4d698a5a1254b46ee1"
-          },
-          "jlq/thesis/experiments/chapter6_contract_space_validation/processed/e1_mutation_results.csv": {
-            "exists": true,
-            "size_bytes": 6271,
-            "modified_at_utc": "2026-07-24T03:45:56Z",
-            "sha256": "57cd27ac24bf75d67ad4c5123156d6be7cb910ac9d75f896b286119dc2de8a3c"
-          },
-          "jlq/thesis/experiments/chapter6_contract_space_validation/processed/e2_space_classification.csv": {
-            "exists": true,
-            "size_bytes": 20893,
-            "modified_at_utc": "2026-07-24T03:46:03Z",
-            "sha256": "079c96bdad43ac429d29245c55f2db2e13a687edddca21f4e1331f3a24c4a9c7"
-          },
-          "jlq/thesis/experiments/chapter6_contract_space_validation/processed/e3_reuse_audit.csv": {
-            "exists": true,
-            "size_bytes": 986,
-            "modified_at_utc": "2026-07-24T03:46:04Z",
-            "sha256": "48f21724a329970a49e919df0f63a1f9e9757a421b6be97b304c6d00b72bc5b0"
-          },
-          "jlq/thesis/experiments/chapter6_contract_space_validation/processed/e4_break_even_summary.csv": {
-            "exists": true,
-            "size_bytes": 1862,
-            "modified_at_utc": "2026-07-24T03:46:04Z",
-            "sha256": "302d48c8f87bf650473c1a71f0ad219d315ccfe908ef5b96cba7b940652bd378"
-          },
-          "jlq/thesis/experiments/chapter6_contract_space_validation/processed/summary.json": {
-            "exists": true,
-            "size_bytes": 15494,
-            "modified_at_utc": "2026-07-24T03:46:04Z",
-            "sha256": "6e0ccacbd8df5a8d2171fdcb3c2947295331761bd05718cafcc3cf130794af2e"
-          },
-          "jlq/thesis/experiments/chapter6_contract_space_validation/provenance/manifest.json": {
-            "exists": true,
-            "size_bytes": 3675,
-            "modified_at_utc": "2026-07-24T03:46:04Z",
-            "sha256": "38ae47dd9b3f6590a2ce7a41aa350cfe789691a13d32c5aefcccc76cf73426d4"
-          },
-          "jlq/thesis/experiments/chapter6_contract_space_validation/reports/contract_space_validation_results.md": {
-            "exists": true,
-            "size_bytes": 4845,
-            "modified_at_utc": "2026-07-24T03:46:04Z",
-            "sha256": "6b4ec6ac0c1e5f486548025ec5e0097c53f1dbd4f862e6bb679bec59a1f80a84"
-          }
-        },
-        "last_successful_run_utc": "2026-07-24T06:03:58Z"
-      }
-    },
-    {
-      "id": "thesis.chapter6_evaluation",
-      "title": "Chapter 6 Formal Kernel-aware GEMM Evaluation",
-      "chapter": "6",
-      "category": "thesis_evidence",
-      "status": "complete_method_evidence",
-      "paths": [
-        {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/chapter6_evaluation"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/chapter6_evaluation/chapter6_artifact_index.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/chapter6_evaluation/data/workloads.json",
-        "jlq/thesis/experiments/chapter6_evaluation/data/experiment_config.json",
-        "jlq/thesis/experiments/chapter6_evaluation/processed/chapter6_summary.json",
-        "jlq/thesis/experiments/chapter6_evaluation/processed/baseline_summary.json",
-        "jlq/thesis/experiments/chapter6_evaluation/processed/measurement_aggregates.csv",
-        "jlq/thesis/experiments/chapter6_evaluation/processed/tuning_traces.csv",
-        "jlq/thesis/experiments/chapter6_evaluation/processed/fixed_budget_summary.csv",
-        "jlq/thesis/experiments/chapter6_evaluation/processed/holdout_zero_shot.csv",
-        "jlq/thesis/experiments/chapter6_evaluation/processed/overhead_profile.csv",
-        "jlq/thesis/experiments/chapter6_evaluation/reports/chapter6_results.md",
-        "jlq/thesis/experiments/chapter6_evaluation/reports/figure_qa.json",
-        "jlq/thesis/experiments/chapter6_evaluation/reports/figure_visual_review.md",
-        "jlq/thesis/experiments/chapter6_evaluation/provenance/manifest.json"
-      ],
-      "reproduce_command": "python3 jlq/thesis/experiments/chapter6_evaluation/scripts/run_chapter6.py",
-      "claim_boundary": "Formal B1-B4 equal-budget, five-seed evaluation over 36 predeclared row-major f32 shapes on one single-thread x86-64 AVX2/FMA host, with optimized dynamic MLIR and complete BLIS references, ablations, shape holdout, and overhead. BaCO uses offline replay over real measured candidates. Confidence intervals do not represent cross-host variation; additional dtype/architecture performance remains outside this completed run. Chapter 3 author signoff is complete and separately recorded.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/chapter6_evaluation/scripts/run_chapter6.py"
-      },
-      "paper_use": {
-        "tier": "primary_main_text",
-        "body_eligible": true,
-        "recommended_sections": [
-          "Chapter 6 formal evaluation",
-          "Chapter 7 conclusions and limitations"
-        ],
-        "decision": "Primary formal evidence for RQ1-RQ6 within the single-host row-major f32 boundary. Use its B1-B4 comparison, complete-BLIS reference, ablations, holdout, overhead, and confidence intervals; do not extend the result to additional dtypes or hosts.",
-        "usable_claims": [
-          "Thirty-six predeclared shapes and eight core tuning shapes provide the formal space-quality and baseline matrix.",
-          "B1-B4 use equal 25-candidate budgets, five seeds, one real measurement corpus, and pinned BaCO 3.0; finite domains, seeds, and objective values are unchanged, while runtime compatibility interventions are disclosed separately.",
-          "The evaluation includes a genuinely vectorized dynamic MLIR reference, complete BLIS bli_sgemm, component ablations, shell sensitivity, zero-shot holdout, and system overhead."
-        ]
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/chapter6_evaluation",
-            "exists": true
-          }
-        ],
-        "file_count": 14923,
-        "size_bytes": 863042068,
-        "last_modified_utc": "2026-07-15T12:00:53Z",
-        "tree_fingerprint_sha256": "10038479a0fdb6a7a97854b3a1f131b2d33b5eaa894ed352b52ea7adc2ea153a",
-        "tracked_files": {
-          "jlq/thesis/experiments/chapter6_evaluation/chapter6_artifact_index.md": {
-            "exists": true,
-            "size_bytes": 2219,
-            "modified_at_utc": "2026-07-15T00:59:19Z",
-            "sha256": "0dbb34f13d21374e1e593ec7b1929a78ee89b75bcf27c089cae1e8013d25eab3"
-          },
-          "jlq/thesis/experiments/chapter6_evaluation/data/experiment_config.json": {
-            "exists": true,
-            "size_bytes": 1713,
-            "modified_at_utc": "2026-07-14T11:02:32Z",
-            "sha256": "ccef88e9da2000dde9f92bbf8a8b7b6702557c30eef171801b8e1776867d2bc8"
-          },
-          "jlq/thesis/experiments/chapter6_evaluation/data/workloads.json": {
-            "exists": true,
-            "size_bytes": 4273,
-            "modified_at_utc": "2026-07-14T10:38:02Z",
-            "sha256": "931cacad99c21dd11ae6098a0931ccf0e8f3606b3a700f7ea3d6b12469605588"
-          },
-          "jlq/thesis/experiments/chapter6_evaluation/processed/baseline_summary.json": {
-            "exists": true,
-            "size_bytes": 234,
-            "modified_at_utc": "2026-07-15T01:00:43Z",
-            "sha256": "5dba3692aac292b8b5a1eb0d60a194b3c476dededd7965c84aeab79647b70a56"
-          },
-          "jlq/thesis/experiments/chapter6_evaluation/processed/chapter6_summary.json": {
-            "exists": true,
-            "size_bytes": 10941,
-            "modified_at_utc": "2026-07-15T01:00:44Z",
-            "sha256": "2f80deb08d4ddb056c6a5b2b76235df2f5fe762df74eee92e588ba39ba89554d"
-          },
-          "jlq/thesis/experiments/chapter6_evaluation/processed/fixed_budget_summary.csv": {
-            "exists": true,
-            "size_bytes": 1874,
-            "modified_at_utc": "2026-07-15T01:00:44Z",
-            "sha256": "dc5ea5a9e391d4d07b8ce74098661f5d966bab4caca9888d6064dc820600a60c"
-          },
-          "jlq/thesis/experiments/chapter6_evaluation/processed/holdout_zero_shot.csv": {
-            "exists": true,
-            "size_bytes": 5109,
-            "modified_at_utc": "2026-07-15T01:00:44Z",
-            "sha256": "581d04f37350fc76caf5e0d637e35c30545ea635fc0a1ea666900dfc8b383a3d"
-          },
-          "jlq/thesis/experiments/chapter6_evaluation/processed/measurement_aggregates.csv": {
-            "exists": true,
-            "size_bytes": 259248,
-            "modified_at_utc": "2026-07-14T11:19:53Z",
-            "sha256": "387fd56fb9d1962c4112ebe391dc3cbb8f631a26f4a8ed4772caf1bcdd80994e"
-          },
-          "jlq/thesis/experiments/chapter6_evaluation/processed/overhead_profile.csv": {
-            "exists": true,
-            "size_bytes": 568,
-            "modified_at_utc": "2026-07-15T01:00:44Z",
-            "sha256": "ddf528dbd5be76a1d28917c0a77ae0dee8831ac21ba386661b3b20de76c1bade"
-          },
-          "jlq/thesis/experiments/chapter6_evaluation/processed/tuning_traces.csv": {
-            "exists": true,
-            "size_bytes": 2430344,
-            "modified_at_utc": "2026-07-14T12:35:17Z",
-            "sha256": "21e274f9e0532c77f2205135b551959059e82a4d0a651bd9a0c925088d332a5f"
-          },
-          "jlq/thesis/experiments/chapter6_evaluation/provenance/manifest.json": {
-            "exists": true,
-            "size_bytes": 6800,
-            "modified_at_utc": "2026-07-15T01:02:04Z",
-            "sha256": "06e8a6aedc32ee889314516b6fc3c7281730459ff94b390fab72e6a1a2aaccb7"
-          },
-          "jlq/thesis/experiments/chapter6_evaluation/reports/chapter6_results.md": {
-            "exists": true,
-            "size_bytes": 4152,
-            "modified_at_utc": "2026-07-15T01:00:49Z",
-            "sha256": "04c6a3b3fa456a673020ef6739aa95179ff2db16d2dc6a9c03616f9d213f8adf"
-          },
-          "jlq/thesis/experiments/chapter6_evaluation/reports/figure_qa.json": {
-            "exists": true,
-            "size_bytes": 3234,
-            "modified_at_utc": "2026-07-15T01:01:34Z",
-            "sha256": "11cabbfabaff8ab8682cb45203d4e0b3990d971739112ae76640aefe2377a2f8"
-          },
-          "jlq/thesis/experiments/chapter6_evaluation/reports/figure_visual_review.md": {
-            "exists": true,
-            "size_bytes": 983,
-            "modified_at_utc": "2026-07-15T01:01:58Z",
-            "sha256": "5e736b9a19c6afeb578a5b2f422112acbc5e59e3b04cfa90392ffcc2d7ea7edf"
-          }
-        },
-        "last_successful_run_utc": "2026-07-15T01:06:58Z"
-      }
-    },
-    {
-      "id": "thesis.chapter6_external_validation",
-      "title": "Chapter 6 i9 and K230 Frozen External Validation Packages",
-      "chapter": "6",
-      "category": "thesis_evidence",
-      "status": "complete_method_evidence",
-      "paths": [
-        {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/chapter6_external_validation"
-        },
-        {
-          "role": "i9_deployment_archive",
-          "path": "jlq/thesis/experiments/chapter6_external_validation/build/packages/chapter6-i9-14900-external-validation.tar.gz"
-        },
-        {
-          "role": "k230_deployment_archive",
-          "path": "jlq/thesis/experiments/chapter6_external_validation/build/packages/chapter6-k230-openblas-external-validation.tar.gz"
-        },
-        {
-          "role": "k230_result_summary",
-          "path": "jlq/thesis/experiments/chapter6_external_validation/processed/k230_external_summary.json"
-        },
-        {
-          "role": "i9_result_summary",
-          "path": "jlq/thesis/experiments/chapter6_external_validation/processed/i9_external_summary.json"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/chapter6_external_validation/EXTERNAL_VALIDATION_ARTIFACT_INDEX.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/chapter6_external_validation/data/experiment_config.json",
-        "jlq/thesis/experiments/chapter6_external_validation/data/transformer_workloads.json",
-        "jlq/thesis/experiments/chapter6_external_validation/processed/k230_candidate_matrix.csv",
-        "jlq/thesis/experiments/chapter6_external_validation/processed/k230_external_summary.json",
-        "jlq/thesis/experiments/chapter6_external_validation/processed/k230_external_summary.csv",
-        "jlq/thesis/experiments/chapter6_external_validation/processed/k230_external_aggregates.csv",
-        "jlq/thesis/experiments/chapter6_external_validation/reports/k230_external_results.md",
-        "jlq/thesis/experiments/chapter6_external_validation/provenance/generator_freeze.json",
-        "jlq/thesis/experiments/chapter6_external_validation/provenance/k230_external_manifest.json",
-        "jlq/thesis/experiments/chapter6_external_validation/provenance/k230_deployment_manifest.json",
-        "jlq/thesis/experiments/chapter6_external_validation/provenance/i9_deployment_manifest.json",
-        "jlq/thesis/experiments/chapter6_external_validation/build/packages/chapter6-i9-14900-external-validation.tar.gz",
-        "jlq/thesis/experiments/chapter6_external_validation/build/packages/chapter6-k230-openblas-external-validation.tar.gz",
-        "jlq/thesis/experiments/chapter6_external_validation/processed/i9_external_summary.json",
-        "jlq/thesis/experiments/chapter6_external_validation/processed/i9_external_summary.csv",
-        "jlq/thesis/experiments/chapter6_external_validation/processed/i9_external_aggregates.csv",
-        "jlq/thesis/experiments/chapter6_external_validation/processed/i9_sparse_summary.json",
-        "jlq/thesis/experiments/chapter6_external_validation/reports/i9_external_results.md",
-        "jlq/thesis/experiments/chapter6_external_validation/provenance/i9_external_import_manifest.json",
-        "jlq/thesis/experiments/chapter6_external_validation/returned/i9/chapter6-i9-result-20260722T085806Z.tar.gz"
-      ],
-      "reproduce_command": "python3 jlq/thesis/experiments/chapter6_external_validation/scripts/import_i9_external_results.py jlq/thesis/experiments/chapter6_external_validation/returned/i9/chapter6-i9-result-20260722T085806Z.tar.gz && python3 jlq/thesis/experiments/chapter6_external_validation/scripts/import_k230_external_results.py jlq/thesis/experiments/chapter6_external_validation/board_results",
-      "claim_boundary": "The native i9 and physical K230 ten-workload pools are complete. The i9 run passes 870 correctness rows and reaches 0.5448 geometric relative performance versus complete BLIS with 95% CI [0.4833,0.6104]; the K230 run passes 429 rows and reaches 0.6730 versus complete OpenBLAS with 95% CI [0.6193,0.7253]. Both generated pools win 0/10 workloads. This supports cross-host legality, independent-backend extensibility and negative complete-library performance boundaries, not end-to-end model latency or universal x86/RISC-V generalization.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/chapter6_external_validation/scripts/import_k230_external_results.py"
-      },
-      "paper_use": {
-        "tier": "supporting_main_text",
-        "body_eligible": true,
-        "recommended_sections": [
-          "Chapter 6 independent-backend extensibility and target-library boundary",
-          "Appendix reproducibility and external validation protocol"
-        ],
-        "decision": "The physical K230 and native i9-14900 exact-shape pools are complete. Use them as claim-eligible supporting evidence for independent OpenBLAS/RV64GCV backend integration, cross-host Contract legality, and negative complete-library performance boundaries; do not claim generated schedules outperform the complete libraries.",
-        "usable_claims": [
-          "The i9 and K230 measurement protocols and immutable deployment archives were frozen before external execution.",
-          "The OpenBLAS RV64GCV extension preserves the frozen core generator hash and adds a Contract, candidate data, explicit packing/call adapter, and deployment code.",
-          "The static K230 ELF contains the real cblas_sgemm and sgemm_kernel symbols, and 429 of 429 physical-board rows pass strict candidate-coverage, path and correctness checks over ten workloads.",
-          "The per-workload pool oracle selects eight direct and two adapt schedules, demonstrating automatic legal scheduling and fringe handling without changing the frozen core generator.",
-          "The best generated adapter reaches 0.6730 geometric relative performance versus complete OpenBLAS with a workload-bootstrap 95 percent interval of [0.6193, 0.7253] and wins zero of ten workloads; this is a measured negative performance boundary rather than a library-speedup claim.",
-          "Across 143 timing groups, median trial CV is 0.158 percent; the maximum CV among selected best adapters is 0.300 percent and maximum numerical projection error is 5.99e-6.",
-          "The native i9-14900 import passes archive integrity, executable and manifest verification, candidate completeness, path agreement and correctness checks for 870 rows over ten workloads.",
-          "On the i9-14900, the best generated Contract pool reaches 0.5448 geometric relative performance versus complete BLIS with workload-bootstrap 95 percent interval [0.4833, 0.6104] and wins zero of ten workloads.",
-          "The i9 sparse Data-only versus Expert+Data ablation finds zero significant benefits and two significant harms, so the incremental BLIS-derived soft performance-feature claim remains stopped."
-        ]
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/chapter6_external_validation",
-            "exists": true
-          },
-          {
-            "role": "i9_deployment_archive",
-            "path": "jlq/thesis/experiments/chapter6_external_validation/build/packages/chapter6-i9-14900-external-validation.tar.gz",
-            "exists": true
-          },
-          {
-            "role": "k230_deployment_archive",
-            "path": "jlq/thesis/experiments/chapter6_external_validation/build/packages/chapter6-k230-openblas-external-validation.tar.gz",
-            "exists": true
-          },
-          {
-            "role": "k230_result_summary",
-            "path": "jlq/thesis/experiments/chapter6_external_validation/processed/k230_external_summary.json",
-            "exists": true
-          },
-          {
-            "role": "i9_result_summary",
-            "path": "jlq/thesis/experiments/chapter6_external_validation/processed/i9_external_summary.json",
-            "exists": true
-          }
-        ],
-        "file_count": 1953,
-        "size_bytes": 204560531,
-        "last_modified_utc": "2026-07-22T09:28:18Z",
-        "tree_fingerprint_sha256": "da751632dc88b5e53051a5ca075851054bc6211ec7ed4b1a611428345c13a497",
-        "tracked_files": {
-          "jlq/thesis/experiments/chapter6_external_validation/EXTERNAL_VALIDATION_ARTIFACT_INDEX.md": {
-            "exists": true,
-            "size_bytes": 2711,
-            "modified_at_utc": "2026-07-22T05:53:33Z",
-            "sha256": "0378a1823c6c142b728171842b43e0fa17625240ed8bcbfdfe997405f489a5d1"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/build/packages/chapter6-i9-14900-external-validation.tar.gz": {
-            "exists": true,
-            "size_bytes": 28970,
-            "modified_at_utc": "2026-07-19T13:41:51Z",
-            "sha256": "a89b6e4c8c0e9c1bc44e9b02a48a83d59b2a72558a52fc109e7b369ffbc8f132"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/build/packages/chapter6-k230-openblas-external-validation.tar.gz": {
-            "exists": true,
-            "size_bytes": 123957,
-            "modified_at_utc": "2026-07-22T03:37:28Z",
-            "sha256": "7a6fd7a754bbe07c7f513d998e8fe853e459166f1f4992ef32b41cc320301848"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/data/experiment_config.json": {
-            "exists": true,
-            "size_bytes": 3316,
-            "modified_at_utc": "2026-07-19T12:41:04Z",
-            "sha256": "068dbd126eb1636ee1fe46b48111e08c07b1bfba8f9c009b2534c954eebb9f70"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/data/transformer_workloads.json": {
-            "exists": true,
-            "size_bytes": 2129,
-            "modified_at_utc": "2026-07-19T12:41:04Z",
-            "sha256": "71130b1a574896914563df6f21f5c4225f844258e9869661a8ddcabc75640314"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/processed/i9_external_aggregates.csv": {
-            "exists": true,
-            "size_bytes": 64509,
-            "modified_at_utc": "2026-07-22T09:00:02Z",
-            "sha256": "e3f15480185831210884cd18ab96d170d2a27a3d670ea7b12ae25a7ef69f38e7"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/processed/i9_external_summary.csv": {
-            "exists": true,
-            "size_bytes": 1728,
-            "modified_at_utc": "2026-07-22T09:27:05Z",
-            "sha256": "35ed860ba9c4082001db8704a357048b73123735630d7e22dd8ef660e1df8dab"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/processed/i9_external_summary.json": {
-            "exists": true,
-            "size_bytes": 3013,
-            "modified_at_utc": "2026-07-22T09:27:05Z",
-            "sha256": "e517ab372e54e193d62d528b58beca4fef460e0078702b7ec22af2ba343bca36"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/processed/i9_sparse_summary.json": {
-            "exists": true,
-            "size_bytes": 17745,
-            "modified_at_utc": "2026-07-22T08:58:08Z",
-            "sha256": "bfe1aab76324afb1373154df9d4dd9bcecaa733545d83611f80dd1c93cd26656"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/processed/k230_candidate_matrix.csv": {
-            "exists": true,
-            "size_bytes": 23890,
-            "modified_at_utc": "2026-07-22T03:37:27Z",
-            "sha256": "515f9516b048c9dacd44a485b286fff5696eb18a5922fdf984e4ba6d51751a3d"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/processed/k230_external_aggregates.csv": {
-            "exists": true,
-            "size_bytes": 32868,
-            "modified_at_utc": "2026-07-22T05:51:59Z",
-            "sha256": "1cde0cb6032d97829ba64138b489b3d83a4c48f56ee24906650472ea58e6eea4"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/processed/k230_external_summary.csv": {
-            "exists": true,
-            "size_bytes": 2435,
-            "modified_at_utc": "2026-07-22T05:51:59Z",
-            "sha256": "6b1400ec7e57e8d3c3b8c077c9bddf68e899597ff7445df0ed4879a9a0bb5e83"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/processed/k230_external_summary.json": {
-            "exists": true,
-            "size_bytes": 1122,
-            "modified_at_utc": "2026-07-22T05:51:59Z",
-            "sha256": "d692b5ffcb91f3237ef1efbf0d29f831f538363ed81241d42bbfe6ea88d64951"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/provenance/generator_freeze.json": {
-            "exists": true,
-            "size_bytes": 627,
-            "modified_at_utc": "2026-07-19T13:09:14Z",
-            "sha256": "8dc35d6f9c12092c8d8a3d7bae07a2230c2dd6f9989217d938728ad3a01e6d0b"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/provenance/i9_deployment_manifest.json": {
-            "exists": true,
-            "size_bytes": 3304,
-            "modified_at_utc": "2026-07-19T13:41:51Z",
-            "sha256": "3a6d577a6a934012c77252d375aaa5778bf4a51a323ab302983c24f102af54a6"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/provenance/i9_external_import_manifest.json": {
-            "exists": true,
-            "size_bytes": 532,
-            "modified_at_utc": "2026-07-22T09:27:05Z",
-            "sha256": "b4cdbc5034943ceb1f2fbea15251162bf621c985cf7609342c50f22df46edfe4"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/provenance/k230_deployment_manifest.json": {
-            "exists": true,
-            "size_bytes": 1081,
-            "modified_at_utc": "2026-07-22T03:37:28Z",
-            "sha256": "4aee52221e5092b622442ad7780d6bd70cfc684860abf304810449b4976c4390"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/provenance/k230_external_manifest.json": {
-            "exists": true,
-            "size_bytes": 5188,
-            "modified_at_utc": "2026-07-22T03:37:28Z",
-            "sha256": "360511066792a6ae71807d915135ae076b1ae7d16f11ab2fba92a48cac33dd2d"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/reports/i9_external_results.md": {
-            "exists": true,
-            "size_bytes": 2171,
-            "modified_at_utc": "2026-07-22T09:27:05Z",
-            "sha256": "d3a8a19d373b0f93484b649e837ec2f6d62a62b8b1630c309dfe8a1ca593c700"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/reports/k230_external_results.md": {
-            "exists": true,
-            "size_bytes": 1518,
-            "modified_at_utc": "2026-07-22T05:51:59Z",
-            "sha256": "9d2bd0d932bef40f231821dc659d41953b9e5b006f3c985fe942520cca3d5cde"
-          },
-          "jlq/thesis/experiments/chapter6_external_validation/returned/i9/chapter6-i9-result-20260722T085806Z.tar.gz": {
-            "exists": true,
-            "size_bytes": 41474383,
-            "modified_at_utc": "2026-07-22T01:00:06Z",
-            "sha256": "4d3dc241b12e26bb7da20ee18b07613f8cf38ab449b219194196044d1f21b8c5"
-          }
-        },
-        "last_successful_run_utc": "2026-07-19T14:08:01Z"
-      }
-    },
-    {
-      "id": "thesis.chapter6_online_prior",
-      "title": "Chapter 6 Online-calibrated Soft Prior Evaluation",
-      "chapter": "6",
-      "category": "thesis_evidence",
-      "status": "complete_method_evidence",
-      "paths": [
-        {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/chapter6_online_prior"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/chapter6_online_prior/chapter6_online_prior_artifact_index.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/chapter6_online_prior/data/online_prior_config.json",
-        "jlq/thesis/experiments/chapter6_online_prior/processed/extended_measurement_summary.json",
-        "jlq/thesis/experiments/chapter6_online_prior/processed/online_prior_summary.json",
-        "jlq/thesis/experiments/chapter6_online_prior/processed/fixed_budget_summary.csv",
-        "jlq/thesis/experiments/chapter6_online_prior/processed/rank_correlations.csv",
-        "jlq/thesis/experiments/chapter6_online_prior/raw/online_prior_traces.csv",
-        "jlq/thesis/experiments/chapter6_online_prior/reports/online_prior_results.md",
-        "jlq/thesis/experiments/chapter6_online_prior/provenance/manifest.json"
-      ],
-      "reproduce_command": "python3 jlq/thesis/experiments/chapter6_online_prior/scripts/run_online_prior.py --skip-measure",
-      "claim_boundary": "A same-host f32 study over a 1008-case real measurement corpus. It evaluates static, offline-calibrated, online-calibrated and misleading priors under fixed replay budgets; it does not yet establish cross-host or cross-architecture transfer.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/chapter6_online_prior/scripts/run_online_prior.py"
-      },
-      "paper_use": {
-        "tier": "primary_main_text",
-        "body_eligible": true,
-        "recommended_sections": [
-          "Chapter 6 online calibration",
-          "Chapter 7 conclusions and limitations"
-        ],
-        "decision": "Primary evidence for separating static source knowledge from target-calibrated soft priors. The same-host holdout shows strong offline calibration and no additional early-budget gain from online updating once the offline model is already trained; the misleading-prior control demonstrates recovery rather than guaranteed dominance.",
-        "usable_claims": [
-          "A 1008-case real measurement corpus supports design, validation and held-out online-prior comparisons without synthetic objective values.",
-          "Static BLIS ranking is weakly correlated with target performance, while calibrated ranking is substantially stronger on all splits.",
-          "Online feedback can recover from a deliberately misleading prior, but does not automatically outperform a well-trained offline prior on the same host."
-        ]
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/chapter6_online_prior",
-            "exists": true
-          }
-        ],
-        "file_count": 19,
-        "size_bytes": 2864868,
-        "last_modified_utc": "2026-07-15T13:23:02Z",
-        "tree_fingerprint_sha256": "63d1513b2e467ef5e499cbb193df1334e082676be939daf183401f15de258197",
-        "tracked_files": {
-          "jlq/thesis/experiments/chapter6_online_prior/chapter6_online_prior_artifact_index.md": {
-            "exists": true,
-            "size_bytes": 767,
-            "modified_at_utc": "2026-07-15T12:36:36Z",
-            "sha256": "88e8140fdf0a4a2de1c90cf1f06809e75be270ec9e234f994fbd64f6d2634ea9"
-          },
-          "jlq/thesis/experiments/chapter6_online_prior/data/online_prior_config.json": {
-            "exists": true,
-            "size_bytes": 1432,
-            "modified_at_utc": "2026-07-15T11:57:08Z",
-            "sha256": "5b7aa439d763070f1e1286dfda4596ecdca2b72dbe1fc8ae6e9b51cdb61ab58c"
-          },
-          "jlq/thesis/experiments/chapter6_online_prior/processed/extended_measurement_summary.json": {
-            "exists": true,
-            "size_bytes": 297,
-            "modified_at_utc": "2026-07-15T12:00:54Z",
-            "sha256": "9b4e50d0040a4269601d232d05c0b95202bbd6b14564c85c137c40e42a89e59c"
-          },
-          "jlq/thesis/experiments/chapter6_online_prior/processed/fixed_budget_summary.csv": {
-            "exists": true,
-            "size_bytes": 4539,
-            "modified_at_utc": "2026-07-15T12:44:56Z",
-            "sha256": "f818699c33f8b9953153d50d955f3147974044c24c33c6f11ace364fd47ffff1"
-          },
-          "jlq/thesis/experiments/chapter6_online_prior/processed/online_prior_summary.json": {
-            "exists": true,
-            "size_bytes": 925,
-            "modified_at_utc": "2026-07-15T12:44:56Z",
-            "sha256": "2ae86ce02c2050a9035d34b065f07af2175d7b78251f5675af7fddb649ecc50b"
-          },
-          "jlq/thesis/experiments/chapter6_online_prior/processed/rank_correlations.csv": {
-            "exists": true,
-            "size_bytes": 2586,
-            "modified_at_utc": "2026-07-15T12:44:55Z",
-            "sha256": "c845f0b269c685495309a995d007de4b2506c7f4514e4b5475b36e2081369def"
-          },
-          "jlq/thesis/experiments/chapter6_online_prior/provenance/manifest.json": {
-            "exists": true,
-            "size_bytes": 1231,
-            "modified_at_utc": "2026-07-15T12:44:56Z",
-            "sha256": "acd09895ccdc0168983862dfee9afd732f16cfa90b19f0f82e7839870b625c4d"
-          },
-          "jlq/thesis/experiments/chapter6_online_prior/raw/online_prior_traces.csv": {
-            "exists": true,
-            "size_bytes": 1861953,
-            "modified_at_utc": "2026-07-15T12:44:55Z",
-            "sha256": "3d4d9a98f1ccc3947363ba6b97aef08e7e5b163950962e130466d6fe46671e0f"
-          },
-          "jlq/thesis/experiments/chapter6_online_prior/reports/online_prior_results.md": {
-            "exists": true,
-            "size_bytes": 2151,
-            "modified_at_utc": "2026-07-15T12:44:56Z",
-            "sha256": "695608d0eccb0d22b125e6d48fbef5fde55550a59fb7144b2b2878a7c79bdd25"
-          }
-        },
-        "last_successful_run_utc": "2026-07-15T13:27:26Z"
-      }
-    },
-    {
-      "id": "thesis.chapter6_same_pool_prior",
-      "title": "Chapter 6 Strict Same-pool Calibrated-prior Evaluation",
-      "chapter": "6",
-      "category": "thesis_evidence",
-      "status": "complete_method_evidence",
-      "paths": [
-        {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/chapter6_same_pool_prior"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/chapter6_same_pool_prior/README.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/chapter6_same_pool_prior/data/experiment_config.json",
-        "jlq/thesis/experiments/chapter6_same_pool_prior/processed/acceptance_summary.json",
-        "jlq/thesis/experiments/chapter6_same_pool_prior/processed/parameter_liveness.csv",
-        "jlq/thesis/experiments/chapter6_same_pool_prior/processed/same_pool_audit.csv",
-        "jlq/thesis/experiments/chapter6_same_pool_prior/processed/fixed_budget_results.csv",
-        "jlq/thesis/experiments/chapter6_same_pool_prior/processed/paired_comparisons.csv",
-        "jlq/thesis/experiments/chapter6_same_pool_prior/raw/holdout_traces.csv",
-        "jlq/thesis/experiments/chapter6_same_pool_prior/reports/acceptance_report.md",
-        "jlq/thesis/experiments/chapter6_same_pool_prior/provenance/manifest.json"
-      ],
-      "reproduce_command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 jlq/thesis/experiments/chapter6_same_pool_prior/scripts/run_experiment.py",
-      "claim_boundary": "A formal single-thread replay over complete i7-10750H and i9-14900 f64 Contract corpora. It establishes strict same-pool controls, liveness, unique-budget and leakage safeguards, and shared-oracle invariance. Calibrated-prior gains are significant on i7 but inconclusive on i9, so the planned two-environment replication gate fails. It makes no K230 or non-x86 prior-transfer claim.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/chapter6_same_pool_prior/scripts/run_experiment.py"
-      },
-      "paper_use": {
-        "tier": "primary_main_text",
-        "body_eligible": true,
-        "recommended_sections": [
-          "Chapter 6 strict same-pool low-budget evaluation",
-          "Chapter 7 conclusions and limitations"
-        ],
-        "decision": "Primary same-pool evidence that repairs the B2/B3/B4 comparison with a canonical common pool, active-parameter audit, unique-measurement budgets, holdout-safe calibration, and a shared oracle. The i7 result supports local calibrated-prior gains at budgets 5 and 10, while the completed i9 replication is inconclusive; the preregistered two-environment acceptance gate therefore fails.",
-        "usable_claims": [
-          "The canonical pool contains 23-26 unique active schedules per workload after removing the inactive vectorize alias; tile_m, tile_n, and tile_k pass measured liveness checks.",
-          "B2, B3, and B4 replay the same complete candidate pool with no-replacement budgets, zero duplicate objective callbacks, no holdout target reads, and an invariant common-pool oracle.",
-          "On the i7-10750H holdout, calibrated B4 improves over no-prior B2 by 1.058x at budget 5 and 1.035x at budget 10, with workload-cluster bootstrap intervals wholly above one.",
-          "The static B3 prior is inconclusive against B2 at both checkpoints, separating source-derived ranking from target-calibrated performance knowledge.",
-          "On the i9-14900 holdout, calibrated B4 versus no-prior B2 is 0.992x at budget 5 and 0.999x at budget 10, with both confidence intervals crossing one; the requested two-environment significance condition is not satisfied."
-        ]
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/chapter6_same_pool_prior",
-            "exists": true
-          }
-        ],
-        "file_count": 3155,
-        "size_bytes": 22546280,
-        "last_modified_utc": "2026-07-23T08:29:36Z",
-        "tree_fingerprint_sha256": "b369b0a2bd4cbe66d21e4f86bb7b26f6bbe6b7e4009d9c06003029b68f0116a9",
-        "tracked_files": {
-          "jlq/thesis/experiments/chapter6_same_pool_prior/README.md": {
-            "exists": true,
-            "size_bytes": 2231,
-            "modified_at_utc": "2026-07-18T16:58:28Z",
-            "sha256": "2e79c1e4d8d430913c22109ccb44515ea11d8ed110cf45fbcb87ab7499661305"
-          },
-          "jlq/thesis/experiments/chapter6_same_pool_prior/data/experiment_config.json": {
-            "exists": true,
-            "size_bytes": 3261,
-            "modified_at_utc": "2026-07-18T16:58:28Z",
-            "sha256": "78ce0461e6959e3f6faf57aa981a1696c03c13a0770055df6d4297de91e94231"
-          },
-          "jlq/thesis/experiments/chapter6_same_pool_prior/processed/acceptance_summary.json": {
-            "exists": true,
-            "size_bytes": 1257,
-            "modified_at_utc": "2026-07-22T09:32:00Z",
-            "sha256": "ff425de8b1336a1b726974d312956ca7fd4a6af781dab94b77cda4bb53860db3"
-          },
-          "jlq/thesis/experiments/chapter6_same_pool_prior/processed/fixed_budget_results.csv": {
-            "exists": true,
-            "size_bytes": 1238,
-            "modified_at_utc": "2026-07-22T09:32:00Z",
-            "sha256": "ba7105db8872b980628e2a95eecc9749495dcc35da2fc2fecb9c23eb7ea430ca"
-          },
-          "jlq/thesis/experiments/chapter6_same_pool_prior/processed/paired_comparisons.csv": {
-            "exists": true,
-            "size_bytes": 1705,
-            "modified_at_utc": "2026-07-22T09:32:00Z",
-            "sha256": "275c9bd2349f01aba46b956f7709db4f3d8d965484a32716e969521c0d63e10f"
-          },
-          "jlq/thesis/experiments/chapter6_same_pool_prior/processed/parameter_liveness.csv": {
-            "exists": true,
-            "size_bytes": 363,
-            "modified_at_utc": "2026-07-22T09:29:39Z",
-            "sha256": "e4059a385d1d2a99475e0193a8e52d8c8a6a8b03f9a43eec465f8a3ab1aea9ba"
-          },
-          "jlq/thesis/experiments/chapter6_same_pool_prior/processed/same_pool_audit.csv": {
-            "exists": true,
-            "size_bytes": 9624,
-            "modified_at_utc": "2026-07-22T09:32:00Z",
-            "sha256": "6dcff0d648d4103f57f2bb7e8fa0bc0a3bbdb10ff8da0516ae4983c853929197"
-          },
-          "jlq/thesis/experiments/chapter6_same_pool_prior/provenance/manifest.json": {
-            "exists": true,
-            "size_bytes": 3862,
-            "modified_at_utc": "2026-07-22T09:32:00Z",
-            "sha256": "6f9a9089a60f4b5986d1d553df192d7469ced46701aa79a74b3587b1763c8db0"
-          },
-          "jlq/thesis/experiments/chapter6_same_pool_prior/raw/holdout_traces.csv": {
-            "exists": true,
-            "size_bytes": 1002641,
-            "modified_at_utc": "2026-07-22T09:32:00Z",
-            "sha256": "3ebc2e239503b716a8fb2506319a462dcb61427022d8ccd96deb3929c50d5ffc"
-          },
-          "jlq/thesis/experiments/chapter6_same_pool_prior/reports/acceptance_report.md": {
-            "exists": true,
-            "size_bytes": 3198,
-            "modified_at_utc": "2026-07-22T09:32:00Z",
-            "sha256": "8a3d828588e71d94df0e559584ec0df76f66659e32538030d80ecae97480221c"
-          }
-        },
-        "last_successful_run_utc": "2026-07-18T17:31:42Z"
-      }
-    },
-    {
-      "id": "thesis.chapter6_termination_validation",
-      "title": "Chapter 6 Prior and Extensibility Termination Validation",
-      "chapter": "6",
-      "category": "thesis_evidence",
-      "status": "complete_method_evidence",
-      "paths": [
-        {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/chapter6_termination_validation"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/chapter6_termination_validation/README.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/chapter6_termination_validation/data/experiment_config.json",
-        "jlq/thesis/experiments/chapter6_termination_validation/processed/acceptance_summary.json",
-        "jlq/thesis/experiments/chapter6_termination_validation/processed/paired_comparisons.csv",
-        "jlq/thesis/experiments/chapter6_termination_validation/processed/time_to_95_summary.csv",
-        "jlq/thesis/experiments/chapter6_termination_validation/processed/calibration_costs.csv",
-        "jlq/thesis/experiments/chapter6_termination_validation/processed/second_microkernel_audit.json",
-        "jlq/thesis/experiments/chapter6_termination_validation/raw/termination_traces.csv",
-        "jlq/thesis/experiments/chapter6_termination_validation/reports/termination_validation_report.md",
-        "jlq/thesis/experiments/chapter6_termination_validation/provenance/manifest.json"
-      ],
-      "reproduce_command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 jlq/thesis/experiments/chapter6_termination_validation/scripts/run_termination_validation.py",
-      "claim_boundary": "A single-host i7-10750H f64 same-pool termination study. It establishes target-data low-budget gains, rejects demonstrated incremental value for the current BLIS-derived soft performance features, measures non-amortization over 12 holdouts, and validates a second BLIS Haswell microkernel Contract with the unchanged core generator. It does not establish an independent backend or broad practical calibration benefit.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/chapter6_termination_validation/scripts/run_termination_validation.py"
-      },
-      "paper_use": {
-        "tier": "primary_main_text",
-        "body_eligible": true,
-        "recommended_sections": [
-          "Chapter 6 termination validation and calibration economics",
-          "Chapter 7 conclusions and limitations"
-        ],
-        "decision": "Primary same-pool termination evidence separating target-data calibration from BLIS-derived soft performance features. Use the significant Data-only gain over no-prior, the absence of a significant Expert+Data increment, the measured non-amortization boundary, and the second f64 Contract extension. Do not call the f64 kernel an independent backend.",
-        "usable_claims": [
-          "Under identical pools, seeds and unique budgets, Data-only improves over no-prior BaCO by 1.049x at budget 5 and 1.035x at budget 10, with workload-cluster confidence intervals above one.",
-          "Expert+Data does not significantly improve over Data-only: the budget-5 interval crosses one and the budget-10 result is effectively identical.",
-          "The calibrated methods reduce mean time-to-95%-oracle from 7.90 to 3.08 candidate evaluations, but the 591-row calibration cost does not amortize within the 12 frozen holdout workloads.",
-          "The unchanged core space generator selects the f64 6x8 Contract for all 36 workloads, creates direct/adapt schedules, and passes fresh direct/fringe runtime checks plus full-pool search without duplicate objectives.",
-          "The extension result establishes a second BLIS Haswell microkernel Contract, not an independent library, ISA, or backend."
-        ]
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/chapter6_termination_validation",
-            "exists": true
-          }
-        ],
-        "file_count": 926,
-        "size_bytes": 18491295,
-        "last_modified_utc": "2026-07-19T11:06:31Z",
-        "tree_fingerprint_sha256": "c994d62c5770e86e446a86249042a10e1a1684bd8b5e0f6195afed54cb124346",
-        "tracked_files": {
-          "jlq/thesis/experiments/chapter6_termination_validation/README.md": {
-            "exists": true,
-            "size_bytes": 969,
-            "modified_at_utc": "2026-07-19T10:06:06Z",
-            "sha256": "31406ab09f51692824f83ee948061a9d5a88e62a97384450ab46e859f96962f0"
-          },
-          "jlq/thesis/experiments/chapter6_termination_validation/data/experiment_config.json": {
-            "exists": true,
-            "size_bytes": 2950,
-            "modified_at_utc": "2026-07-19T10:06:06Z",
-            "sha256": "d8b94dfc02238364a98a159e0f394444eb4b78bb5b7a34acde869b5fb0390aca"
-          },
-          "jlq/thesis/experiments/chapter6_termination_validation/processed/acceptance_summary.json": {
-            "exists": true,
-            "size_bytes": 1102,
-            "modified_at_utc": "2026-07-19T11:06:31Z",
-            "sha256": "d98897a270eb8a8041663ceab63b13f89e7e556b03227db1c24211ae540615a6"
-          },
-          "jlq/thesis/experiments/chapter6_termination_validation/processed/calibration_costs.csv": {
-            "exists": true,
-            "size_bytes": 1206,
-            "modified_at_utc": "2026-07-19T11:06:31Z",
-            "sha256": "9be23e20af62045eb411553431973e44597a6f3dbece70f64ac147171fe99c88"
-          },
-          "jlq/thesis/experiments/chapter6_termination_validation/processed/paired_comparisons.csv": {
-            "exists": true,
-            "size_bytes": 780,
-            "modified_at_utc": "2026-07-19T11:06:31Z",
-            "sha256": "7d6f3a03ed8e8834bfda860602e20925dca7b3da6e913b41cf6bd9da507c1601"
-          },
-          "jlq/thesis/experiments/chapter6_termination_validation/processed/second_microkernel_audit.json": {
-            "exists": true,
-            "size_bytes": 2170,
-            "modified_at_utc": "2026-07-19T11:06:31Z",
-            "sha256": "9552c93e8b2ac4cc2c8c8352418da03c8458d6ca43e352a617903a8861fc80d5"
-          },
-          "jlq/thesis/experiments/chapter6_termination_validation/processed/time_to_95_summary.csv": {
-            "exists": true,
-            "size_bytes": 472,
-            "modified_at_utc": "2026-07-19T11:06:31Z",
-            "sha256": "844767d59885e3de15602f598de4d3267ca51ed86680b905843d835410361590"
-          },
-          "jlq/thesis/experiments/chapter6_termination_validation/provenance/manifest.json": {
-            "exists": true,
-            "size_bytes": 2983,
-            "modified_at_utc": "2026-07-19T11:06:31Z",
-            "sha256": "60bc6644771fd77b806b12b74907262d234981e2419c186235e39e9c7261fe74"
-          },
-          "jlq/thesis/experiments/chapter6_termination_validation/raw/termination_traces.csv": {
-            "exists": true,
-            "size_bytes": 1297574,
-            "modified_at_utc": "2026-07-19T11:06:23Z",
-            "sha256": "889caf7724adb510f3955ffee478de71c8e98d1e821bf4768f65b78453c70793"
-          },
-          "jlq/thesis/experiments/chapter6_termination_validation/reports/termination_validation_report.md": {
-            "exists": true,
-            "size_bytes": 3305,
-            "modified_at_utc": "2026-07-19T11:06:31Z",
-            "sha256": "7017361c1b42c7f2125188f1ebb2b8eefd4a1ff6710df1857343182b4aa6a7c9"
-          }
-        },
-        "last_successful_run_utc": "2026-07-19T11:07:56Z"
-      }
-    },
-    {
-      "id": "thesis.k230_rvv_backend",
-      "title": "K230 C908 RVV and OpenBLAS Deployment ELF Package",
-      "chapter": "cross-architecture extension",
-      "category": "thesis_evidence",
-      "status": "complete_method_evidence",
-      "paths": [
-        {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/k230_rvv_backend"
-        },
-        {
-          "role": "deployment_archive",
-          "path": "jlq/thesis/experiments/k230_rvv_backend/build/k230_rvv_backend_deployment.tar.gz"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/k230_rvv_backend/k230_artifact_index.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/k230_rvv_backend/processed/k230_board_summary.json",
-        "jlq/thesis/experiments/k230_rvv_backend/provenance/elf_manifest.json",
-        "jlq/thesis/experiments/k230_rvv_backend/provenance/deployment_manifest.json",
-        "jlq/thesis/experiments/k230_rvv_backend/reports/k230_elf_results.md"
-      ],
-      "reproduce_command": "python3 jlq/thesis/experiments/k230_rvv_backend/scripts/run_board_via_serial.py --port /dev/ttyACM1 --output-dir jlq/thesis/experiments/k230_rvv_backend/raw/board_results && python3 jlq/thesis/experiments/k230_rvv_backend/scripts/import_board_results.py jlq/thesis/experiments/k230_rvv_backend/raw/board_results",
-      "claim_boundary": "Physical K230 C908 RT-Smart results are available for the recorded scalar, explicit-RVV and complete OpenBLAS binaries across eight workloads. Claims are limited to this board, toolchain, runtime and harness; they do not establish universal RISC-V performance generalization.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/k230_rvv_backend/scripts/import_board_results.py"
-      },
-      "paper_use": {
-        "tier": "supporting_main_text",
-        "body_eligible": true,
-        "recommended_sections": [
-          "Cross-architecture K230 evaluation",
-          "Discussion: transferable compatibility knowledge and calibrated performance priors"
-        ],
-        "decision": "Physical K230 RT-Smart measurements are available for scalar, explicit-RVV and full OpenBLAS paths across eight workloads. Use as supporting cross-architecture evidence under the recorded board configuration.",
-        "usable_claims": [
-          "The physical K230 run produced 560 correct timing rows across eight workloads, including non-divisible fringe shapes.",
-          "Selecting the best measured explicit-RVV candidate per workload achieved a 2.29x geometric-mean speedup over its in-process scalar control.",
-          "The complete OpenBLAS RISCV64_ZVL128B SGEMM path achieved a 13.47x geometric-mean speedup over the in-process scalar control.",
-          "No fixed source-derived schedule dominated all workloads; generic, OpenBLAS-derived and cross-source candidates won different shapes, while the BLIS-derived fixed candidate was not a reliable performance prior."
-        ]
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/k230_rvv_backend",
-            "exists": true
-          },
-          {
-            "role": "deployment_archive",
-            "path": "jlq/thesis/experiments/k230_rvv_backend/build/k230_rvv_backend_deployment.tar.gz",
-            "exists": true
-          }
-        ],
-        "file_count": 46,
-        "size_bytes": 4565919,
-        "last_modified_utc": "2026-07-16T09:32:39Z",
-        "tree_fingerprint_sha256": "8577a5eb40f10c0d4207a6bd96cb5cc684bffa33928ea1c2a3370e71811f85c5",
-        "tracked_files": {
-          "jlq/thesis/experiments/k230_rvv_backend/k230_artifact_index.md": {
-            "exists": true,
-            "size_bytes": 1051,
-            "modified_at_utc": "2026-07-16T09:28:22Z",
-            "sha256": "3362d60b38389fb6b4f02e3d8a5f73c30b7f9eb05dbd225cf31f136364724093"
-          },
-          "jlq/thesis/experiments/k230_rvv_backend/processed/k230_board_summary.json": {
-            "exists": true,
-            "size_bytes": 28352,
-            "modified_at_utc": "2026-07-16T09:32:39Z",
-            "sha256": "0f9f8c2cbf211f6c83a98910d33a82113bc7fef2840cf708901070a9ca2211d5"
-          },
-          "jlq/thesis/experiments/k230_rvv_backend/provenance/deployment_manifest.json": {
-            "exists": true,
-            "size_bytes": 560,
-            "modified_at_utc": "2026-07-16T08:49:09Z",
-            "sha256": "a366a76a87da928bcc9e90b8d9e10a1c39a9941fed1a12397682725dd00e71e5"
-          },
-          "jlq/thesis/experiments/k230_rvv_backend/provenance/elf_manifest.json": {
-            "exists": true,
-            "size_bytes": 29196,
-            "modified_at_utc": "2026-07-16T09:32:39Z",
-            "sha256": "c4a9d619df9e90795fd27c7e26fc50822a1198e0a87347317b165fcf32040e24"
-          },
-          "jlq/thesis/experiments/k230_rvv_backend/reports/k230_elf_results.md": {
-            "exists": true,
-            "size_bytes": 5455,
-            "modified_at_utc": "2026-07-16T09:32:39Z",
-            "sha256": "4bf89e38dc36e6e950729bb1bebac20b43020ca92165fedc735e4eb3245439ea"
-          }
-        },
-        "last_successful_run_utc": "2026-07-16T09:32:39Z"
-      }
-    },
-    {
-      "id": "thesis.transformer_region_go_nogo",
-      "title": "Transformer Fan-out Shared-packing Go/No-go",
-      "chapter": "post-thesis publication-direction probe",
-      "category": "thesis_evidence",
-      "status": "complete_method_evidence",
-      "paths": [
-        {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/transformer_region_go_nogo"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/transformer_region_go_nogo/go_nogo_artifact_index.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/transformer_region_go_nogo/processed/go_nogo_summary.json",
-        "jlq/thesis/experiments/transformer_region_go_nogo/processed/case_summary.csv",
-        "jlq/thesis/experiments/transformer_region_go_nogo/raw/region_trials.csv",
-        "jlq/thesis/experiments/transformer_region_go_nogo/reports/go_nogo_results.md",
-        "jlq/thesis/experiments/transformer_region_go_nogo/provenance/manifest.json"
-      ],
-      "reproduce_command": "python3 jlq/thesis/experiments/transformer_region_go_nogo/scripts/run_go_nogo.py",
-      "claim_boundary": "A single-host WSL2, single-thread, row-major f32 mechanism probe using Qwen2.5-0.5B QKV and Gate/Up dimensions, complete BLIS paths, persistent packed weights, and the real BLIS Haswell 6x16 microkernel. It rejects shared activation packing as a standalone local mainline under this Contract; it does not evaluate an MLIR graph planner, low-precision kernels, fused epilogues, complete Transformer blocks, or cross-host generalization.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/transformer_region_go_nogo/scripts/run_go_nogo.py"
-      },
-      "paper_use": {
-        "tier": "appendix_only",
-        "body_eligible": false,
-        "recommended_sections": [
-          "Appendix: post-thesis publication-direction probes",
-          "Future work: Transformer region planning"
-        ],
-        "decision": "Local go/no-go evidence rejects shared activation packing as a standalone main contribution under the measured f32 BLIS Contract. Preserve it as a negative-result boundary; future region planning must obtain value from additional mechanisms such as fusion, heterogeneous layouts/dtypes, or phase-specific kernel portfolios.",
-        "usable_claims": [
-          "All 160 formal rows across QKV and Gate/Up fan-out regions passed correctness with real BLIS complete calls and the real Haswell 6x16 microkernel.",
-          "Shared activation packing was 1.006x relative to the otherwise identical repacked-A microkernel path, with a 95% case-bootstrap interval spanning one.",
-          "Shared activation packing reached only 0.720x relative to concatenated complete BLIS and 0.665x relative to the faster complete-BLIS path selected per paired trial.",
-          "Measured activation-pack savings imply a packing-only ideal speedup of 1.010x geometric mean and at most 1.032x, below the frozen 1.05x go threshold."
-        ]
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/transformer_region_go_nogo",
-            "exists": true
-          }
-        ],
-        "file_count": 23,
-        "size_bytes": 2101366,
-        "last_modified_utc": "2026-07-17T08:09:27Z",
-        "tree_fingerprint_sha256": "2cc418cbbafda77d08b8fc46564804c1d64f083429a275e0fde304279bae271b",
-        "tracked_files": {
-          "jlq/thesis/experiments/transformer_region_go_nogo/go_nogo_artifact_index.md": {
-            "exists": true,
-            "size_bytes": 842,
-            "modified_at_utc": "2026-07-17T08:09:27Z",
-            "sha256": "15758263c3f629ce721dde8018183f8f09b6f8513bb3856225af3745aea99e1f"
-          },
-          "jlq/thesis/experiments/transformer_region_go_nogo/processed/case_summary.csv": {
-            "exists": true,
-            "size_bytes": 3783,
-            "modified_at_utc": "2026-07-17T08:09:27Z",
-            "sha256": "1af98bd05ac9129e4385a3918ec4dbf4997b6735393adc3c75dc4fd734fd5dd1"
-          },
-          "jlq/thesis/experiments/transformer_region_go_nogo/processed/go_nogo_summary.json": {
-            "exists": true,
-            "size_bytes": 17299,
-            "modified_at_utc": "2026-07-17T08:09:27Z",
-            "sha256": "5a1120f12a3dda92a9c0d7f8ad75bb8e670b63a899e365a5a188aef0f88f382c"
-          },
-          "jlq/thesis/experiments/transformer_region_go_nogo/provenance/manifest.json": {
-            "exists": true,
-            "size_bytes": 4607,
-            "modified_at_utc": "2026-07-17T08:09:27Z",
-            "sha256": "0dbe98edd7395b8d96d53a805b94a3ec042738c5c8f09c334067e1b26a9c8be3"
-          },
-          "jlq/thesis/experiments/transformer_region_go_nogo/raw/region_trials.csv": {
-            "exists": true,
-            "size_bytes": 32317,
-            "modified_at_utc": "2026-07-17T08:06:09Z",
-            "sha256": "9dc5da51fb73a391efcd3f1556cc12847cd307615cc0f10a5c480ebad3bec1e2"
-          },
-          "jlq/thesis/experiments/transformer_region_go_nogo/reports/go_nogo_results.md": {
-            "exists": true,
-            "size_bytes": 3026,
-            "modified_at_utc": "2026-07-17T08:09:27Z",
-            "sha256": "d35532556309c7daa29f74156c0eb1141406080a636a469962f0f3a186313490"
-          }
-        },
-        "last_successful_run_utc": "2026-07-17T08:11:29Z"
-      }
-    },
-    {
-      "id": "thesis.x86_cross_host",
-      "title": "Intel Core i9-14900 Cross-host Evaluation",
-      "chapter": "cross-host extension",
-      "category": "thesis_evidence",
-      "status": "complete_method_evidence",
-      "paths": [
-        {
-          "role": "experiment_root",
-          "path": "jlq/thesis/experiments/x86_cross_host"
-        },
-        {
-          "role": "deployment_archive",
-          "path": "jlq/thesis/experiments/x86_cross_host/dist/thesis-x86-14900-offline-bundle.tar.gz"
-        },
-        {
-          "role": "imported_result",
-          "path": "jlq/thesis/experiments/x86_cross_host/imported/thesis-x86-result--20260716T115026Z"
-        }
-      ],
-      "artifact_index": "jlq/thesis/experiments/x86_cross_host/x86_cross_host_artifact_index.md",
-      "evidence_files": [
-        "jlq/thesis/experiments/x86_cross_host/processed/latest_import.json",
-        "jlq/thesis/experiments/x86_cross_host/processed/cross_host_summary.json",
-        "jlq/thesis/experiments/x86_cross_host/reports/cross_host_results.md",
-        "jlq/thesis/experiments/x86_cross_host/imported/thesis-x86-result--20260716T115026Z/host_metadata.json",
-        "jlq/thesis/experiments/x86_cross_host/imported/thesis-x86-result--20260716T115026Z/cgo_extension/processed/cgo_extension_summary.json"
-      ],
-      "reproduce_command": "python3 jlq/thesis/experiments/x86_cross_host/scripts/build_cross_host_report.py",
-      "claim_boundary": "A two-host, single-thread row-major x86-64 comparison using the same fixed revisions, f64 BLIS Haswell 6x8 Contract, candidate domains and tuner budgets. It supports hard compatibility transfer and bounded low-budget sample-efficiency claims, but not universal x86 ranking, multithreaded behavior or asymptotic tuner superiority.",
-      "automation": {
-        "auto_refresh": true,
-        "producer": "jlq/thesis/experiments/x86_cross_host/scripts/import_results.py"
-      },
-      "paper_use": {
-        "tier": "supporting_main_text",
-        "body_eligible": true,
-        "recommended_sections": [
-          "Chapter 6 cross-host evaluation",
-          "Chapter 7 conclusions and limitations"
-        ],
-        "decision": "Supporting two-host x86 evidence under the same fixed f64 Contract, candidate domains and tuner budgets. Use the replicated compatibility checks, low-budget gains and host-dependent ranking reversal; do not claim universal x86 generalization or budget-25 tuner dominance.",
-        "usable_claims": [
-          "The returned Intel Core i9-14900 archive passed SHA-256, revision, CPU-family and formal-status validation.",
-          "Both x86 hosts completed 3132 f64 Contract trials with complete direct/adapt prediction agreement, 6000 fresh true-online subprocess measurements with zero objective-cache hits, and 1500 unique Optuna measurements.",
-          "At budget 5, offline and online calibrated policies were both about 1.060x faster than random on the i9-14900 with 95% intervals above one; online calibration was 1.065x faster than Optuna TPE with interval [1.044, 1.089].",
-          "The generated f64 candidate pool changed from 1.064x relative to complete BLIS on the development host to 0.804x on the i9-14900, showing that absolute performance ranking is not host invariant.",
-          "At budget 25 the online policy did not consistently dominate random or Optuna, so the supported benefit is low-budget guidance rather than asymptotic superiority."
-        ]
-      },
-      "observed": {
-        "refreshed_at_utc": "2026-07-24T06:03:58Z",
-        "all_paths_exist": true,
-        "path_status": [
-          {
-            "role": "experiment_root",
-            "path": "jlq/thesis/experiments/x86_cross_host",
-            "exists": true
-          },
-          {
-            "role": "deployment_archive",
-            "path": "jlq/thesis/experiments/x86_cross_host/dist/thesis-x86-14900-offline-bundle.tar.gz",
-            "exists": true
-          },
-          {
-            "role": "imported_result",
-            "path": "jlq/thesis/experiments/x86_cross_host/imported/thesis-x86-result--20260716T115026Z",
-            "exists": true
-          }
-        ],
-        "file_count": 25018,
-        "size_bytes": 1584028584,
-        "last_modified_utc": "2026-07-16T12:22:36Z",
-        "tree_fingerprint_sha256": "2ed495274c9f887aa4b4e7321f9746485372affb7a24f8ec81f06dfd081c7ead",
-        "tracked_files": {
-          "jlq/thesis/experiments/x86_cross_host/imported/thesis-x86-result--20260716T115026Z/cgo_extension/processed/cgo_extension_summary.json": {
-            "exists": true,
-            "size_bytes": 6735,
-            "modified_at_utc": "2026-07-16T11:38:10Z",
-            "sha256": "e5fd36248036375cd9c3686db9f5230fd803b4c5f9331c41e1d2366ceddc4ab4"
-          },
-          "jlq/thesis/experiments/x86_cross_host/imported/thesis-x86-result--20260716T115026Z/host_metadata.json": {
-            "exists": true,
-            "size_bytes": 4284,
-            "modified_at_utc": "2026-07-16T11:50:27Z",
-            "sha256": "494c388f79c3cf3d7142e2dfeeead0cad6784a4e89c111cb57a03e17244be0e2"
-          },
-          "jlq/thesis/experiments/x86_cross_host/processed/cross_host_summary.json": {
-            "exists": true,
-            "size_bytes": 4258,
-            "modified_at_utc": "2026-07-16T12:22:36Z",
-            "sha256": "1c6ffe610bbf5092997bb4f6cba2d6c2743657ba81bbf7af02f1d34751f653a9"
-          },
-          "jlq/thesis/experiments/x86_cross_host/processed/latest_import.json": {
-            "exists": true,
-            "size_bytes": 941,
-            "modified_at_utc": "2026-07-16T12:15:17Z",
-            "sha256": "b920a8ec46b92e147851f439b65a898303329b996e19b2fac2e8832f240383a2"
-          },
-          "jlq/thesis/experiments/x86_cross_host/reports/cross_host_results.md": {
-            "exists": true,
-            "size_bytes": 3404,
-            "modified_at_utc": "2026-07-16T12:22:36Z",
-            "sha256": "c1511cb0534ad9c487e7c1dcca4685474c0055df9c4e65e4871b748144c8c343"
-          },
-          "jlq/thesis/experiments/x86_cross_host/x86_cross_host_artifact_index.md": {
-            "exists": true,
-            "size_bytes": 1139,
-            "modified_at_utc": "2026-07-16T12:22:36Z",
-            "sha256": "c48d96ab64ae76868e226009be17c0d7eecc43ffb485bd3298eac760a6ff23e9"
-          }
-        },
-        "last_successful_run_utc": "2026-07-16T12:24:10Z"
+        "last_successful_run_utc": null
       }
     }
   ],
-  "last_refreshed_at_utc": "2026-07-24T06:03:58Z"
+  "last_refreshed_at_utc": "2026-12-31T07:17:44Z"
 }
