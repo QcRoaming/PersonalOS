@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 170
+version: 171
 updated_at: 2026-12-31
 keywords: 论文|论文写作|修稿|摘要|绪论|章节|第三章|第四章|第五章|第六章|论文插图|答辩|盲审|送审|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-31T09:08:06Z
+last_activity_at: 2026-12-31T09:12:10Z
 ---
 
 # Goal
@@ -71,10 +71,13 @@ last_activity_at: 2026-12-31T09:08:06Z
 
 # Current Checkpoint
 
-按作者提供的中英文原文替换唯一主稿摘要。中文末项关键词按英文 Key-value cache 同步为键值缓存。全文阅读版 144 页，中文摘要 2 页、英文摘要 3 页，保持模板字号和行距。
+正式主稿摘要按作者确认更新两句，明确微内核调用过程中的重复打包，以及后续注意力计算预期读取键值的位置。中英文各六个关键词按作者指定顺序保留。最新全文阅读版为交换目录下 20261231_v2。
 
 # Recent Evidence
 
+- 2026-12-31T09:12:10Z — 仅改 abstract.tex 第 3、28 行。排版编译全文 144 页，核对了两处修改及两组关键词，交付文件与编译输出一致。
+- 2026-12-31T09:12:10Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/abstract.tex
+- 2026-12-31T09:12:10Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/论文主稿_中英文摘要更新_20261231_v2.pdf
 - 2026-12-31T09:08:06Z — 主稿 graduate.tex 编译成功，双语引言及四项贡献与来稿逐段吻合，检查了摘要分页及章节目录。交换目录内 PDF 与编译输出字节一致。
 - 2026-12-31T09:08:06Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/abstract.tex
 - 2026-12-31T09:08:06Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/论文主稿_中英文摘要更新_20261231.pdf
@@ -82,6 +85,3 @@ last_activity_at: 2026-12-31T09:08:06Z
 - 2026-12-31T08:27:28Z — 清理 T34 至 T37 四套工作稿和 T34 六套试编译稿，约 405 MiB。T38.2 旧打包依赖的 T34 图源原路径保留。T37 旧差异输入可在原交付 ZIP 找到。
 - 2026-12-31T08:27:28Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-31T08:27:28Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T39_主稿合并_20261231/
-- 2026-12-31T08:27:28Z — artifact: /home/jlq/project/thesis/AGENTS.md
-- 2026-12-31T07:20:17Z — 根据交付说明区分两个同名 T39，核对了论文、答辩和配图的交付入口。
-- 2026-12-31T07:20:17Z — artifact: /home/jlq/project/thesis/T39_figures_20261230/delivery/T39_修改与审阅说明.md
