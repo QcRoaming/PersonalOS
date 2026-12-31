@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 171
+version: 172
 updated_at: 2026-12-31
 keywords: 论文|论文写作|修稿|摘要|绪论|章节|第三章|第四章|第五章|第六章|论文插图|答辩|盲审|送审|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-31T09:12:10Z
+last_activity_at: 2026-12-31T15:37:56Z
 ---
 
 # Goal
@@ -38,12 +38,11 @@ last_activity_at: 2026-12-31T09:12:10Z
 
 # Doing
 
-- 在 nwputhesis/content/thesis/graduate/ 按作者指定范围修改。图件见 nwputhesis/T39_图件索引.md。答辩使用 D02_2_20261230。
+- 当前唯一正式工程仍为 /home/jlq/project/thesis/nwputhesis/。只在作者授权范围内继续。T40 图 3-2 对应旧图 3-4，新图 4-4 至 4-8 对应旧图 4-5 至 4-9。历史图件保留。
 
 # Next
 
-1. 后续直接修改主稿。仅需排版时在 nwputhesis/ 运行 latexmk -outdir=build -halt-on-error graduate.tex。沿用已有结果，不重跑实验。
-2. 答辩前由作者确认正式日期，按 15 分钟实讲校准。
+1. 等待作者下一项具体指令。沿用既有成果，不运行实验、统计或复验。仅排版时在正式工程用 latexmk -outdir=build -halt-on-error graduate.tex。
 
 # Current Blockers
 
@@ -71,17 +70,17 @@ last_activity_at: 2026-12-31T09:12:10Z
 
 # Current Checkpoint
 
-正式主稿摘要按作者确认更新两句，明确微内核调用过程中的重复打包，以及后续注意力计算预期读取键值的位置。中英文各六个关键词按作者指定顺序保留。最新全文阅读版为交换目录下 20261231_v2。
+T40 已在正式主稿上完成六章及附录的去重与论证精修。保留 20261231_v2 中英文摘要与关键词、图 1-1、四项贡献及全部第五章图表。阅读版 128 页，正文印刷 1–90 页。五项成果已交付桌面交换目录。
 
 # Recent Evidence
 
+- 2026-12-31T15:37:56Z — T40 从空目录解压重编，152 个书签、128 页文字与 72 dpi 渲染均一致。相对于起点的 7 个文件补丁已核对双向还原。未改动实验和论文仓库历史。
+- 2026-12-31T15:37:56Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
+- 2026-12-31T15:37:56Z — artifact: /home/jlq/project/thesis/T40_20261231/baseline/
+- 2026-12-31T15:37:56Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T40_全文冗余消除与论证精修/
 - 2026-12-31T09:12:10Z — 仅改 abstract.tex 第 3、28 行。排版编译全文 144 页，核对了两处修改及两组关键词，交付文件与编译输出一致。
 - 2026-12-31T09:12:10Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/abstract.tex
 - 2026-12-31T09:12:10Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/论文主稿_中英文摘要更新_20261231_v2.pdf
 - 2026-12-31T09:08:06Z — 主稿 graduate.tex 编译成功，双语引言及四项贡献与来稿逐段吻合，检查了摘要分页及章节目录。交换目录内 PDF 与编译输出字节一致。
 - 2026-12-31T09:08:06Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/abstract.tex
 - 2026-12-31T09:08:06Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/论文主稿_中英文摘要更新_20261231.pdf
-- 2026-12-31T08:27:28Z — 196 个源文件及资源与指定交付包相同。实名与匿名各 143 页，26 图 39 表，逐页文字、书签、96 dpi 渲染与各自原交付一致。双面 152 页。三个入口清理后均只使用主稿内的项目文件。
-- 2026-12-31T08:27:28Z — 清理 T34 至 T37 四套工作稿和 T34 六套试编译稿，约 405 MiB。T38.2 旧打包依赖的 T34 图源原路径保留。T37 旧差异输入可在原交付 ZIP 找到。
-- 2026-12-31T08:27:28Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-31T08:27:28Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T39_主稿合并_20261231/
