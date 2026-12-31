@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 174
+version: 175
 updated_at: 2027-01-01
 keywords: 论文|论文写作|修稿|摘要|绪论|章节|第三章|第四章|第五章|第六章|论文插图|答辩|盲审|送审|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-31T19:35:32Z
+last_activity_at: 2026-12-31T19:52:22Z
 ---
 
 # Goal
@@ -38,11 +38,11 @@ last_activity_at: 2026-12-31T19:35:32Z
 
 # Doing
 
-- 唯一正式工程 /home/jlq/project/thesis/nwputhesis/。图 3-1、图 4-1 当前使用 figures-src/framework/ 与 content/figures/framework/ 下的 v3 图源及 PDF。历史图件均保留。
+- 唯一正式工程 /home/jlq/project/thesis/nwputhesis/。两幅新图在 figures-src/framework/ 与 content/figures/framework/ 下，旧版保留。同期另有正文及表注排版修订，沿用当前主稿。第三轮图片交付 PDF 仅代表导出时的版面。
 
 # Next
 
-1. 等待作者的下一项指令。论文沿用既有实验结果，只用独立排版命令 latexmk -outdir=build -halt-on-error graduate.tex。
+1. 图片第三轮已交付。涉及后续全文排版时留意本次交付版印刷第 31 页的第三章小结末段。按作者下一项指令确定修改范围，沿用已有实验。
 
 # Current Blockers
 
@@ -51,6 +51,7 @@ last_activity_at: 2026-12-31T19:35:32Z
 
 # Decisions
 
+- 作者指定插图重构先读正文，确定读者要抓住的信息、真实关系与最直观的表达。框架图先画无修饰的关系草图，区分研究动机、编译期推导、运行时判定和实际数据变化，核对依赖、合取、总分和并列后再合并节点、以技术图形代替文字，按版心检查彩色及灰度整页。布局与地址图先定位置，算法案例先定前后状态，调度图先定轴与区间，结果图依据既有数据和结论选图。只统一字体、线条、配色与同类对象的含义，按每张图的功能选构图。
 - 作者指定唯一正式论文工程为 `/home/jlq/project/thesis/nwputhesis/`。已合入 T38.2 派生的 `T39_figures_20261230`。后续所有章节直接在主稿修改、编译与审校。除非作者明确要求，不再另建论文副本、候选工程或平行工作版本。历史稿只供查阅，插图单独保留版本。
 - 接手时先定位作者指定的版本和修改范围。按研究问题、方法、证据和结论组织正文。已验收内容跨会话和版本保持完成，不自动推进下一阶段。
 - 中英文摘要同步修改，段落、编号、统计口径、数据与结论范围对应。相关条件、证据和解释连贯表达，比较对象或口径变化处适当分句。
@@ -70,10 +71,13 @@ last_activity_at: 2026-12-31T19:35:32Z
 
 # Current Checkpoint
 
-第二轮总体框架图已在正式主稿接入 v3。图 3-1 从 55 字减至 37 字，选中组距下各记录与右面板逐行连接。图 4-1 从同一主题引出四条无箭头分支，四类场景及其方法并列。阅读版仍为 127 页，插图在印刷第 17、31 页。
+第三轮图 3-1、图 4-1 已在正式主稿接入 v4。先核对章节逻辑，再分别绘制黑白构图和矢量成图。两图为 41、59 个汉字，保留图 1-1 图题“论文总体框架”。已记录后续按插图功能选绘图方法的原则。
 
 # Recent Evidence
 
+- 2026-12-31T19:52:22Z — 已核对同一副本合取、候选组距与保留记录、调用宽度及四场景共用条件。导出时共 132 页，印刷第 6、17、32 页，图目录、章首链接及嵌入矢量流相符，整页彩色和灰度已查看。6 份源图可独立编译，补丁仅含两条引用与 4 个图件文件。交换目录 24 个交付件逐一相符，未运行实验。
+- 2026-12-31T19:52:22Z — artifact: /home/jlq/project/thesis/图片专项修订_第三轮逻辑与构图_20270101/09_设计过程/两图三阶段对照.pdf
+- 2026-12-31T19:52:22Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/图片专项修订_第三轮逻辑与构图_20270101/
 - 2026-12-31T19:35:32Z — 两章仅各改一处 includegraphics 路径。已检查图内行对应关系、图目录和跳转、整页彩色与灰度渲染、前后对比及独立编译。补丁正反向均通过检查，交换目录 15 个交付文件逐一相符。未运行实验。
 - 2026-12-31T19:35:32Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-31T19:35:32Z — artifact: /home/jlq/project/thesis/图片专项修订_第二轮总体框架图_20270101
@@ -81,6 +85,3 @@ last_activity_at: 2026-12-31T19:35:32Z
 - 2026-12-31T19:22:02Z — 新旧图内汉字为 310→55、281→60。已看彩色和灰度渲染、论文整页与同尺度对比，图目录和引图链接正确。差异补丁含 3 个章节文件、2 个 TikZ 图源和 2 个 PDF，正反向检查通过。交换目录的 17 个文件与项目交付件逐一相同，未运行实验。
 - 2026-12-31T19:22:02Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-31T19:22:02Z — artifact: /home/jlq/project/thesis/图片专项修订_第一轮总体框架图_20270101
-- 2026-12-31T19:22:02Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/图片专项修订_第一轮总体框架图_20270101
-- 2026-12-31T15:37:56Z — T40 从空目录解压重编，152 个书签、128 页文字与 72 dpi 渲染均一致。相对于起点的 7 个文件补丁已核对双向还原。未改动实验和论文仓库历史。
-- 2026-12-31T15:37:56Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
