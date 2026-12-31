@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 185
+version: 186
 updated_at: 2027-01-01
 keywords: 论文|论文写作|修稿|摘要|绪论|章节|第三章|第四章|第五章|第六章|论文插图|答辩|盲审|送审|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-31T22:25:38Z
+last_activity_at: 2026-12-31T22:44:16Z
 ---
 
 # Goal
@@ -38,12 +38,12 @@ last_activity_at: 2026-12-31T22:25:38Z
 
 # Doing
 
-- 唯一主稿 nwputhesis/ 已合入 A 级重构 5 幅与 B 级优化 10 幅，content/figures/t404/ 及 figures-src/t404/ 为现行图和源码。7 幅正式图与图 1-1 保留。阅读版 131 页。图 1-1 甲乙两稿单独交付。
+- T40.4 主稿 nwputhesis/ 正式新版已编译，15 幅修订，7 幅保留，图 1-1 两路独立稿。交付材料位于项目内 T40.4_全图迭代修订/。源码 615 文件，原图源及六份既有出图数据保持不变，独立技术审阅四份、视觉盲读十三组。
 - D04_20270101/delivery/ 与桌面交换目录 D04/ 已交付可编辑 PPTX、全页 PDF、逐页讲稿、修改与验收记录和 source 制作源码。31 页备注。21 页主讲预算 820 秒，另 10 页备查。保留 D02、D03 原稿。
 
 # Next
 
-1. 组装跨章对比、灰度与整页预览、源码补丁及交付材料，在桌面交换目录 T40.4_全图迭代修订/ 完成拷贝和检查。保持原论文数据及统计，不复验实验。
+1. 完成图面比较与修订报告、交互查阅及交付回读，桌面交换目录 T40.4_全图迭代修订/ 尚未复制。
 2. D04 已完成，后续按作者新授权处理。实际答辩设备的字体、投影亮度、翻页笔和真人计时仍待现场复核。论文正文和中英文摘要未动。
 
 # Current Blockers
@@ -74,17 +74,17 @@ last_activity_at: 2026-12-31T22:25:38Z
 
 # Current Checkpoint
 
-T40.4 全图专项合入正式主稿，独立复核及五轮整本试排完成，整理多方案材料中。
+T40.4 全图五次排版已定，15 图引用及 11 子图锚点通过核对，23 图页码不变。正反补丁通过，跨章对照、灰度及图 1-1 单独试放已完成。
 
 # Recent Evidence
 
+- 2026-12-31T22:44:16Z — 15 幅主图及全套 152 个阶段设计的 192 dpi 重绘一致。隔离 Git 索引对 54 文件补丁正向与逆向比较通过，无实验执行。
+- 2026-12-31T22:44:16Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/10_最终论文/graduate.pdf
+- 2026-12-31T22:44:16Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/06_修改前后对比/十五图修改前后对比.pdf
+- 2026-12-31T22:44:16Z — artifact: /home/jlq/project/thesis/T40_4_全图工作_20270101/records/patch.json
 - 2026-12-31T22:25:38Z — 第 4-1 图的草稿跨窗已修复并复核。13 组匿名读图及 4 份技术审阅记录。独立重绘 15 幅正式图片及 152 份阶段图稿，192 dpi 渲染相符，保留 4.4.2 分页。
 - 2026-12-31T22:25:38Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-31T22:25:38Z — artifact: /home/jlq/project/thesis/T40_4_全图工作_20270101/records/choices.json
 - 2026-12-31T22:01:37Z — 图目录实际为 23 幅。原稿全部图件和可恢复源包在 01_原始图片基准，V0 和 V1 对照已存，第一批横向点区间图经盲审增加阅读宽度。
 - 2026-12-31T22:01:37Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/01_原始图片基准
 - 2026-12-31T22:01:37Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/02_V0逻辑关系框架
-- 2026-12-31T22:01:37Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/03_V1基础构图候选
-- 2026-12-31T21:45:09Z — Windows PowerPoint 和最终 PDF 分别逐页渲染，5 幅网格 160 格一致，10 图工作簿 4231 项一致。放映自动化逐一触发 126 个按钮及两条自定义放映跨组路径，通过。PDF 126 处内部链接及 29 条路径通过。43 件交换副本与项目一致，PPTX SHA-256 为 45b99a5d154d729faef52ee1ea2780aff859a217a5b67e7c51ca31fb06264df8。未运行论文实验。
-- 2026-12-31T21:45:09Z — artifact: /home/jlq/project/thesis/D04_20270101/delivery
-- 2026-12-31T21:45:09Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/D04
