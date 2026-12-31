@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 177
+version: 178
 updated_at: 2027-01-01
 keywords: 论文|论文写作|修稿|摘要|绪论|章节|第三章|第四章|第五章|第六章|论文插图|答辩|盲审|送审|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-31T20:27:34Z
+last_activity_at: 2026-12-31T20:38:26Z
 ---
 
 # Goal
@@ -38,12 +38,12 @@ last_activity_at: 2026-12-31T20:27:34Z
 
 # Doing
 
-- 正式主稿 /home/jlq/project/thesis/nwputhesis/，阅读版 build/graduate.pdf 为 T40.3 实名版。第三章小结现完整排在印刷第 31 页，表 5-10 在第 70 页，展望三项同在第 91 页。项目内 T40_3_20270101/delivery/、baseline/ 留有交付和起始备份。
-- D03_20270101/delivery/ 和桌面交换目录 D03/ 已交付 PPTX、PDF、讲稿、修改与验收记录、可复现制作源码。用户指定答辩事实版本 T40.1，保留 D02 原件。主讲 21 页 820 秒，另 10 页备查。未改论文，未启动或复验实验。
+- 正式主稿 /home/jlq/project/thesis/nwputhesis/，阅读版 build/graduate.pdf 为 T40.4 实名版，131 页。项目内 T40_4_20270101/delivery/、baseline/ 分别存放交付件和 T40.3 备份。图 3-1、4-1 仍为 v4。
+- D03_20270101/delivery/ 和桌面交换目录 D03/ 已交付 PPTX、PDF、讲稿、修改与验收记录、可复现制作源码，答辩事实版本 T40.1，保留 D02 原件。主讲 21 页 820 秒，另 10 页备查。
 
 # Next
 
-1. 若收到《D03_答辩PPT逐页修改指令.md》原文，先逐条比对已交付 D03，再按差异增量修改。正式答辩日期以作者确认为准。继续使用唯一论文工程及已有实验结果。提交前由作者确认个人信息、日期、成果及分工、答辩评阅、签章和匿名要求。
+1. 本轮局部清单结束，按作者下一项指示推进。若收到《D03_答辩PPT逐页修改指令.md》原文，先逐条比对 D03，再按差异增量修改。正式答辩日期及提交相关个人信息待作者确认。
 
 # Current Blockers
 
@@ -72,10 +72,12 @@ last_activity_at: 2026-12-31T20:27:34Z
 
 # Current Checkpoint
 
-以指定 D02 原件和 T40.1 制作 D03 答辩材料 31 页，完成 PowerPoint 渲染、导航与源码解压复现。未取得 D03 逐页指令原文，尚欠逐条核对。
+T40.4 已在 T40.3 正式主稿上按清单完成第三至六章技术语义、局部行文与图 3-1 图注修订。依作者本轮补充指令，中英文摘要原样保留。四件成果及修改前备份已交付。
 
 # Recent Evidence
 
+- 2026-12-31T20:38:26Z — 修改前 PDF 和源码包与 T40.3 交付版一致。只改清单所列正文和一幅图注。独立排版、受影响页面及邻页检查完成，源码差异与桌面交付件已核对。未运行实验、复验结果或重算统计。
+- 2026-12-31T20:38:26Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T40.4_最终技术语义与局部行文修订/
 - 2026-12-31T20:27:34Z — PowerPoint 16.0 重开 31 页，10 个原生图表，116 处内链，PPTX 与 PDF 目标逐项一致，PDF 点击区域无相交。源码 ZIP 独立环境解压重建 PDF，31 页 108 dpi 逐像素一致，讲稿、书签和内链一致。五个交换目录文件逐份核对哈希。
 - 2026-12-31T20:27:34Z — artifact: /home/jlq/project/thesis/D03_20270101/delivery
 - 2026-12-31T20:27:34Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/D03
@@ -84,5 +86,3 @@ last_activity_at: 2026-12-31T20:27:34Z
 - 2026-12-31T19:52:22Z — 已核对同一副本合取、候选组距与保留记录、调用宽度及四场景共用条件。导出时共 132 页，印刷第 6、17、32 页，图目录、章首链接及嵌入矢量流相符，整页彩色和灰度已查看。6 份源图可独立编译，补丁仅含两条引用与 4 个图件文件。交换目录 24 个交付件逐一相符，未运行实验。
 - 2026-12-31T19:52:22Z — artifact: /home/jlq/project/thesis/图片专项修订_第三轮逻辑与构图_20270101/09_设计过程/两图三阶段对照.pdf
 - 2026-12-31T19:52:22Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/图片专项修订_第三轮逻辑与构图_20270101/
-- 2026-12-31T19:35:32Z — 两章仅各改一处 includegraphics 路径。已检查图内行对应关系、图目录和跳转、整页彩色与灰度渲染、前后对比及独立编译。补丁正反向均通过检查，交换目录 15 个交付文件逐一相符。未运行实验。
-- 2026-12-31T19:35:32Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
