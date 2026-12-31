@@ -6,15 +6,9 @@ PersonalOS 是一个面向长期协作的、文件驱动的个人状态系统。
 
 ## 当前状态
 
-以下是 2026-07-18 的发布前验证快照；动态状态请查看 `HANDOFF.md`、`DASHBOARD.md` 和权威 Lane/注册表：
-
-- `start → checkpoint/registry refresh → views/check → sync --push` 已实现并通过测试；
-- 6 条 Lane 结构有效，17 条实验注册记录与生成视图一致；
-- install、doctor、Git commit/rebase/push、Lane version 冲突保护均已验证；
-- 会话归档支持 `exact_export`、`provided_transcript` 和 `visible_context_only`，自动化测试通过，当前真实归档数为 0；
-- 14 项单元测试全部通过。
-
-仍待真实环境验收的是：ChatGPT 文本/语音窗口导入、第二个 ChatGPT 账号恢复，以及第二台设备的 push/pull 往返。[PersonalOS/HANDOFF.md](PersonalOS/HANDOFF.md) 是恢复摘要；权威动态事实由 `PERSONAL.md`、`ROUTES.md`、各 `lanes/*.md` 和注册表拥有。
+- [交接摘要](PersonalOS/HANDOFF.md)列出各条工作线的检查点、进行中的工作和下一步。具体任务以对应的工作线文件为准。
+- [任务总览](PersonalOS/DASHBOARD.md)显示主线、待办和阻塞事项。
+- [论文成果索引](PersonalOS/EXPERIMENTS.md)按研究贡献列出已交付结果、适用条件和出处。论文修改沿用已有实验。
 
 ## 能解决什么
 
