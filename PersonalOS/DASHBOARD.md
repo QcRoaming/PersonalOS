@@ -5,7 +5,7 @@
 ## Global
 
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-31T15:37:56Z
+- State watermark: 2026-12-31T19:22:02Z
 - Canonical store: `private_git`
 - Remote repository: `QcRoaming/PersonalOS`
 
@@ -15,7 +15,7 @@
 |---|---|---:|---|---|---|
 | `research.kernel_aware_gemm` | main | P0 | active | 2026-12-31T07:18:30Z | 论文实验已收束。现行索引按四项贡献列出成果和适用条件，原始材料留在项目内。 |
 | `infra.tooling` | supporting | P1 | active | 2026-12-17T12:22:26Z | 在 /home/jlq/project 执行 ./compiler-env buddy-dev 进入 Buddy-MLIR 0.1.11 本地源码开发环境，buddy-build 增量构建，./compiler-env buddy-mlir 保留发布包。Buddy 复用 LLVM 24 SDK，支持 Python 图优化、C++ Pass、CPU 降级与调试。原版转置融合后默认向量化有数值错误，候选修复仅在隔离目录验证，见 .compilers/buddy-dev/README.md。 |
-| `thesis.writing` | branch | P1 | active | 2026-12-31T15:37:56Z | T40 已在正式主稿上完成六章及附录的去重与论证精修。保留 20261231_v2 中英文摘要与关键词、图 1-1、四项贡献及全部第五章图表。阅读版 128 页，正文印刷 1–90 页。五项成果已交付桌面交换目录。 |
+| `thesis.writing` | branch | P1 | active | 2026-12-31T19:22:02Z | 图片专项修订第一轮已在 T40.1 正式主稿完成。图 1-1 仅改题为“论文总体框架”。图 3-1、4-1 从空白画布重绘，分别为同一副本的双条件汇合与面板更新、围绕生成主题的四类并列输入场景。删除旧案例图注，移动图 3-1 的引图位置。阅读版 127 页，三图印刷页为 6、17、31。 |
 | `learning.inference` | independent | P2 | active | 2026-07-10 | 从 Transformers baseline 进入 vLLM 源码调试；框架学习尚未形成已验证的端到端修改实验。 |
 | `skills.mcp` | supporting | P2 | active | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 |
 | `markets.ai_infrastructure` | independent | P3 | paused | 2026-07-10 | 已完成 AI → 存储 → 半导体 → 光模块/CPO → 电力与基础设施的初步讨论；当前没有明确持续任务，支线暂停。 |

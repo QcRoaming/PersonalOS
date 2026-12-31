@@ -7,13 +7,13 @@
 - Canonical repository: `QcRoaming/PersonalOS`
 - Repository subdirectory: `PersonalOS`
 - Main lane: `research.kernel_aware_gemm`
-- State watermark: 2026-12-31T15:37:56Z
+- State watermark: 2026-12-31T19:22:02Z
 
 ## Recent Lane State
 
 | Lane | Last activity | Checkpoint | Doing | Next |
 |---|---|---|---|---|
-| `thesis.writing` | 2026-12-31T15:37:56Z | T40 已在正式主稿上完成六章及附录的去重与论证精修。保留 20261231_v2 中英文摘要与关键词、图 1-1、四项贡献及全部第五章图表。阅读版 128 页，正文印刷 1–90 页。五项成果已交付桌面交换目录。 | 当前唯一正式工程仍为 /home/jlq/project/thesis/nwputhesis/。只在作者授权范围内继续。T40 图 3-2 对应旧图 3-4，新图 4-4 至 4-8 对应旧图 4-5 至 4-9。历史图件保留。 | 等待作者下一项具体指令。沿用既有成果，不运行实验、统计或复验。仅排版时在正式工程用 latexmk -outdir=build -halt-on-error graduate.tex。 |
+| `thesis.writing` | 2026-12-31T19:22:02Z | 图片专项修订第一轮已在 T40.1 正式主稿完成。图 1-1 仅改题为“论文总体框架”。图 3-1、4-1 从空白画布重绘，分别为同一副本的双条件汇合与面板更新、围绕生成主题的四类并列输入场景。删除旧案例图注，移动图 3-1 的引图位置。阅读版 127 页，三图印刷页为 6、17、31。 | 唯一正式工程 /home/jlq/project/thesis/nwputhesis/。新图 3-1 和图 4-1 的源文件在 figures-src/framework/，导出件在 content/figures/framework/，均为 v2。旧图源和图件保留。 | 等待作者指定下一项任务。沿用既有实验成果。正式工程排版使用 latexmk -outdir=build -halt-on-error graduate.tex。 |
 | `research.kernel_aware_gemm` | 2026-12-31T07:18:30Z | 论文实验已收束。现行索引按四项贡献列出成果和适用条件，原始材料留在项目内。 | 沿用已完成的结果。项目磁盘清理另有交接，未在本次操作中续做或验收。 | 论文工作按现有报告取用证据，不从历史清理指令自动恢复复验或删除。 |
 | `infra.tooling` | 2026-12-17T12:22:26Z | 在 /home/jlq/project 执行 ./compiler-env buddy-dev 进入 Buddy-MLIR 0.1.11 本地源码开发环境，buddy-build 增量构建，./compiler-env buddy-mlir 保留发布包。Buddy 复用 LLVM 24 SDK，支持 Python 图优化、C++ Pass、CPU 降级与调试。原版转置融合后默认向量化有数值错误，候选修复仅在隔离目录验证，见 .compilers/buddy-dev/README.md。 | BuddyGraph 在 WSL 直接使用项目专属的 Python 与 LLVM/MLIR 依赖，环境入口见 README 的 D0。 | 需要重跑旧论文实验时，先查看现有实验记录与编译器快照，并按目标实验配置路径、依赖和硬件版本。 |
 | `skills.mcp` | 2026-07-18T16:41:09Z | 完成 PersonalOS 仓库迁移对齐：GitHub 已将项目从 QcRoaming/PersonalOS-v1 重命名为 QcRoaming/PersonalOS，origin、ROUTES、README、START_HERE、AGENTS 与便携 Skill 均已更新到新权威地址。 | 在真实文本窗口和语音窗口验证导入触发、会话选择、触发点截断与覆盖级别。 | 重启 Codex CLI 或 VS Code Codex 扩展，并在真实文本/语音窗口、第二账号和第二设备完成端到端验收。 |
