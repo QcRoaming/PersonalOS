@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 179
+version: 180
 updated_at: 2027-01-01
 keywords: 论文|论文写作|修稿|摘要|绪论|章节|第三章|第四章|第五章|第六章|论文插图|答辩|盲审|送审|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-31T21:09:59Z
+last_activity_at: 2026-12-31T21:17:52Z
 ---
 
 # Goal
@@ -38,12 +38,12 @@ last_activity_at: 2026-12-31T21:09:59Z
 
 # Doing
 
-- 正式主稿 /home/jlq/project/thesis/nwputhesis/ 的 build/graduate.pdf 为 T40.4 实名版加第四轮插图，131 页。图 3-1、4-1 为 v5，图 3-1 图注缩为一句。T40_4_20270101/delivery/、baseline/ 保留原交付件和 T40.3 备份。
+- 正式主稿 /home/jlq/project/thesis/nwputhesis/ 已冻结，build/graduate.pdf 为 131 页实名正文定稿版，沿用图 3-1、4-1 v5。项目内 T40_4_正文定稿_20270101/delivery/ 和 baseline/ 保存定稿和调整前版本。更早的 T40.4 原件仍在 T40_4_20270101/delivery/。
 - D03_20270101/delivery/ 和桌面交换目录 D03/ 已交付 PPTX、PDF、讲稿、修改与验收记录、可复现制作源码，答辩事实版本 T40.1，保留 D02 原件。主讲 21 页 820 秒，另 10 页备查。
 
 # Next
 
-1. 按作者下一项指示推进。若收到《D03_答辩PPT逐页修改指令.md》原文，先逐条比对 D03，再按差异增量修改。正式答辩日期及提交相关个人信息待作者确认。
+1. 本轮已结束，不继续自主改稿。正文及中英文摘要等全部冻结，后续仅按作者新授权处理。若收到《D03_答辩PPT逐页修改指令.md》原文，先逐条比对 D03，再按差异增量修改。正式答辩日期及提交相关个人信息待作者确认。
 
 # Current Blockers
 
@@ -73,17 +73,17 @@ last_activity_at: 2026-12-31T21:09:59Z
 
 # Current Checkpoint
 
-在 T40.4 正式主稿完成第四轮图片修订。图 3-1 选 A，选定组距的记录向下逐列对齐更新后的面板。图 4-1 选 B，四类场景横排，共享底部无箭头连线。已交付 43 件文件。
+作者确认 T40.4 论文主体正式冻结。已完成唯一授权分页调整，第 4.4.2 节最后一段完整排在印刷第 43 页图 4-4 下方。定稿版三件已直接交付桌面交换目录。
 
 # Recent Evidence
 
+- 2026-12-31T21:17:52Z — 仅移动图 4-4 后的浮动体屏障，并于第 4.5 节前局部分页。已独立编译并仅检查印刷第 42—44 页，图 4-4 和图注、整页第 44 页渲染与此前一致。源码差异仅为两处排版命令。交付件和备份与项目内副本一致，未运行或复验实验。
+- 2026-12-31T21:17:52Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/论文主稿_正文定稿版.pdf
+- 2026-12-31T21:17:52Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/论文完整源码_正文定稿版.zip
+- 2026-12-31T21:17:52Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/最终分页调整说明.md
 - 2026-12-31T21:09:59Z — 两幅图内 52、59 字。图 3-1 含图注由 108 减至 84 字。10 份图源独立编译通过。与 T40.4 比较，96 dpi 渲染仅 PDF 第 32、47 页变化，图目录、引用、历史图和交付副本均已核对。未运行实验。
 - 2026-12-31T21:09:59Z — artifact: /home/jlq/project/thesis/图片专项修订_第四轮视觉与构图_20270101/10_构图比较/方案比较.pdf
 - 2026-12-31T21:09:59Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/图片专项修订_第四轮视觉与构图_20270101/
 - 2026-12-31T20:38:26Z — 修改前 PDF 和源码包与 T40.3 交付版一致。只改清单所列正文和一幅图注。独立排版、受影响页面及邻页检查完成，源码差异与桌面交付件已核对。未运行实验、复验结果或重算统计。
 - 2026-12-31T20:38:26Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T40.4_最终技术语义与局部行文修订/
 - 2026-12-31T20:27:34Z — PowerPoint 16.0 重开 31 页，10 个原生图表，116 处内链，PPTX 与 PDF 目标逐项一致，PDF 点击区域无相交。源码 ZIP 独立环境解压重建 PDF，31 页 108 dpi 逐像素一致，讲稿、书签和内链一致。五个交换目录文件逐份核对哈希。
-- 2026-12-31T20:27:34Z — artifact: /home/jlq/project/thesis/D03_20270101/delivery
-- 2026-12-31T20:27:34Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/D03
-- 2026-12-31T19:59:13Z — 独立 LaTeX 排版及 PDF 页面检查通过。未重跑实验、重验实验数据或重绘图件。已核对交付档案与桌面副本一致，补丁相对于起始备份包含并行更新的两幅 v4 图及图源。
-- 2026-12-31T19:59:13Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T40.3_全文行文节奏、学术表达与版式最终精修/
