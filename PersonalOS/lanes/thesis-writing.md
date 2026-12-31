@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 173
+version: 174
 updated_at: 2027-01-01
 keywords: 论文|论文写作|修稿|摘要|绪论|章节|第三章|第四章|第五章|第六章|论文插图|答辩|盲审|送审|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-31T19:22:02Z
+last_activity_at: 2026-12-31T19:35:32Z
 ---
 
 # Goal
@@ -38,11 +38,11 @@ last_activity_at: 2026-12-31T19:22:02Z
 
 # Doing
 
-- 唯一正式工程 /home/jlq/project/thesis/nwputhesis/。新图 3-1 和图 4-1 的源文件在 figures-src/framework/，导出件在 content/figures/framework/，均为 v2。旧图源和图件保留。
+- 唯一正式工程 /home/jlq/project/thesis/nwputhesis/。图 3-1、图 4-1 当前使用 figures-src/framework/ 与 content/figures/framework/ 下的 v3 图源及 PDF。历史图件均保留。
 
 # Next
 
-1. 等待作者指定下一项任务。沿用既有实验成果。正式工程排版使用 latexmk -outdir=build -halt-on-error graduate.tex。
+1. 等待作者的下一项指令。论文沿用既有实验结果，只用独立排版命令 latexmk -outdir=build -halt-on-error graduate.tex。
 
 # Current Blockers
 
@@ -70,17 +70,17 @@ last_activity_at: 2026-12-31T19:22:02Z
 
 # Current Checkpoint
 
-图片专项修订第一轮已在 T40.1 正式主稿完成。图 1-1 仅改题为“论文总体框架”。图 3-1、4-1 从空白画布重绘，分别为同一副本的双条件汇合与面板更新、围绕生成主题的四类并列输入场景。删除旧案例图注，移动图 3-1 的引图位置。阅读版 127 页，三图印刷页为 6、17、31。
+第二轮总体框架图已在正式主稿接入 v3。图 3-1 从 55 字减至 37 字，选中组距下各记录与右面板逐行连接。图 4-1 从同一主题引出四条无箭头分支，四类场景及其方法并列。阅读版仍为 127 页，插图在印刷第 17、31 页。
 
 # Recent Evidence
 
+- 2026-12-31T19:35:32Z — 两章仅各改一处 includegraphics 路径。已检查图内行对应关系、图目录和跳转、整页彩色与灰度渲染、前后对比及独立编译。补丁正反向均通过检查，交换目录 15 个交付文件逐一相符。未运行实验。
+- 2026-12-31T19:35:32Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
+- 2026-12-31T19:35:32Z — artifact: /home/jlq/project/thesis/图片专项修订_第二轮总体框架图_20270101
+- 2026-12-31T19:35:32Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/图片专项修订_第二轮总体框架图_20270101
 - 2026-12-31T19:22:02Z — 新旧图内汉字为 310→55、281→60。已看彩色和灰度渲染、论文整页与同尺度对比，图目录和引图链接正确。差异补丁含 3 个章节文件、2 个 TikZ 图源和 2 个 PDF，正反向检查通过。交换目录的 17 个文件与项目交付件逐一相同，未运行实验。
 - 2026-12-31T19:22:02Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
 - 2026-12-31T19:22:02Z — artifact: /home/jlq/project/thesis/图片专项修订_第一轮总体框架图_20270101
 - 2026-12-31T19:22:02Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/图片专项修订_第一轮总体框架图_20270101
 - 2026-12-31T15:37:56Z — T40 从空目录解压重编，152 个书签、128 页文字与 72 dpi 渲染均一致。相对于起点的 7 个文件补丁已核对双向还原。未改动实验和论文仓库历史。
 - 2026-12-31T15:37:56Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
-- 2026-12-31T15:37:56Z — artifact: /home/jlq/project/thesis/T40_20261231/baseline/
-- 2026-12-31T15:37:56Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T40_全文冗余消除与论证精修/
-- 2026-12-31T09:12:10Z — 仅改 abstract.tex 第 3、28 行。排版编译全文 144 页，核对了两处修改及两组关键词，交付文件与编译输出一致。
-- 2026-12-31T09:12:10Z — artifact: /home/jlq/project/thesis/nwputhesis/content/thesis/graduate/abstract.tex
