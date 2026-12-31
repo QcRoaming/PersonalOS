@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 180
+version: 181
 updated_at: 2027-01-01
 keywords: 论文|论文写作|修稿|摘要|绪论|章节|第三章|第四章|第五章|第六章|论文插图|答辩|盲审|送审|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-31T21:17:52Z
+last_activity_at: 2026-12-31T21:22:05Z
 ---
 
 # Goal
@@ -38,7 +38,7 @@ last_activity_at: 2026-12-31T21:17:52Z
 
 # Doing
 
-- 正式主稿 /home/jlq/project/thesis/nwputhesis/ 已冻结，build/graduate.pdf 为 131 页实名正文定稿版，沿用图 3-1、4-1 v5。项目内 T40_4_正文定稿_20270101/delivery/ 和 baseline/ 保存定稿和调整前版本。更早的 T40.4 原件仍在 T40_4_20270101/delivery/。
+- 正式主稿 /home/jlq/project/thesis/nwputhesis/ 的 build/graduate.pdf 为正文定稿加图 3-1、4-1 v6，131 页。两图使用 figure_style_v2.tex 引入原 v1 样式并新增边框。T40_4_正文定稿_20270101/delivery/ 和 baseline/ 保留加框前定稿及分页调整前版本，T40_4_20270101/delivery/ 保留原 T40.4。
 - D03_20270101/delivery/ 和桌面交换目录 D03/ 已交付 PPTX、PDF、讲稿、修改与验收记录、可复现制作源码，答辩事实版本 T40.1，保留 D02 原件。主讲 21 页 820 秒，另 10 页备查。
 
 # Next
@@ -73,10 +73,13 @@ last_activity_at: 2026-12-31T21:17:52Z
 
 # Current Checkpoint
 
-作者确认 T40.4 论文主体正式冻结。已完成唯一授权分页调整，第 4.4.2 节最后一段完整排在印刷第 43 页图 4-4 下方。定稿版三件已直接交付桌面交换目录。
+正文定稿后经作者授权只为图 3-1、4-1 的各模块及整图加边框，已更新为 v6。正文、图题、图注、字号和第 4.4.2 节最终分页保持不变，插图加框版已另存交付。
 
 # Recent Evidence
 
+- 2026-12-31T21:22:05Z — 本次只切换两处插图路径。核对画布和文字，100 dpi 整篇对比仅 PDF 第 32、47 页变化，图外文字及位置完全一致。两图独立编译、整页灰度与缩略预览通过。桌面交换目录 23 件与项目侧一致。未运行实验。
+- 2026-12-31T21:22:05Z — artifact: /home/jlq/project/thesis/图片专项修订_第五轮模块与外框_20270101/09_灰度与缩略预览/两图加框版与灰度预览.pdf
+- 2026-12-31T21:22:05Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/图片专项修订_第五轮模块与外框_20270101/
 - 2026-12-31T21:17:52Z — 仅移动图 4-4 后的浮动体屏障，并于第 4.5 节前局部分页。已独立编译并仅检查印刷第 42—44 页，图 4-4 和图注、整页第 44 页渲染与此前一致。源码差异仅为两处排版命令。交付件和备份与项目内副本一致，未运行或复验实验。
 - 2026-12-31T21:17:52Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/论文主稿_正文定稿版.pdf
 - 2026-12-31T21:17:52Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/论文完整源码_正文定稿版.zip
@@ -84,6 +87,3 @@ last_activity_at: 2026-12-31T21:17:52Z
 - 2026-12-31T21:09:59Z — 两幅图内 52、59 字。图 3-1 含图注由 108 减至 84 字。10 份图源独立编译通过。与 T40.4 比较，96 dpi 渲染仅 PDF 第 32、47 页变化，图目录、引用、历史图和交付副本均已核对。未运行实验。
 - 2026-12-31T21:09:59Z — artifact: /home/jlq/project/thesis/图片专项修订_第四轮视觉与构图_20270101/10_构图比较/方案比较.pdf
 - 2026-12-31T21:09:59Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/图片专项修订_第四轮视觉与构图_20270101/
-- 2026-12-31T20:38:26Z — 修改前 PDF 和源码包与 T40.3 交付版一致。只改清单所列正文和一幅图注。独立排版、受影响页面及邻页检查完成，源码差异与桌面交付件已核对。未运行实验、复验结果或重算统计。
-- 2026-12-31T20:38:26Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T40.4_最终技术语义与局部行文修订/
-- 2026-12-31T20:27:34Z — PowerPoint 16.0 重开 31 页，10 个原生图表，116 处内链，PPTX 与 PDF 目标逐项一致，PDF 点击区域无相交。源码 ZIP 独立环境解压重建 PDF，31 页 108 dpi 逐像素一致，讲稿、书签和内链一致。五个交换目录文件逐份核对哈希。
