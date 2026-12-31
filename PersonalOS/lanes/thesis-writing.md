@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 168
+version: 169
 updated_at: 2026-12-31
 keywords: 论文|论文写作|修稿|摘要|绪论|章节|第三章|第四章|第五章|第六章|论文插图|答辩|盲审|送审|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-31T07:20:17Z
+last_activity_at: 2026-12-31T08:27:28Z
 ---
 
 # Goal
@@ -28,6 +28,7 @@ last_activity_at: 2026-12-31T07:20:17Z
 
 | 用途 | 项目内入口 | 桌面交换目录下的位置 |
 |---|---|---|
+| 正式主稿，2026-12-31 合入 T39 插图专项，阅读及匿名版各 143 页，双面打印 152 页 | `nwputhesis/content/thesis/graduate/`，输出在 `nwputhesis/build/` | `T39_主稿合并_20261231/` |
 | T38.2 正式清稿，插图与答辩的共同基线 | `T38_2_20261229/nwputhesis/` | `T38_2_论文最终清稿/` |
 | T39 插图专项，实名与匿名各 143 页，26 幅图 | `T39_figures_20261230/nwputhesis/` | `T39_插图专项/` |
 | D02.2 答辩流程表达版，主讲 21 页、备查 10 页 | `D02_2_20261230/delivery/` | `D02/D02_2_流程表达版/` |
@@ -37,11 +38,11 @@ last_activity_at: 2026-12-31T07:20:17Z
 
 # Doing
 
-- 等待作者反馈。插图专项使用 T39_figures_20261230，答辩使用 D02_2_20261230。
+- 在 nwputhesis/content/thesis/graduate/ 按作者指定范围修改。图件见 nwputhesis/T39_图件索引.md。答辩使用 D02_2_20261230。
 
 # Next
 
-1. 按指定版本和范围局部修改。沿用已有成果，不重跑实验。
+1. 后续直接修改主稿。仅需排版时在 nwputhesis/ 运行 latexmk -outdir=build -halt-on-error graduate.tex。沿用已有结果，不重跑实验。
 2. 答辩前由作者确认正式日期，按 15 分钟实讲校准。
 
 # Current Blockers
@@ -51,6 +52,7 @@ last_activity_at: 2026-12-31T07:20:17Z
 
 # Decisions
 
+- 作者指定唯一正式论文工程为 `/home/jlq/project/thesis/nwputhesis/`。已合入 T38.2 派生的 `T39_figures_20261230`。后续所有章节直接在主稿修改、编译与审校。除非作者明确要求，不再另建论文副本、候选工程或平行工作版本。历史稿只供查阅，插图单独保留版本。
 - 接手时先定位作者指定的版本和修改范围。按研究问题、方法、证据和结论组织正文。已验收内容跨会话和版本保持完成，不自动推进下一阶段。
 - 中英文摘要同步修改，段落、编号、统计口径、数据与结论范围对应。相关条件、证据和解释连贯表达，比较对象或口径变化处适当分句。
 - 依照 `/home/jlq/project/thesis/AGENTS.md`，已有实验在原适用范围内直接使用。仅核对改动相关的引用、指标及表述，按需换算或转换格式。允许必要的独立 LaTeX 编译和排版检查。
@@ -69,10 +71,15 @@ last_activity_at: 2026-12-31T07:20:17Z
 
 # Current Checkpoint
 
-T38.2 为清稿基线，T39 插图专项已冻结，答辩采用 D02.2。配图检索仅供参考。
+正式主稿是 /home/jlq/project/thesis/nwputhesis/，已按作者指定合入 T39_figures_20261230。以后直接在主稿迭代，未明确要求不新建副本。已清理本项目 T34 至 T37 的工作与试编译工程，原交付、图源和证据保留。答辩沿用 D02.2。
 
 # Recent Evidence
 
+- 2026-12-31T08:27:28Z — 196 个源文件及资源与指定交付包相同。实名与匿名各 143 页，26 图 39 表，逐页文字、书签、96 dpi 渲染与各自原交付一致。双面 152 页。三个入口清理后均只使用主稿内的项目文件。
+- 2026-12-31T08:27:28Z — 清理 T34 至 T37 四套工作稿和 T34 六套试编译稿，约 405 MiB。T38.2 旧打包依赖的 T34 图源原路径保留。T37 旧差异输入可在原交付 ZIP 找到。
+- 2026-12-31T08:27:28Z — artifact: /home/jlq/project/thesis/nwputhesis/build/graduate.pdf
+- 2026-12-31T08:27:28Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T39_主稿合并_20261231/
+- 2026-12-31T08:27:28Z — artifact: /home/jlq/project/thesis/AGENTS.md
 - 2026-12-31T07:20:17Z — 根据交付说明区分两个同名 T39，核对了论文、答辩和配图的交付入口。
 - 2026-12-31T07:20:17Z — artifact: /home/jlq/project/thesis/T39_figures_20261230/delivery/T39_修改与审阅说明.md
 - 2026-12-31T07:20:17Z — artifact: /home/jlq/project/thesis/D02_2_20261230/delivery/D02_2_最终审阅报告.md
