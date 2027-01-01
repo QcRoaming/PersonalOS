@@ -4,11 +4,11 @@ title: Thesis Writing
 role: branch
 priority: P1
 status: active
-version: 188
+version: 189
 updated_at: 2027-01-01
 keywords: 论文|论文写作|修稿|摘要|绪论|章节|第三章|第四章|第五章|第六章|论文插图|答辩|盲审|送审|XeLaTeX|参考文献|GB/T 7714|西北工业大学
 imports: research.kernel_aware_gemm#Decisions|research.kernel_aware_gemm#Verified Milestones
-last_activity_at: 2026-12-31T23:33:09Z
+last_activity_at: 2027-01-01T00:53:31Z
 ---
 
 # Goal
@@ -40,11 +40,12 @@ last_activity_at: 2026-12-31T23:33:09Z
 
 - T40.4 已完成。唯一主稿 nwputhesis/ 的 build/graduate.pdf 共 131 页，图 3-1 采用设计 V6（历史 v8），图 4-1 采用 V7（历史 v9）。23 幅审阅，五幅重构、十幅局部修改、七幅原图和图 1-1 保留。T40.4_全图迭代修订/ 与桌面交换同名目录 468 个文件逐字节一致。156 个独立设计稿、两份图 1-1 试放、整页及对页、六份技术与十五组匿名视觉审阅、离线对读、617 文件源码和可逆补丁已交付。不重跑实验或重算统计。
 - D04_20270101/delivery/ 与桌面交换目录 D04/ 已交付可编辑 PPTX、全页 PDF、逐页讲稿、修改与验收记录和 source 制作源码。31 页备注。21 页主讲预算 820 秒，另 10 页备查。保留 D02、D03 原稿。
+- D05_20270101/delivery/ 与桌面交换 D05/ 一致。14 页主讲预算 540 秒，目录及 28 题共 29 页隐藏，PPTX、主讲和含备查 PDF、讲稿与问答、迭代与验收记录五件，另含排练辅助。qa/ 留源码和验收依据。独立 D05 指令文件未取得，依据作者最新 D05 消息执行。
 
 # Next
 
 1. T40.4 指定工作已交付。若作者明确决定更换图 1-1，优先参考独立候选甲，现阶段仍用原图。图面仅做数字灰度检查，未做实体打样。
-2. D04 已完成，后续按作者新授权处理。实际答辩设备的字体、投影亮度、翻页笔和真人计时仍待现场复核。论文正文和中英文摘要未动。
+2. D05 已交付。真人语速与教室投影尚未实测。若作者提供单独指令或实际排练记录，基于现有 D05 补差，不动正式论文。
 
 # Current Blockers
 
@@ -74,17 +75,17 @@ last_activity_at: 2026-12-31T23:33:09Z
 
 # Current Checkpoint
 
-T40.4 全图迭代修订已交付。15 幅进入主稿，图 1-1 另附甲乙。图 4-1 采用保留模块和外框、由中央连接四标题的 V7。完成六次整本试排、空辅助目录编译、独立复核和双端核验。
+D05 九分钟答辩版及备查已交付。按作者消息解除 D04 页数与时长限制。以 T40.4 正式论文为依据，保留 D04，论文和实验均未改动。
 
 # Recent Evidence
 
+- 2027-01-01T00:53:31Z — PowerPoint 实放 43 页，151 个内部入口和 WPS 打开检查通过。标准稿按离线中文语音帧及动作时间静默放映 539.11 秒。两档简讲和延伸另有实测记录，非真人试讲。
+- 2027-01-01T00:53:31Z — PPTX 2c01395553c647fa。主讲 14、全本 43 页。历史就绪约 12% 归整套注意力实现，控制非劣另比，普通历史仅续写两步未抵消重排。
+- 2027-01-01T00:53:31Z — artifact: /home/jlq/project/thesis/D05_20270101/delivery
+- 2027-01-01T00:53:31Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/D05
+- 2027-01-01T00:53:31Z — artifact: /home/jlq/project/thesis/D05_20270101/qa
 - 2026-12-31T23:33:09Z — 六次试排后再以空辅助目录编译，131 页逐页一致。图号及对应页未变。图 4-1 旧试排 v8 留档，正文 v9。两套图源各版复绘一致。正反补丁核对源码树。交付 221 个 PDF 合计 836 页可渲染，交换目录 SHA-256 清单通过。
 - 2026-12-31T23:33:09Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/修订报告.pdf
 - 2026-12-31T23:33:09Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/10_最终论文/graduate.pdf
 - 2026-12-31T23:33:09Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/插图对读.html
 - 2026-12-31T23:33:09Z — artifact: /home/jlq/project/thesis/T40_4_全图工作_20270101/records/delivered.json
-- 2026-12-31T23:33:09Z — artifact: /mnt/d/onedrive/OneDrive - ss.z/桌面/交换/T40.4_全图迭代修订
-- 2026-12-31T23:11:33Z — T40_4_全图工作_20270101/records/{fresh,press,reader-proof}.json。空辅助目录由 XeLaTeX 和 Biber 生成，67 个本地排版文件均在源码清单。双引擎渲染与离线链接检查完成。
-- 2026-12-31T23:11:33Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/插图对读.html
-- 2026-12-31T23:11:33Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/09_独立审阅记录/审阅处理记录.md
-- 2026-12-31T23:11:33Z — artifact: /home/jlq/project/thesis/T40.4_全图迭代修订/10_最终论文/编译与补丁说明.md
